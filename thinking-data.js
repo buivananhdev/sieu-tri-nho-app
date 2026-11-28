@@ -1,27 +1,27 @@
 // =========================================================================
 // BÁCH KHOA TOÀN THƯ TƯ DUY & NGHỆ THUẬT ĐẶT CÂU HỎI QUỐC TẾ (THINKING DATA)
-// 34 CHUYÊN ĐỀ TƯ DUY HÀN LÂM CHUẨN XÁC 100% TỪ TÀI LIỆU GỐC THẾ GIỚI
+// 40 CHUYÊN ĐỀ THUẬT TOÁN HÀN LÂM CHUẨN XÁC 100% TỪ TÀI LIỆU GỐC THẾ GIỚI
 // KÈM HỆ THỐNG 7 CẤP ĐỘ CÂU HỎI TỪ CĂN BẢN ĐẾN GIÁO SƯ KHỦNG
 // =========================================================================
 
 window.THINKING_TRACKS_7 = [
   {
     "id": "all",
-    "name": "Tất Cả 34 Bài Học",
+    "name": "Tất Cả 40 Chuyên Đề Thuật Toán",
     "icon": "grid",
-    "count": 34
+    "count": 40
   },
   {
     "id": "logic",
     "name": "I. Logic & Nguyên Lý Bản Chất",
     "icon": "atom",
-    "count": 4
+    "count": 6
   },
   {
     "id": "strategy",
     "name": "II. Chiến Lược & Quyết Định Sinh Tử",
     "icon": "shield-alert",
-    "count": 6
+    "count": 8
   },
   {
     "id": "probability",
@@ -45,87 +45,87 @@ window.THINKING_TRACKS_7 = [
     "id": "creative",
     "name": "VI. Sáng Tạo & Đột Phá Phi Tuyến",
     "icon": "sparkles",
-    "count": 5
+    "count": 6
   },
   {
     "id": "meta",
     "name": "VII. Học Nhanh & Siêu Nhận Thức",
-    "icon": "brain",
-    "count": 4
+    "icon": "brain-circuit",
+    "count": 5
   }
 ];
 
 window.THINKING_MASTER_LESSONS_34 = [
   {
-  "id": "lesson_first_principles",
-  "lessonNumber": 1,
-  "code": "LOGIC-01",
-  "trackId": "logic",
-  "trackName": "I. Logic & Nguyên Lý Bản Chất",
-  "name": "Tư Duy Nguyên Lý Đầu Tiên",
-  "origName": "First Principles Thinking (Reasoning from First Principles)",
-  "master": "Aristotle (Physics, Metaphysics) · René Descartes (Discourse on Method) · Elon Musk",
-  "academicSource": "Aristotle, Posterior Analytics (Cuốn I & II); René Descartes, Discourse on the Method (1637); Elon Musk Aerospace Engineering Interviews (2012-2024).",
-  "icon": "atom",
-  "color": "from-blue-600 via-indigo-600 to-cyan-500",
-  "badge": "BÀI 1: GIẢI PHẪU CHÂN LÝ TUYỆT ĐỐI",
-  "coreFormula": "VẤN ĐỀ PHỨC TẠP ➔ PHÂN RÃ THÀNH CÁC HẠT SỰ THẬT CƠ BẢN (KHÔNG THỂ CHIA CẮT) ➔ TÁI DỰNG TỪ CON SỐ 0",
-  "axiom": "Một chân lý nền tảng là một tiên đề tự thân đúng đắn, không thể suy diễn từ bất kỳ điều gì khác và không thể phân rã thêm được nữa.",
-  "summary": "Đập tan tư duy suy luận theo phép loại suy (bắt chước người khác). Tháo dỡ bài toán về các hạt sự thật cơ bản nhất của vật lý/toán học, rồi tự mình lắp ráp giải pháp từ con số 0 để tạo ra bước nhảy vọt 10x.",
-  "philosophicalRoots": [
-    {
-      "figure": "Aristotle (384 – 322 TCN)",
-      "concept": "Định nghĩa Tiên đề Đầu tiên (First Cause / Archē)",
-      "detail": "Aristotle chỉ ra rằng nếu bạn cứ giải thích một điều bằng một điều khác, bạn sẽ rơi vào vòng lặp suy thoái vô hạn (Infinite Regress). Do đó, tư duy bắt buộc phải dừng lại ở những 'Tiên đề tự thân đúng' - những điều hiển nhiên không cần chứng minh thêm."
+    "id": "lesson_first_principles",
+    "lessonNumber": 1,
+    "code": "LOGIC-01",
+    "trackId": "logic",
+    "trackName": "I. Logic & Nguyên Lý Bản Chất",
+    "name": "Tư Duy Nguyên Lý Đầu Tiên",
+    "origName": "First Principles Thinking (Reasoning from First Principles)",
+    "master": "Aristotle (Physics, Metaphysics) · René Descartes (Discourse on Method) · Elon Musk",
+    "academicSource": "Aristotle, Posterior Analytics (Cuốn I & II); René Descartes, Discourse on the Method (1637); Elon Musk Aerospace Engineering Interviews (2012-2024).",
+    "icon": "atom",
+    "color": "from-blue-600 via-indigo-600 to-cyan-500",
+    "badge": "BÀI 1: GIẢI PHẪU CHÂN LÝ TUYỆT ĐỐI",
+    "coreFormula": "VẤN ĐỀ PHỨC TẠP ➔ PHÂN RÃ THÀNH CÁC HẠT SỰ THẬT CƠ BẢN (KHÔNG THỂ CHIA CẮT) ➔ TÁI DỰNG TỪ CON SỐ 0",
+    "axiom": "Một chân lý nền tảng là một tiên đề tự thân đúng đắn, không thể suy diễn từ bất kỳ điều gì khác và không thể phân rã thêm được nữa.",
+    "summary": "Đập tan tư duy suy luận theo phép loại suy (bắt chước người khác). Tháo dỡ bài toán về các hạt sự thật cơ bản nhất của vật lý/toán học, rồi tự mình lắp ráp giải pháp từ con số 0 để tạo ra bước nhảy vọt 10x.",
+    "philosophicalRoots": [
+      {
+        "figure": "Aristotle (384 – 322 TCN)",
+        "concept": "Định nghĩa Tiên đề Đầu tiên (First Cause / Archē)",
+        "detail": "Aristotle chỉ ra rằng nếu bạn cứ giải thích một điều bằng một điều khác, bạn sẽ rơi vào vòng lặp suy thoái vô hạn (Infinite Regress). Do đó, tư duy bắt buộc phải dừng lại ở những 'Tiên đề tự thân đúng' - những điều hiển nhiên không cần chứng minh thêm."
+      },
+      {
+        "figure": "René Descartes (1596 – 1650)",
+        "concept": "Phương pháp Hoài nghi Tuyệt đối (Methodic Doubt)",
+        "detail": "Descartes quyết định đập vỡ toàn bộ những gì ông từng tin. Ông nghi ngờ mọi thứ: giác quan, sách vở, truyền thống. Cuối cùng, ông tìm ra hạt nhân không thể nghi ngờ: 'Tôi đang nghi ngờ, nghĩa là tôi đang tư duy. Tôi tư duy nên tôi tồn tại' (Cogito, ergo sum)."
+      },
+      {
+        "figure": "Elon Musk (Hiện đại)",
+        "concept": "Kỹ thuật Đảo ngược Chi phí Vật liệu Thô",
+        "detail": "Musk áp dụng vật lý vào kinh doanh: Thay vì chấp nhận giá thị trường, ông bóc tách sản phẩm thành các nguyên tố trong bảng tuần hoàn hóa học và tính giá nguyên liệu thô để tự sản xuất với giá rẻ hơn 10 lần."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Cô lập & Nghi vấn toàn bộ giả định",
+        "desc": "Viết ra vấn đề của bạn lên giấy. Liệt kê mọi niềm tin hiện có của bạn và số đông. Với mỗi niềm tin, hỏi dồn: 'Đây là sự thật vật lý bắt buộc hay chỉ là thói quen do người ta xưa nay làm vậy?'"
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Giải phẫu về các hạt cơ bản không thể chia cắt",
+        "desc": "Tiếp tục dùng câu hỏi 'Tại sao?' và 'Cấu tạo từ cái gì?' để phân rã vấn đề cho đến khi chạm tới đáy của các định luật cơ bản: chi phí vật liệu thô, định luật vật lý, giới hạn toán học và thời gian thực tế."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Tái thiết kế giải pháp mới từ số 0 (Zero-Base Synthesis)",
+        "desc": "Hoàn toàn nhắm mắt trước đối thủ cạnh tranh hoặc tiền lệ. Tự hỏi: 'Nếu trên đời chưa từng có ai làm cái này, chỉ với các hạt chân lý trên bàn, cách thông minh và ngắn nhất để ghép chúng lại thành kết quả là gì?'"
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Kiểm tra đòn bẩy vượt trội 10x",
+        "desc": "So sánh giải pháp mới với phương thức truyền thống về tốc độ, chi phí và hiệu quả. Nếu không vượt trội gấp nhiều lần, tiếp tục bóc tách sâu hơn."
+      }
+    ],
+    "powerQuestions": [
+      "Nếu cả thế giới chưa từng ai giải bài toán này, mình sẽ bắt đầu từ sự thật vật lý cơ bản nào?",
+      "Điều gì ở đây chỉ là ý kiến, thói quen hoặc giáo điều của số đông mà không hề có bằng chứng khoa học bắt buộc?",
+      "Chi phí cấu thành tối thiểu thực sự của các thành phần nguyên tử ở đây là bao nhiêu?",
+      "Làm sao để tạo ra kết quả này với chỉ 1/10 chi phí hiện tại?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Elon Musk chế tạo pin Tesla và tên lửa Falcon 9",
+      "context": "Năm 2002, khi Musk muốn mua tên lửa sang Nga, các nhà thầu báo giá 65 triệu USD một quả. Năm 2008, các chuyên gia pin nói pin xe điện không thể rẻ hơn 600 USD/kWh vì thị trường định giá như vậy.",
+      "execution": "Musk dùng Nguyên lý đầu tiên: Một bộ pin gồm những vật liệu gì? Niken, coban, nhôm, than chì, lithium và vỏ thép. Nếu mua các chất này trên sàn giao dịch kim loại London, giá là bao nhiêu? Chỉ khoảng 80 USD/kWh! 85% giá thành còn lại là do trung gian, thầu phụ và quy trình lạc hậu. Musk tự xây nhà máy Gigafactory để xử lý nguyên liệu tại chỗ.",
+      "result": "Tesla hạ giá pin xuống dưới 100 USD/kWh, mở toang kỷ nguyên xe điện toàn cầu. SpaceX hạ giá phóng tên lửa từ 65 triệu USD xuống dưới 10 triệu USD, chiếm 80% tải trọng vũ trụ của nhân loại."
     },
-    {
-      "figure": "René Descartes (1596 – 1650)",
-      "concept": "Phương pháp Hoài nghi Tuyệt đối (Methodic Doubt)",
-      "detail": "Descartes quyết định đập vỡ toàn bộ những gì ông từng tin. Ông nghi ngờ mọi thứ: giác quan, sách vở, truyền thống. Cuối cùng, ông tìm ra hạt nhân không thể nghi ngờ: 'Tôi đang nghi ngờ, nghĩa là tôi đang tư duy. Tôi tư duy nên tôi tồn tại' (Cogito, ergo sum)."
-    },
-    {
-      "figure": "Elon Musk (Hiện đại)",
-      "concept": "Kỹ thuật Đảo ngược Chi phí Vật liệu Thô",
-      "detail": "Musk áp dụng vật lý vào kinh doanh: Thay vì chấp nhận giá thị trường, ông bóc tách sản phẩm thành các nguyên tố trong bảng tuần hoàn hóa học và tính giá nguyên liệu thô để tự sản xuất với giá rẻ hơn 10 lần."
-    }
-  ],
-  "algorithm": [
-    {
-      "step": 1,
-      "title": "Bước 1: Cô lập & Nghi vấn toàn bộ giả định",
-      "desc": "Viết ra vấn đề của bạn lên giấy. Liệt kê mọi niềm tin hiện có của bạn và số đông. Với mỗi niềm tin, hỏi dồn: 'Đây là sự thật vật lý bắt buộc hay chỉ là thói quen do người ta xưa nay làm vậy?'"
-    },
-    {
-      "step": 2,
-      "title": "Bước 2: Giải phẫu về các hạt cơ bản không thể chia cắt",
-      "desc": "Tiếp tục dùng câu hỏi 'Tại sao?' và 'Cấu tạo từ cái gì?' để phân rã vấn đề cho đến khi chạm tới đáy của các định luật cơ bản: chi phí vật liệu thô, định luật vật lý, giới hạn toán học và thời gian thực tế."
-    },
-    {
-      "step": 3,
-      "title": "Bước 3: Tái thiết kế giải pháp mới từ số 0 (Zero-Base Synthesis)",
-      "desc": "Hoàn toàn nhắm mắt trước đối thủ cạnh tranh hoặc tiền lệ. Tự hỏi: 'Nếu trên đời chưa từng có ai làm cái này, chỉ với các hạt chân lý trên bàn, cách thông minh và ngắn nhất để ghép chúng lại thành kết quả là gì?'"
-    },
-    {
-      "step": 4,
-      "title": "Bước 4: Kiểm tra đòn bẩy vượt trội 10x",
-      "desc": "So sánh giải pháp mới với phương thức truyền thống về tốc độ, chi phí và hiệu quả. Nếu không vượt trội gấp nhiều lần, tiếp tục bóc tách sâu hơn."
-    }
-  ],
-  "powerQuestions": [
-    "Nếu cả thế giới chưa từng ai giải bài toán này, mình sẽ bắt đầu từ sự thật vật lý cơ bản nào?",
-    "Điều gì ở đây chỉ là ý kiến, thói quen hoặc giáo điều của số đông mà không hề có bằng chứng khoa học bắt buộc?",
-    "Chi phí cấu thành tối thiểu thực sự của các thành phần nguyên tử ở đây là bao nhiêu?",
-    "Làm sao để tạo ra kết quả này với chỉ 1/10 chi phí hiện tại?"
-  ],
-  "canonicalCase": {
-    "title": "Cách Elon Musk chế tạo pin Tesla và tên lửa Falcon 9",
-    "context": "Năm 2002, khi Musk muốn mua tên lửa sang Nga, các nhà thầu báo giá 65 triệu USD một quả. Năm 2008, các chuyên gia pin nói pin xe điện không thể rẻ hơn 600 USD/kWh vì thị trường định giá như vậy.",
-    "execution": "Musk dùng Nguyên lý đầu tiên: Một bộ pin gồm những vật liệu gì? Niken, coban, nhôm, than chì, lithium và vỏ thép. Nếu mua các chất này trên sàn giao dịch kim loại London, giá là bao nhiêu? Chỉ khoảng 80 USD/kWh! 85% giá thành còn lại là do trung gian, thầu phụ và quy trình lạc hậu. Musk tự xây nhà máy Gigafactory để xử lý nguyên liệu tại chỗ.",
-    "result": "Tesla hạ giá pin xuống dưới 100 USD/kWh, mở toang kỷ nguyên xe điện toàn cầu. SpaceX hạ giá phóng tên lửa từ 65 triệu USD xuống dưới 10 triệu USD, chiếm 80% tải trọng vũ trụ của nhân loại."
+    "fatalPitfall": "Lỗi suy luận theo loại suy (Reasoning by Analogy): 'Chúng tôi làm thế vì công ty X làm thế' hoặc 'Từ trước tới nay ngành này vẫn vận hành như vậy'. Đây là cái bẫy ru ngủ khiến 99% con người trở thành bản sao mờ nhạt của người khác.",
+    "mindsetPractice": "Chọn một khoản chi phí hoặc một thói quen bạn đang làm hàng ngày. Phân tách nó ra thành thời gian/vật liệu thô và tự hỏi: 'Nếu làm lại từ số 0, mình có thể cắt giảm 70% các bước thừa thãi không?'."
   },
-  "fatalPitfall": "Lỗi suy luận theo loại suy (Reasoning by Analogy): 'Chúng tôi làm thế vì công ty X làm thế' hoặc 'Từ trước tới nay ngành này vẫn vận hành như vậy'. Đây là cái bẫy ru ngủ khiến 99% con người trở thành bản sao mờ nhạt của người khác.",
-  "mindsetPractice": "Chọn một khoản chi phí hoặc một thói quen bạn đang làm hàng ngày. Phân tách nó ra thành thời gian/vật liệu thô và tự hỏi: 'Nếu làm lại từ số 0, mình có thể cắt giảm 70% các bước thừa thãi không?'."
-},
   {
     "id": "lesson_deductive_reasoning",
     "code": "LOGIC-02",
@@ -174,7 +174,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Đặt nền móng cho toàn bộ hệ thống luật pháp phương Tây, chứng minh hình học Euclid và ngôn ngữ lập trình máy tính nhị phân ngày nay."
     },
     "fatalPitfall": "Lỗi tiền đề ngầm sai (False Premise): Tin vào một kết luận chỉ vì cấu trúc có vẻ logic, nhưng tiền đề ban đầu lại là một lời nói dối hoặc sự ngộ nhận.",
-    "mindsetPractice": "Khi nghe ai đó thuyết phục bạn đầu tư hoặc làm một việc gì đó, hãy viết ra 2 tiền đề ngầm của họ. Nếu 1 trong 2 tiền đề đó lung lay, lập tức từ chối."
+    "mindsetPractice": "Khi nghe ai đó thuyết phục bạn đầu tư hoặc làm một việc gì đó, hãy viết ra 2 tiền đề ngầm của họ. Nếu 1 trong 2 tiền đề đó lung lay, lập tức từ chối.",
+    "lessonNumber": 2
   },
   {
     "id": "lesson_inductive_reasoning",
@@ -224,7 +225,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Khai sinh ra cuộc Cách mạng Khoa học hiện đại, dẫn tới sự bùng nổ của vật lý học, hóa học, y học thực nghiệm."
     },
     "fatalPitfall": "Bẫy quy nạp ngây thơ (Gà tây Lễ Tạ Ơn - Bertrand Russell): Con gà tây được cho ăn mỗi sáng trong 1.000 ngày liên tiếp, quy nạp rằng 'con người yêu thương mình', cho đến đúng ngày Lễ Tạ Ơn thì bị làm thịt.",
-    "mindsetPractice": "Khi rút ra một quy luật trong công việc (ví dụ: khách hàng thích tính năng A), hãy tự hỏi: 'Mình quan sát được bao nhiêu người rồi? Có nhóm khách hàng nào hoàn toàn trái ngược mà mình chưa quan sát không?'."
+    "mindsetPractice": "Khi rút ra một quy luật trong công việc (ví dụ: khách hàng thích tính năng A), hãy tự hỏi: 'Mình quan sát được bao nhiêu người rồi? Có nhóm khách hàng nào hoàn toàn trái ngược mà mình chưa quan sát không?'.",
+    "lessonNumber": 3
   },
   {
     "id": "lesson_abductive_reasoning",
@@ -273,7 +275,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Truyền cảm hứng cho Conan Doyle tạo ra nhân vật thám tử vĩ đại nhất văn học thế giới."
     },
     "fatalPitfall": "Nhảy vội tới kết luận (Jumping to Conclusions) do bị cảm xúc hoặc thành kiến cá nhân chi phối, bỏ qua các dữ kiện mâu thuẫn.",
-    "mindsetPractice": "Khi gặp một hiện tượng bất thường (ví dụ: doanh số đột ngột giảm hoặc người thân thay đổi thái độ), đừng vội kết tội. Liệt kê 3 giả thuyết hợp lý nhất và đi tìm bằng chứng kiểm chứng."
+    "mindsetPractice": "Khi gặp một hiện tượng bất thường (ví dụ: doanh số đột ngột giảm hoặc người thân thay đổi thái độ), đừng vội kết tội. Liệt kê 3 giả thuyết hợp lý nhất và đi tìm bằng chứng kiểm chứng.",
+    "lessonNumber": 4
   },
   {
     "id": "lesson_inversion",
@@ -323,7 +326,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Berkshire Hathaway đạt mức tăng trưởng hơn 4.000.000% trong 60 năm, vượt trội toàn bộ lịch sử tài chính nhân loại."
     },
     "fatalPitfall": "Lạc quan tếu (Blind Optimism): Chỉ mơ mộng về viễn cảnh màu hồng của chiến thắng mà phớt lờ hoàn toàn các rủi ro chết người hiển hiện trước mắt.",
-    "mindsetPractice": "Mỗi khi lên kế hoạch cho một tuần mới, hãy dành 5 phút viết ra: 'Điều gì sẽ phá nát tuần làm việc này của mình?' (Ví dụ: thức khuya, lướt điện thoại 3 tiếng, sa đà tranh cãi). Đặt báo thức chặn đứng những hành vi đó."
+    "mindsetPractice": "Mỗi khi lên kế hoạch cho một tuần mới, hãy dành 5 phút viết ra: 'Điều gì sẽ phá nát tuần làm việc này của mình?' (Ví dụ: thức khuya, lướt điện thoại 3 tiếng, sa đà tranh cãi). Đặt báo thức chặn đứng những hành vi đó.",
+    "lessonNumber": 5
   },
   {
     "id": "lesson_second_order_thinking",
@@ -373,7 +377,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Một quyết định tư duy bậc 1 nông cạn đã tạo ra thảm họa bậc 2 khổng lồ."
     },
     "fatalPitfall": "Cận thị nhận thức (Temporal Myopia): Đánh đổi tương lai dài hạn để đổi lấy sự thỏa mãn cảm xúc tầm thường trong 10 phút trước mắt.",
-    "mindsetPractice": "Trước khi đưa ra bất kỳ quyết định lớn nào (mua sắm, ký hợp đồng, nói một câu quan trọng), dừng lại 30 giây và tự hỏi 3 mốc thời gian: 10 phút sau thế nào? 10 tháng sau thế nào? 10 năm sau thế nào? (Quy tắc 10/10/10)."
+    "mindsetPractice": "Trước khi đưa ra bất kỳ quyết định lớn nào (mua sắm, ký hợp đồng, nói một câu quan trọng), dừng lại 30 giây và tự hỏi 3 mốc thời gian: 10 phút sau thế nào? 10 tháng sau thế nào? 10 năm sau thế nào? (Quy tắc 10/10/10).",
+    "lessonNumber": 6
   },
   {
     "id": "lesson_game_theory",
@@ -423,7 +428,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Chứng minh quy luật toán học vĩnh cửu: Trong các mối quan hệ lâu dài, lòng tốt có nguyên tắc, rõ ràng và biết trừng phạt kẻ phản bội luôn đánh bại sự xảo quyệt."
     },
     "fatalPitfall": "Nhầm lẫn giữa Trò Chơi Một Lần (One-shot game) và Trò Chơi Lặp Lại Vô Hạn (Repeated game). Trò chơi lặp lại đòi hỏi uy tín và danh dự tuyệt đối.",
-    "mindsetPractice": "Trong bất kỳ cuộc đàm phán nào, hãy đặt mình vào ghế của đối phương và tự hỏi: 'Nếu mình là họ, điều kiện nào bắt buộc phải có để mình chịu ký hợp đồng mà không cảm thấy bị ép uổng?'."
+    "mindsetPractice": "Trong bất kỳ cuộc đàm phán nào, hãy đặt mình vào ghế của đối phương và tự hỏi: 'Nếu mình là họ, điều kiện nào bắt buộc phải có để mình chịu ký hợp đồng mà không cảm thấy bị ép uổng?'.",
+    "lessonNumber": 7
   },
   {
     "id": "lesson_circle_of_competence",
@@ -473,7 +479,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Năm 2000-2001, bong bóng công nghệ nổ tung, hàng ngàn tỷ USD bốc hơi, vô số quỹ đầu tư phá sản. Trong khi đó, tài sản của Buffett vẫn an toàn tuyệt đối và tiếp tục tăng trưởng."
     },
     "fatalPitfall": "Bẫy tài xế của Max Planck (Chauffeur Knowledge): Kiến thức của tài xế thuộc lòng bài phát biểu nhưng không hiểu bản chất bên trong, dễ nhầm lẫn mình là chuyên gia.",
-    "mindsetPractice": "Lập một danh sách 'Những điều tôi quyết định KHÔNG tham gia' (Not-To-Do List). Bất cứ cơ hội nào mời gọi nằm trong danh sách này, lập tức từ chối trong 3 giây."
+    "mindsetPractice": "Lập một danh sách 'Những điều tôi quyết định KHÔNG tham gia' (Not-To-Do List). Bất cứ cơ hội nào mời gọi nằm trong danh sách này, lập tức từ chối trong 3 giây.",
+    "lessonNumber": 8
   },
   {
     "id": "lesson_regret_minimization",
@@ -523,7 +530,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Ông nộp đơn xin nghỉ việc ngay trong tuần, bay sang Seattle mở Amazon và thay đổi toàn bộ nền thương mại điện tử thế giới."
     },
     "fatalPitfall": "Bẫy lồng vàng (Golden Handcuffs): Bị trói buộc bởi mức lương ổn định và sự tiện nghi giả tạo khiến bạn trì hoãn ước mơ lớn cho đến khi quá muộn.",
-    "mindsetPractice": "Viết ra 1 điều bạn hằng khao khát thực hiện suốt 1 năm qua nhưng vẫn trì hoãn vì sợ rủi ro. Soi nó qua lăng kính tuổi 80 và lên lịch thực hiện bước đầu tiên ngay hôm nay."
+    "mindsetPractice": "Viết ra 1 điều bạn hằng khao khát thực hiện suốt 1 năm qua nhưng vẫn trì hoãn vì sợ rủi ro. Soi nó qua lăng kính tuổi 80 và lên lịch thực hiện bước đầu tiên ngay hôm nay.",
+    "lessonNumber": 9
   },
   {
     "id": "lesson_opportunity_sunk_cost",
@@ -573,7 +581,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Intel dũng cảm cắt bỏ toàn bộ chi phí chìm của mảng chip nhớ, dồn lực sang vi xử lý Pentium và trở thành tập đoàn bán dẫn vĩ đại nhất hành tinh."
     },
     "fatalPitfall": "Bẫy cam kết leo thang (Escalation of Commitment): Tiếp tục ném tiền tốt vào việc xấu để cố chứng minh rằng mình đã không sai lúc ban đầu.",
-    "mindsetPractice": "Xem lại danh mục công việc hoặc mối quan hệ đang tiêu tốn năng lượng của bạn. Tự hỏi: 'Nếu hôm nay được bắt đầu lại từ số 0, mình có chọn dính vào việc này không?'. Nếu câu trả lời là không, lên kế hoạch thoái lui."
+    "mindsetPractice": "Xem lại danh mục công việc hoặc mối quan hệ đang tiêu tốn năng lượng của bạn. Tự hỏi: 'Nếu hôm nay được bắt đầu lại từ số 0, mình có chọn dính vào việc này không?'. Nếu câu trả lời là không, lên kế hoạch thoái lui.",
+    "lessonNumber": 10
   },
   {
     "id": "lesson_bayesian_thinking",
@@ -623,7 +632,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Cứu hàng triệu người khỏi sự hoảng loạn và giúp các bác sĩ không phẫu thuật nhầm."
     },
     "fatalPitfall": "Bỏ quên tỷ lệ nền (Base Rate Neglect): Quá tập trung vào một câu chuyện giật gân trước mắt mà quên mất xác suất thống kê cơ bản của toàn xã hội.",
-    "mindsetPractice": "Khi nghe một tin đồn giật gân hoặc một lời hứa hẹn làm giàu siêu nhanh, hãy tra cứu tỷ lệ nền: 'Trong 100.000 người thử việc này, có bao nhiêu người thực sự làm được?'."
+    "mindsetPractice": "Khi nghe một tin đồn giật gân hoặc một lời hứa hẹn làm giàu siêu nhanh, hãy tra cứu tỷ lệ nền: 'Trong 100.000 người thử việc này, có bao nhiêu người thực sự làm được?'.",
+    "lessonNumber": 11
   },
   {
     "id": "lesson_antifragility",
@@ -673,7 +683,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Khi cuộc khủng hoảng nổ ra, các ngân hàng khổng lồ sụp đổ, còn quỹ của Taleb kiếm được hàng trăm triệu USD lợi nhuận khổng lồ. Ông chứng minh cho thế giới thấy sức mạnh của việc chống mong manh."
     },
     "fatalPitfall": "Sự ổn định giả tạo (Turkey Illusion): Tưởng rằng 10 năm qua bình yên thì ngày mai cũng sẽ bình yên; kìm nén biến động nhỏ sẽ tích tụ thành đại hồng thủy lớn.",
-    "mindsetPractice": "Rà soát lại tài chính và kỹ năng của bạn. Nếu bạn chỉ có đúng 1 nguồn thu nhập từ 1 công ty, bạn đang ở trạng thái 'Cực kỳ mong manh'. Hãy bắt đầu xây dựng kỹ năng thứ 2 độc lập ngay."
+    "mindsetPractice": "Rà soát lại tài chính và kỹ năng của bạn. Nếu bạn chỉ có đúng 1 nguồn thu nhập từ 1 công ty, bạn đang ở trạng thái 'Cực kỳ mong manh'. Hãy bắt đầu xây dựng kỹ năng thứ 2 độc lập ngay.",
+    "lessonNumber": 12
   },
   {
     "id": "lesson_margin_of_safety",
@@ -723,7 +734,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Chuyến bay Apollo 13 gặp tai nạn nổ bình oxy ngoài vũ trụ nhưng toàn bộ phi hành đoàn vẫn quay trở về Trái Đất an toàn nhờ các hệ thống dự phòng."
     },
     "fatalPitfall": "Lạc quan sát nút (Precision Trap): Tưởng rằng tính toán ra 2 chữ số thập phân là chính xác, để rồi một cơn gió nhẹ cũng làm sập toàn bộ công trình.",
-    "mindsetPractice": "Khi lên kế hoạch đi máy bay hoặc gặp khách hàng quan trọng, luôn cộng thêm 45 phút 'Biên độ an toàn' cho tắc đường. Bạn sẽ không bao giờ biết đến cảm giác hoảng loạn trễ giờ."
+    "mindsetPractice": "Khi lên kế hoạch đi máy bay hoặc gặp khách hàng quan trọng, luôn cộng thêm 45 phút 'Biên độ an toàn' cho tắc đường. Bạn sẽ không bao giờ biết đến cảm giác hoảng loạn trễ giờ.",
+    "lessonNumber": 13
   },
   {
     "id": "lesson_expected_value_kelly",
@@ -773,7 +785,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Ông bị các sòng bạc cấm cửa vì thắng quá nhiều tiền. Sau đó, ông áp dụng công thức này sang thị trường chứng khoán mở quỹ đầu cơ Princeton Newport Partners, đạt tỷ suất sinh lời liên tục 30 năm không có một năm nào lỗ."
     },
     "fatalPitfall": "Đặt cược quá tay (Overbetting): Ngay cả khi trò chơi có +EV khổng lồ, nếu bạn đặt cược quá mức quy định của công thức Kelly, sự biến động ngẫu nhiên chắc chắn sẽ đưa bạn về con số 0.",
-    "mindsetPractice": "Mỗi khi đưa ra quyết định kinh doanh hoặc đầu tư, hãy viết ra 2 cột: 'Nếu đúng được bao nhiêu?' x 'Khả năng đúng' trừ đi 'Nếu sai mất bao nhiêu?' x 'Khả năng sai'. Không bao giờ làm việc có -EV."
+    "mindsetPractice": "Mỗi khi đưa ra quyết định kinh doanh hoặc đầu tư, hãy viết ra 2 cột: 'Nếu đúng được bao nhiêu?' x 'Khả năng đúng' trừ đi 'Nếu sai mất bao nhiêu?' x 'Khả năng sai'. Không bao giờ làm việc có -EV.",
+    "lessonNumber": 14
   },
   {
     "id": "lesson_black_swan_extremistan",
@@ -823,7 +836,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Quỹ LTCM cháy sạch 4,6 tỷ USD chỉ trong vài tuần và suýt làm sụp đổ toàn bộ hệ thống tài chính toàn cầu, chứng minh rằng các mô hình toán học coi thường Thiên nga đen chỉ là ảo tưởng nguy hiểm."
     },
     "fatalPitfall": "Nhận thức muộn màng (Hindsight Bias): Sau khi một sự kiện kinh hoàng xảy ra, mọi người đều nói 'tôi đã biết trước điều đó', tạo ra ảo tưởng rằng tương lai rất dễ đoán.",
-    "mindsetPractice": "Tự hỏi bản thân: 'Nếu internet bị cắt toàn cầu trong 1 tháng, hoặc ngành nghề của mình biến mất sau 1 đêm vì AI, mình sẽ sống sót thế nào?'. Luôn có một phương án dự phòng cho kịch bản cực đoan nhất."
+    "mindsetPractice": "Tự hỏi bản thân: 'Nếu internet bị cắt toàn cầu trong 1 tháng, hoặc ngành nghề của mình biến mất sau 1 đêm vì AI, mình sẽ sống sót thế nào?'. Luôn có một phương án dự phòng cho kịch bản cực đoan nhất.",
+    "lessonNumber": 15
   },
   {
     "id": "lesson_stocks_flows_delays",
@@ -873,7 +887,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Chỉ sau vài tuần, kho hàng ở tất cả các khâu đều ứ đọng bia khổng lồ và toàn bộ chuỗi cung ứng rơi vào khủng hoảng thua lỗ nặng nề, chỉ vì không ai hiểu về độ trễ hệ thống."
     },
     "fatalPitfall": "Phản ứng giật cục với độ trễ (Overcompensating for Delays): Khi không thấy kết quả ngay tức khắc, người ta hoảng sợ tăng gấp đôi liều lượng khiến hệ thống bị sốc và vỡ trận.",
-    "mindsetPractice": "Khi bắt đầu một thói quen mới (học ngoại ngữ, tập gym), hãy ghi nhớ: Bể chứa kiến thức/cơ bắp có độ trễ ít nhất 60-90 ngày. Đừng bao giờ phán xét hiệu quả chỉ sau 1 tuần."
+    "mindsetPractice": "Khi bắt đầu một thói quen mới (học ngoại ngữ, tập gym), hãy ghi nhớ: Bể chứa kiến thức/cơ bắp có độ trễ ít nhất 60-90 ngày. Đừng bao giờ phán xét hiệu quả chỉ sau 1 tuần.",
+    "lessonNumber": 16
   },
   {
     "id": "lesson_feedback_loops",
@@ -923,7 +938,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Mỗi bộ phận trong Amazon không hoạt động riêng rẽ, mà toàn bộ công ty là một động cơ phản hồi khuếch đại tự đẩy lẫn nhau quay nhanh hơn sau mỗi năm."
     },
     "fatalPitfall": "Bẫy vòng xoáy tử thần (Vicious Cycle): Để mặc một thói quen xấu tích tụ, vòng lặp tiêu cực sẽ tự khuếch đại theo hàm mũ cho đến khi hủy hoại toàn bộ sự nghiệp.",
-    "mindsetPractice": "Tìm ra 1 'Bánh đà cá nhân': Đọc sách 30 phút mỗi sáng ➔ Viết lại 1 bài học ➔ Ứng dụng vào công việc ➔ Đạt kết quả tốt ➔ Hưng phấn lại muốn đọc tiếp. Đưa nó vào lịch trình cố định."
+    "mindsetPractice": "Tìm ra 1 'Bánh đà cá nhân': Đọc sách 30 phút mỗi sáng ➔ Viết lại 1 bài học ➔ Ứng dụng vào công việc ➔ Đạt kết quả tốt ➔ Hưng phấn lại muốn đọc tiếp. Đưa nó vào lịch trình cố định.",
+    "lessonNumber": 17
   },
   {
     "id": "lesson_theory_of_constraints",
@@ -978,7 +994,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Họ dừng việc sản xuất thừa mứa của robot, dồn toàn bộ thợ giỏi nhất và quy trình kiểm tra chất lượng lên phía trước máy NCX-10 để nó không bao giờ phải xử lý phôi lỗi. Nhà máy giao hàng đúng hạn 100% và trở nên siêu lợi nhuận."
     },
     "fatalPitfall": "Tối ưu hóa cục bộ (Local Optimization): Làm cho một bộ phận chạy cực nhanh nhưng không làm tăng sản lượng chung của toàn hệ thống, chỉ tạo thêm rác và tắc nghẽn.",
-    "mindsetPractice": "Tự hỏi bản thân: 'Trong chuỗi học tập của mình: Thu thập tài liệu ➔ Đọc hiểu ➔ Ghi nhớ ➔ Thực hành ➔ Xuất ra kết quả, khâu nào đang là nút cổ chai nghẽn nhất?'. Dành 80% thời gian hôm nay khai thông khâu đó."
+    "mindsetPractice": "Tự hỏi bản thân: 'Trong chuỗi học tập của mình: Thu thập tài liệu ➔ Đọc hiểu ➔ Ghi nhớ ➔ Thực hành ➔ Xuất ra kết quả, khâu nào đang là nút cổ chai nghẽn nhất?'. Dành 80% thời gian hôm nay khai thông khâu đó.",
+    "lessonNumber": 18
   },
   {
     "id": "lesson_12_leverage_points",
@@ -1028,7 +1045,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Các nhà lãnh đạo Lầu Năm Góc từ chối đề xuất này vì họ thừa nhận: khi thông tin về cái chết trở nên trực diện và tức thì, không một Tổng thống nào dám bấm nút. Đó là minh chứng cho sức mạnh của việc thay đổi cấu trúc thông tin."
     },
     "fatalPitfall": "Đẩy đòn bẩy ngược chiều (Pushing in the wrong direction): Nhận diện đúng điểm đòn bẩy nhưng lại can thiệp theo trực giác nông cạn, khiến hệ thống phản ứng ngược lại còn tồi tệ hơn.",
-    "mindsetPractice": "Khi muốn thay đổi một thói quen xấu của bản thân, đừng chỉ dùng ý chí tự ép buộc (Đòn bẩy thấp). Hãy thay đổi môi trường xung quanh và luật chơi (Đòn bẩy cao: giấu điện thoại ở phòng khác khi làm việc)."
+    "mindsetPractice": "Khi muốn thay đổi một thói quen xấu của bản thân, đừng chỉ dùng ý chí tự ép buộc (Đòn bẩy thấp). Hãy thay đổi môi trường xung quanh và luật chơi (Đòn bẩy cao: giấu điện thoại ở phòng khác khi làm việc).",
+    "lessonNumber": 19
   },
   {
     "id": "lesson_network_effects",
@@ -1078,7 +1096,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Windows chiếm lĩnh hơn 90% thị phần máy tính cá nhân toàn cầu suốt nhiều thập kỷ, biến Bill Gates thành người giàu nhất thế giới."
     },
     "fatalPitfall": "Hiệu ứng mạng âm (Negative Network Effects): Khi mạng lưới quá đông đúc dẫn đến nghẽn mạng, nội dung rác và trải nghiệm người dùng bị suy giảm nếu không có thuật toán lọc chất lượng.",
-    "mindsetPractice": "Xây dựng 'Hiệu ứng mạng tri thức cá nhân': Mỗi ghi chú hoặc bài học mới bạn học được phải được liên kết chéo với ít nhất 2 bài học cũ trong đầu. Càng nhiều liên kết, não bạn nhớ càng sâu và tư duy càng bén."
+    "mindsetPractice": "Xây dựng 'Hiệu ứng mạng tri thức cá nhân': Mỗi ghi chú hoặc bài học mới bạn học được phải được liên kết chéo với ít nhất 2 bài học cũ trong đầu. Càng nhiều liên kết, não bạn nhớ càng sâu và tư duy càng bén.",
+    "lessonNumber": 20
   },
   {
     "id": "lesson_socratic_method",
@@ -1138,7 +1157,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Euthyphro choáng váng vì nhận ra định nghĩa của mình hoàn toàn mâu thuẫn và rỗng tuếch, buộc phải suy nghĩ lại từ đầu về đạo đức và chân lý."
     },
     "fatalPitfall": "Tự mãn tri thức (Intellectual Arrogance): Nghĩ rằng mình đã hiểu hết một vấn đề, từ đó đóng chặt cửa não bộ và từ chối mọi câu hỏi chất vấn.",
-    "mindsetPractice": "Mỗi khi bạn có một niềm tin mạnh mẽ về một chủ đề (chính trị, làm ăn, lối sống), hãy tự đóng vai Socrates và đặt 3 câu hỏi chất vấn tàn nhẫn nhất vào chính niềm tin đó."
+    "mindsetPractice": "Mỗi khi bạn có một niềm tin mạnh mẽ về một chủ đề (chính trị, làm ăn, lối sống), hãy tự đóng vai Socrates và đặt 3 câu hỏi chất vấn tàn nhẫn nhất vào chính niềm tin đó.",
+    "lessonNumber": 21
   },
   {
     "id": "lesson_falsificationism",
@@ -1188,7 +1208,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Arthur Eddington dẫn đoàn thám hiểm tới đảo Príncipe đo đạc và xác nhận con số khớp hoàn hảo với phương trình của Einstein. Thuyết của Einstein trở thành chân lý khoa học đỉnh cao chính vì nó dám đối mặt với tiêu chuẩn bác bỏ tàn nhẫn."
     },
     "fatalPitfall": "Giả thuyết miễn nhiễm (Unfalsifiable Claims): Những lý thuyết bói toán, ngụy khoa học luôn tự bảo vệ bằng cách nói: 'Nếu bạn không tin thì nó không linh nghiệm' — những thứ không thể bị bác bỏ là những thứ vô giá trị nhất.",
-    "mindsetPractice": "Khi đưa ra một chiến lược làm ăn, hãy viết ra sẵn: 'Nếu sau 3 tháng mà chỉ số X không đạt mức Y, mình sẽ thừa nhận chiến lược này đã sai và dừng lại ngay, không cố đấm ăn xôi'."
+    "mindsetPractice": "Khi đưa ra một chiến lược làm ăn, hãy viết ra sẵn: 'Nếu sau 3 tháng mà chỉ số X không đạt mức Y, mình sẽ thừa nhận chiến lược này đã sai và dừng lại ngay, không cố đấm ăn xôi'.",
+    "lessonNumber": 22
   },
   {
     "id": "lesson_mental_razors",
@@ -1238,7 +1259,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Năm 1991, hai nghệ sĩ người Anh Doug Bower và Dave Chorley bước ra thú nhận họ chính là tác giả của các vòng tròn đó bằng ván gỗ và dây thừng. Giả thuyết đơn giản nhất luôn là sự thật!"
     },
     "fatalPitfall": "Bẫy tự biến mình thành nạn nhân (Victim Mentality): Luôn nghĩ đồng nghiệp hoặc sếp ghét bỏ, trù dập mình trong khi thực chất họ chỉ đang quá bận rộn và vụng về với công việc của chính họ.",
-    "mindsetPractice": "Mỗi khi có ai đó gửi tin nhắn chậm hoặc tỏ thái độ cộc lốc với bạn, hãy tự nhủ bằng Dao cạo Hanlon: 'Họ không ghét mình đâu, chắc họ đang bận việc hoặc vừa bị đau đầu đấy thôi'. Tâm bạn sẽ thanh thản ngay lập tức."
+    "mindsetPractice": "Mỗi khi có ai đó gửi tin nhắn chậm hoặc tỏ thái độ cộc lốc với bạn, hãy tự nhủ bằng Dao cạo Hanlon: 'Họ không ghét mình đâu, chắc họ đang bận việc hoặc vừa bị đau đầu đấy thôi'. Tâm bạn sẽ thanh thản ngay lập tức.",
+    "lessonNumber": 23
   },
   {
     "id": "lesson_map_is_not_territory",
@@ -1288,7 +1310,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Vùng đất thực tế đã thay đổi hoàn toàn: người tiêu dùng thế giới chuyển sạch sang ảnh số. Kodak nộp đơn phá sản năm 2012, trở thành bài học kinh điển về việc chết vì bám vào tấm bản đồ đã rách."
     },
     "fatalPitfall": "Nhầm lẫn nhãn dán với thực thể (Confusing the label with the thing): Đánh giá một con người chỉ qua cái mác trường đại học hoặc chức danh trên danh thiếp thay vì năng lực thực chiến.",
-    "mindsetPractice": "Khi đọc một bản báo cáo số liệu kinh doanh đẹp đẽ, hãy dành nửa ngày đi nói chuyện trực tiếp với 5 khách hàng thật ngoài đời. Bạn sẽ thấy vùng đất thực tế khác xa bản báo cáo."
+    "mindsetPractice": "Khi đọc một bản báo cáo số liệu kinh doanh đẹp đẽ, hãy dành nửa ngày đi nói chuyện trực tiếp với 5 khách hàng thật ngoài đời. Bạn sẽ thấy vùng đất thực tế khác xa bản báo cáo.",
+    "lessonNumber": 24
   },
   {
     "id": "lesson_cognitive_biases_audit",
@@ -1338,7 +1361,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Người thắng cuộc sau đó phải chịu 'Lời nguyền của kẻ chiến thắng' (Winner's Curse) — mua được món đồ nhưng ôm một khoản lỗ thảm khốc."
     },
     "fatalPitfall": "Bẫy điểm mù thiên kiến (Bias Blind Spot): Nghĩ rằng mọi người xung quanh đều bị dính bẫy tâm lý, còn riêng bản thân mình thì hoàn toàn khách quan và lý trí.",
-    "mindsetPractice": "In danh sách 5 bẫy nhận thức lớn dán ngay trước bàn làm việc. Trước khi chuyển tiền hoặc ký hợp đồng, tự tích dấu V vào từng mục để bảo đảm mình không bị dính bẫy."
+    "mindsetPractice": "In danh sách 5 bẫy nhận thức lớn dán ngay trước bàn làm việc. Trước khi chuyển tiền hoặc ký hợp đồng, tự tích dấu V vào từng mục để bảo đảm mình không bị dính bẫy.",
+    "lessonNumber": 25
   },
   {
     "id": "lesson_lateral_thinking",
@@ -1388,7 +1412,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Tại Olympic Mexico 1968, Fosbury phá kỷ lục thế giới và giành huy chương vàng với cú nhảy ngửa lưng (Fosbury Flop). Ngày nay, 100% vận động viên nhảy cao trên hành tinh đều bắt buộc phải dùng kỹ thuật này."
     },
     "fatalPitfall": "Phán xét vội vàng (Premature Judgment): Tiêu diệt một ý tưởng non nớt ngay từ khi nó mới xuất hiện chỉ vì nghe có vẻ lạ tai hoặc khác thường.",
-    "mindsetPractice": "Mở từ điển chọn ngẫu nhiên một từ bất kỳ (ví dụ: 'Quả dưa hấu'). Cố gắng tìm ra 3 mối liên hệ giữa 'Quả dưa hấu' và công việc bạn đang làm. Não bạn sẽ học được phản xạ kết nối phi tuyến."
+    "mindsetPractice": "Mở từ điển chọn ngẫu nhiên một từ bất kỳ (ví dụ: 'Quả dưa hấu'). Cố gắng tìm ra 3 mối liên hệ giữa 'Quả dưa hấu' và công việc bạn đang làm. Não bạn sẽ học được phản xạ kết nối phi tuyến.",
+    "lessonNumber": 26
   },
   {
     "id": "lesson_six_thinking_hats",
@@ -1438,7 +1463,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Thời gian các cuộc họp ra quyết định giảm từ 3 ngày xuống còn 45 phút, loại bỏ hoàn toàn các vụ xung đột cái tôi cá nhân và đưa ra các quyết định có độ chuẩn xác vượt bậc."
     },
     "fatalPitfall": "Lạm dụng nón đen (Chronic Black Hat): Luôn chỉ trích, bới lông tìm vết và dập tắt mọi ngọn lửa sáng tạo mới nhen nhóm bằng sự hoài nghi yếm thế.",
-    "mindsetPractice": "Khi đứng trước một bài toán nan giải một mình, hãy lấy 6 mảnh giấy tương ứng 6 màu nón. Dành đúng 3 phút cho mỗi nón để viết suy nghĩ ra giấy. Bạn sẽ thấy giải pháp hiện ra sáng tỏ."
+    "mindsetPractice": "Khi đứng trước một bài toán nan giải một mình, hãy lấy 6 mảnh giấy tương ứng 6 màu nón. Dành đúng 3 phút cho mỗi nón để viết suy nghĩ ra giấy. Bạn sẽ thấy giải pháp hiện ra sáng tỏ.",
+    "lessonNumber": 27
   },
   {
     "id": "lesson_dialectical_synthesis",
@@ -1488,7 +1514,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Tạo ra sản phẩm tiêu dùng thành công nhất trong lịch sử nhân loại, đưa Apple trở thành tập đoàn 3.000 tỷ USD đầu tiên của thế giới."
     },
     "fatalPitfall": "Nhị nguyên cực đoan (False Dichotomy): Bị giam cầm trong suy nghĩ 'Chỉ có thể chọn 1 trong 2' (Hoặc chất lượng hoặc giá rẻ, hoặc gia đình hoặc sự nghiệp). Bậc đại sư luôn tìm cách có cả hai ở tầm vóc cao hơn.",
-    "mindsetPractice": "Khi gặp một thế tiến thoái lưỡng nan: 'Nên chọn A hay B?', hãy cấm bản thân đưa ra lựa chọn ngay. Tự ép não bộ nghĩ ra phương án C dung hòa được tinh hoa của cả A lẫn B."
+    "mindsetPractice": "Khi gặp một thế tiến thoái lưỡng nan: 'Nên chọn A hay B?', hãy cấm bản thân đưa ra lựa chọn ngay. Tự ép não bộ nghĩ ra phương án C dung hòa được tinh hoa của cả A lẫn B.",
+    "lessonNumber": 28
   },
   {
     "id": "lesson_reverse_engineering",
@@ -1538,7 +1565,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Compaq tạo ra chiếc máy tính di động tương thích IBM 100% đầu tiên, thắng kiện trước tòa và mở toang cánh cửa cho toàn bộ ngành công nghiệp máy tính cá nhân toàn cầu."
     },
     "fatalPitfall": "Đạo nhái nông cạn (Plagiarism): Sao chép cái vỏ bề ngoài mà không hiểu cơ chế kỹ thuật bên trong, dẫn đến sản phẩm rác và vi phạm đạo đức.",
-    "mindsetPractice": "Mỗi khi thấy một bài viết hoặc video triệu view trên mạng, đừng lướt qua. Hãy dành 10 phút tháo dỡ: Tiêu đề dùng kỹ thuật gì? 3 giây đầu giữ chân người xem bằng cách nào? Cấu trúc kể chuyện gồm mấy phần?"
+    "mindsetPractice": "Mỗi khi thấy một bài viết hoặc video triệu view trên mạng, đừng lướt qua. Hãy dành 10 phút tháo dỡ: Tiêu đề dùng kỹ thuật gì? 3 giây đầu giữ chân người xem bằng cách nào? Cấu trúc kể chuyện gồm mấy phần?",
+    "lessonNumber": 29
   },
   {
     "id": "lesson_pareto_power_law",
@@ -1588,7 +1616,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Quyết định cắt bỏ tàn nhẫn này đã cứu sống Apple, tập trung toàn bộ kỹ sư giỏi nhất vào iMac và iBook, tạo tiền đề cho sự phục hưng vĩ đại nhất lịch sử kinh doanh."
     },
     "fatalPitfall": "Ảo tưởng bận rộn (Action Bias): Nhầm lẫn giữa sự bận rộn tay chân với hiệu quả thực tế; làm rất nhiều việc nhưng toàn là những việc không quan trọng.",
-    "mindsetPractice": "Mỗi buổi sáng thức dậy, chỉ viết ra đúng 1 ĐẦU VIỆC QUAN TRỌNG NHẤT (The One Thing). Dốc toàn lực giải quyết xong việc đó trước 11h trưa trước khi mở email hay lướt mạng xã hội."
+    "mindsetPractice": "Mỗi buổi sáng thức dậy, chỉ viết ra đúng 1 ĐẦU VIỆC QUAN TRỌNG NHẤT (The One Thing). Dốc toàn lực giải quyết xong việc đó trước 11h trưa trước khi mở email hay lướt mạng xã hội.",
+    "lessonNumber": 30
   },
   {
     "id": "lesson_feynman_technique",
@@ -1638,7 +1667,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Một thí nghiệm đơn giản không tốn một xu đã bóc trần nguyên nhân thảm họa: thời tiết băng giá buổi sáng phóng tàu đã làm hỏng vòng đệm O-ring. Cả thế giới nghiêng mình thán phục trước phương pháp Feynman."
     },
     "fatalPitfall": "Thuộc tên thay vì hiểu bản chất (The Illusion of Explanatory Depth): Biết tên một loài chim trong 5 thứ tiếng khác nhau nhưng hoàn toàn không biết gì về tập tính sinh học của nó.",
-    "mindsetPractice": "Mỗi khi đọc xong một cuốn sách hay một bài học, hãy gấp sách lại và tưởng tượng bạn đang giải thích cho một người bạn không chuyên ngành trong vòng 2 phút. Chỗ nào ngắc ngứ, mở sách xem lại ngay."
+    "mindsetPractice": "Mỗi khi đọc xong một cuốn sách hay một bài học, hãy gấp sách lại và tưởng tượng bạn đang giải thích cho một người bạn không chuyên ngành trong vòng 2 phút. Chỗ nào ngắc ngứ, mở sách xem lại ngay.",
+    "lessonNumber": 31
   },
   {
     "id": "lesson_chunking_schemas",
@@ -1688,7 +1718,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Chứng minh rằng các chuyên gia không hề có bộ não siêu phàm bẩm sinh; họ siêu phàm là vì họ đã tích lũy hàng ngàn 'Khối Khái Niệm' (Chunks) trong đầu giúp họ nhận diện thế trận ngay lập tức."
     },
     "fatalPitfall": "Nhồi nhét dữ liệu thô (Raw Memorization): Cố gắng học thuộc lòng hàng ngàn con số hoặc câu chữ rời rạc mà không đóng khung chúng vào bất kỳ cấu trúc logic nào.",
-    "mindsetPractice": "Khi học bất kỳ cuốn sách nào, hãy dành 15 phút đầu tiên đọc Mục Lục và vẽ sơ đồ cây tri thức của cuốn sách. Khi cái khung đã vững, việc nạp các chi tiết sau đó sẽ nhanh như gió."
+    "mindsetPractice": "Khi học bất kỳ cuốn sách nào, hãy dành 15 phút đầu tiên đọc Mục Lục và vẽ sơ đồ cây tri thức của cuốn sách. Khi cái khung đã vững, việc nạp các chi tiết sau đó sẽ nhanh như gió.",
+    "lessonNumber": 32
   },
   {
     "id": "lesson_metacognition",
@@ -1738,7 +1769,8 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Bridgewater Associates vươn lên trở thành quỹ đầu cơ lớn nhất hành tinh quản lý hơn 150 tỷ USD."
     },
     "fatalPitfall": "Tự động lái trong vô thức (Mindless Autopilot): Sống và làm việc cả ngày như một cỗ máy lập trình sẵn, để cảm xúc bốc đồng điều khiển toàn bộ hành vi mà không hề có sự tỉnh thức.",
-    "mindsetPractice": "Cài đặt chuông nhắc nhở ngẫu nhiên 3 lần mỗi ngày. Khi chuông kêu, dừng lại 10 giây và tự hỏi: 'Đúng lúc này, tâm trí mình đang suy nghĩ điều gì? Suy nghĩ đó có đang phục vụ cho mục tiêu lớn của cuộc đời mình không?'."
+    "mindsetPractice": "Cài đặt chuông nhắc nhở ngẫu nhiên 3 lần mỗi ngày. Khi chuông kêu, dừng lại 10 giây và tự hỏi: 'Đúng lúc này, tâm trí mình đang suy nghĩ điều gì? Suy nghĩ đó có đang phục vụ cho mục tiêu lớn của cuộc đời mình không?'.",
+    "lessonNumber": 33
   },
   {
     "id": "lesson_dichotomy_of_control",
@@ -1788,277 +1820,413 @@ window.THINKING_MASTER_LESSONS_34 = [
       "result": "Sau khi được trả tự do, ông mở trường triết học tại Hy Lạp, thu hút các quý tộc và chính Hoàng đế La Mã Hadrian đến thụ giáo. Tư tưởng của ông trở thành nền tảng soi sáng cho Hoàng đế Marcus Aurelius lãnh đạo đế chế La Mã qua các cuộc chiến tranh và đại dịch."
     },
     "fatalPitfall": "Cố kiểm soát điều bất khả (The Illusion of Control): Cố gắng uốn nắn suy nghĩ, cảm xúc và tình cảm của người khác; khi thất bại thì rơi vào cay đắng, trầm cảm và oán hận cuộc đời.",
-    "mindsetPractice": "Mỗi khi cảm thấy bực tức hoặc lo âu, hãy thở sâu một nhịp và tự hỏi: 'Việc này thuộc Cột A hay Cột B?'. Nếu thuộc Cột B, nhún vai mỉm cười và quay lại làm việc của mình."
+    "mindsetPractice": "Mỗi khi cảm thấy bực tức hoặc lo âu, hãy thở sâu một nhịp và tự hỏi: 'Việc này thuộc Cột A hay Cột B?'. Nếu thuộc Cột B, nhún vai mỉm cười và quay lại làm việc của mình.",
+    "lessonNumber": 34
+  },
+  {
+    "id": "lesson_formal_logic",
+    "code": "LOGIC-05",
+    "trackId": "logic",
+    "trackName": "I. Logic & Nguyên Lý Bản Chất",
+    "name": "Logic Hình Thức & Bảng Chân Trị",
+    "origName": "Formal Symbolic Logic & Truth Functional Calculus",
+    "master": "George Boole (The Laws of Thought, 1854) & Gottlob Frege & Bertrand Russell",
+    "academicSource": "Boole, An Investigation of the Laws of Thought (1854); Frege, Begriffsschrift (1879); Russell & Whitehead, Principia Mathematica (1910).",
+    "icon": "binary",
+    "color": "from-blue-600 to-indigo-600",
+    "badge": "Toán Học Chân Lý Thuần Túy",
+    "coreFormula": "P ∧ Q (AND) · P ∨ Q (OR) · ¬P (NOT) · P → Q (IMPLIES) ➔ CHÂN TRỊ 0 HOẶC 1 TUYỆT ĐỐI",
+    "axiom": "Tách hoàn toàn cảm xúc và văn phong hoa mỹ ra khỏi mệnh đề; chỉ đánh giá cấu trúc hình thức bằng đại số logic nhị phân.",
+    "summary": "Nền tảng của toàn bộ ngành khoa học máy tính và tư duy chính xác cao. Dạy não bộ phân tích mọi câu nói phức tạp thành các toán tử AND, OR, NOT, IF-THEN để phát hiện ngay lập tức lỗi ngụy biện hình thức.",
+    "philosophicalRoots": [
+      {
+        "figure": "George Boole (1815 – 1864)",
+        "concept": "Đại số Boole (Boolean Algebra)",
+        "detail": "Biến các mệnh đề logic thành các phép toán đại số với 2 giá trị 1 (True) và 0 (False)."
+      },
+      {
+        "figure": "Gottlob Frege (1848 – 1925)",
+        "concept": "Ngôn ngữ Ký hiệu Khái niệm (Begriffsschrift)",
+        "detail": "Sáng lập logic toán hiện đại, loại bỏ sự mơ hồ của ngôn ngữ tự nhiên."
+      },
+      {
+        "figure": "Claude Shannon (1916 – 2001)",
+        "concept": "Mạch Logic Số & Lý thuyết Thông tin",
+        "detail": "Ứng dụng logic hình thức của Boole vào rơ-le điện tử để tạo ra máy tính hiện đại."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Hình thức hóa câu nói thành biến số",
+        "desc": "Gán các mệnh đề cơ bản thành các biến P, Q, R (Ví dụ: P = 'Trời mưa', Q = 'Đường ướt')."
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Xác định toán tử liên kết logic",
+        "desc": "Xác định câu nối là VÀ (AND), HOẶC (OR), PHỦ ĐỊNH (NOT) hay NẾU... THÌ... (IMPLICATION)."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Lập bảng chân trị kiểm chứng",
+        "desc": "Thử mọi trường hợp Đúng/Sai để xem kết luận có phải là chân lý hằng đúng (Tautology) hay mâu thuẫn."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Phát hiện lỗi ngụy biện hình thức",
+        "desc": "Kiểm tra xem lập luận có mắc lỗi 'Khẳng định hệ quả' (P→Q, Q do đó P) hay 'Phủ định tiền đề' (P→Q, ¬P do đó ¬Q) không."
+      }
+    ],
+    "powerQuestions": [
+      "Mệnh đề này có thể viết lại thành công thức IF... THEN chuẩn xác không?",
+      "Điều kiện này là điều kiện Cần (Necessary) hay điều kiện Đủ (Sufficient)?",
+      "Nếu biến P sai thì hệ thống có sụp đổ không?",
+      "Tôi có đang bị ngôn từ cảm xúc đánh lừa một cấu trúc logic rỗng tuếch không?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Claude Shannon phát minh ra máy tính số từ logic Boole",
+      "context": "Trước năm 1937, kỹ thuật điện thoại dùng công tắc đóng mở cơ học cực kỳ lộn xộn, không có lý thuyết toán học nào chỉ đạo.",
+      "execution": "Claude Shannon nhận ra công tắc mở = 0, đóng = 1 khớp hoàn hảo với đại số Boole. Ông dùng các cổng logic AND/OR/NOT để thiết kế mạch tính toán tự động.",
+      "result": "Khai sinh toàn bộ ngành khoa học máy tính thế giới, từ vi xử lý của Intel đến điện thoại iPhone ngày nay."
+    },
+    "fatalPitfall": "Lỗi khẳng định hệ quả (Affirming the Consequent): Thấy hệ quả Q xảy ra vội vàng kết luận nguyên nhân P đã xảy ra (Đường ướt không có nghĩa là trời vừa mưa).",
+    "mindsetPractice": "Khi đọc một hợp đồng hoặc một cam kết, hãy gạch chân các từ 'NẾU', 'VÀ', 'HOẶC' và viết lại thành công thức logic để tìm kẽ hở.",
+    "lessonNumber": 35
+  },
+  {
+    "id": "lesson_computational_thinking",
+    "code": "LOGIC-06",
+    "trackId": "logic",
+    "trackName": "I. Logic & Nguyên Lý Bản Chất",
+    "name": "Tư Duy Thuật Toán & Phân Rã Bài Toán",
+    "origName": "Computational Thinking & Algorithmic Problem Solving",
+    "master": "Alan Turing (On Computable Numbers, 1936) & Jeannette Wing (CMU)",
+    "academicSource": "Turing, On Computable Numbers (1936); Jeannette Wing, Computational Thinking (Communications of the ACM, 2006); Knuth, The Art of Computer Programming.",
+    "icon": "cpu",
+    "color": "from-cyan-600 to-blue-600",
+    "badge": "Cỗ Máy Tự Động Hóa Vấn Đề",
+    "coreFormula": "BÀI TOÁN KHỔNG LỒ ➔ PHÂN RÃ (DECOMPOSE) ➔ NHẬN DIỆN MẪU ➔ TRỪU TƯỢNG HÓA ➔ THUẬT TOÁN BƯỚC",
+    "axiom": "Mọi vấn đề phức tạp trên đời đều có thể giải quyết được nếu nó được chia thành những bước hữu hạn, xác định và không mơ hồ.",
+    "summary": "Năng lực tư duy như một nhà khoa học máy tính: Chia nhỏ vấn đề, loại bỏ chi tiết rườm rà, tìm quy luật lặp và thiết kế quy trình từng bước để bất kỳ ai hoặc máy móc nào làm theo cũng ra kết quả chuẩn xác 100%.",
+    "philosophicalRoots": [
+      {
+        "figure": "Alan Turing (1912 – 1954)",
+        "concept": "Máy Turing Phổ Quát (Universal Turing Machine)",
+        "detail": "Chứng minh rằng một cỗ máy đơn giản với băng giấy và đầu đọc có thể giải quyết bất kỳ bài toán tính toán nào của vũ trụ."
+      },
+      {
+        "figure": "Donald Knuth (1938 – nay)",
+        "concept": "Nghệ thuật Lập trình Máy tính (Algorithmics)",
+        "detail": "Biến thuật toán thành một môn nghệ thuật giải phẫu độ phức tạp thời gian và không gian (Big-O)."
+      },
+      {
+        "figure": "Jeannette Wing (Hiện đại)",
+        "concept": "Tư duy Máy tính Cho Mọi Người",
+        "detail": "Đưa tư duy thuật toán từ phòng thí nghiệm máy tính thành kỹ năng nền tảng của mọi công dân thế kỷ 21."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Phân rã bài toán (Decomposition)",
+        "desc": "Cắt nhỏ vấn đề khổng lồ thành 3-5 bài toán con độc lập. Xử lý từng bài toán con một cách riêng biệt."
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Nhận diện mẫu hình (Pattern Recognition)",
+        "desc": "So sánh các bài toán con với những vấn đề đã từng giải quyết trong quá khứ để tái sử dụng giải pháp."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Trừu tượng hóa (Abstraction)",
+        "desc": "Lọc bỏ toàn bộ chi tiết bề nổi không quan trọng; chỉ giữ lại bộ khung mô hình toán học cốt lõi."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Thiết kế thuật toán (Algorithm Design)",
+        "desc": "Viết ra các chỉ thị tuần tự, có điều kiện rẽ nhánh (IF-ELSE) và vòng lặp (LOOP) để tự động hóa quy trình."
+      }
+    ],
+    "powerQuestions": [
+      "Bài toán này có thể chia thành những phần việc nhỏ nào có thể làm độc lập?",
+      "Quy luật lặp lại nhiều lần nhất ở đây là gì?",
+      "Chi tiết nào có thể vứt bỏ mà không ảnh hưởng đến kết quả cuối cùng?",
+      "Quy trình này có thể chuyển giao cho một người khác hoặc một con bot làm thay tôi không?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Alan Turing giải mã máy Enigma của Đức Quốc Xã",
+      "context": "Máy Enigma tạo ra 158 triệu triệu triệu khả năng mã hóa mỗi ngày, sức người không thể nào giải mã kịp trước nửa đêm.",
+      "execution": "Turing dùng tư duy thuật toán: Ông nhận diện mẫu (các bức điện luôn kết thúc bằng 'Heil Hitler' và dự báo thời tiết). Ông thiết kế cỗ máy Bombe chạy thuật toán loại trừ logic tự động để quét hàng triệu khả năng trong vài phút.",
+      "result": "Giải mã toàn bộ thông điệp tối mật của Đức, rút ngắn Thế chiến II ít nhất 2 năm và cứu sống hơn 14 triệu sinh mạng."
+    },
+    "fatalPitfall": "Cố gắng giải quyết toàn bộ mớ hỗn độn cùng một lúc mà không chịu phân rã thành các module nhỏ.",
+    "mindsetPractice": "Lấy một công việc bạn ghét làm nhất và viết nó thành một bảng quy trình SOP (Standard Operating Procedure) 5 bước rõ ràng để người khác có thể làm thay bạn.",
+    "lessonNumber": 36
+  },
+  {
+    "id": "lesson_ooda_loop",
+    "code": "STRAT-13",
+    "trackId": "strategy",
+    "trackName": "II. Chiến Lược & Quyết Định Sinh Tử",
+    "name": "Tư Duy Vòng Lặp OODA Thần Tốc",
+    "origName": "The OODA Loop (Observe - Orient - Decide - Act)",
+    "master": "Đại tá Không quân John Boyd (USAF Fighter Weapons School)",
+    "academicSource": "John Boyd, Destruction and Creation (1976); Patterns of Conflict (1986); The Essence of Winning and Losing.",
+    "icon": "zap",
+    "color": "from-amber-600 to-red-600",
+    "badge": "Tốc Độ Thích Ứng Thống Trị Chiến Trường",
+    "coreFormula": "QUAN SÁT (OBSERVE) ➔ ĐỊNH VỊ (ORIENT) ➔ QUYẾT ĐỊNH (DECIDE) ➔ HÀNH ĐỘNG (ACT) NHANH HƠN ĐỐI THỦ",
+    "axiom": "Trong mọi cuộc đối đầu, kẻ nào xoay chuyển vòng lặp nhận thức và thích nghi nhanh hơn sẽ bóp nghẹt và làm tê liệt đối phương từ bên trong não bộ.",
+    "summary": "Thuật toán chiến tranh của phi công tiêm kích Mỹ. Không phải kẻ mạnh nhất hay nhiều tiền nhất sẽ thắng, mà là kẻ quan sát thực tại mới, cập nhật mô hình tinh thần và hành động nhanh hơn khiến đối thủ rơi vào trạng thái bàng hoàng (Confusion).",
+    "philosophicalRoots": [
+      {
+        "figure": "John Boyd (1927 – 1997)",
+        "concept": "Huyền thoại 'Boyd 40 Giây'",
+        "detail": "Viên phi công chưa từng thua trận, thách thức mọi đối thủ từ vị trí bất lợi và luôn giành chiến thắng trong vòng 40 giây nhờ tốc độ xoay chuyển OODA."
+      },
+      {
+        "figure": "Tôn Tử (Binh Pháp)",
+        "concept": "Binh quý thần tốc · Bất ý xuất kỳ",
+        "detail": "Đánh vào chỗ đối phương không ngờ tới, hành động với tốc độ sấm sét."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Quan sát thực tại mới (Observe)",
+        "desc": "Thu thập dữ liệu thô liên tục mà không qua bộ lọc định kiến: Đối thủ vừa làm gì? Thị trường vừa đổi chiều ra sao?"
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Định vị lại thế giới quan (Orient - Bước quan trọng nhất)",
+        "desc": "Đập tan mô hình cũ, ghép dữ liệu mới vào kinh nghiệm và văn hóa để định vị lại ta đang đứng ở đâu."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Ra quyết định nhanh (Decide)",
+        "desc": "Chọn giả thuyết hành động tốt nhất hiện có, không chờ đợi thông tin hoàn hảo 100%."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Hành động quyết liệt & Tạo phản hồi (Act)",
+        "desc": "Thực thi chớp nhoáng để tạo ra thay đổi trên thực địa, quan sát phản ứng của đối phương và bắt đầu vòng lặp mới."
+      }
+    ],
+    "powerQuestions": [
+      "Thực tại ngoài kia vừa thay đổi điều gì mà tôi vẫn đang dùng giả định cũ để phán xét?",
+      "Làm sao để rút ngắn thời gian từ lúc nhận ra vấn đề đến lúc bấm nút hành động xuống 1/2?",
+      "Nước đi nào sẽ khiến đối thủ phải bối rối và rơi vào thế bị động chống đỡ?",
+      "Tôi có đang bị kẹt ở khâu suy nghĩ quá nhiều (Analysis Paralysis) mà không chịu hành động không?"
+    ],
+    "canonicalCase": {
+      "title": "Cách máy bay tiêm kích F-86 Sabre đánh bại MiG-15 trong Chiến tranh Triều Tiên",
+      "context": "Máy bay MiG-15 của Liên Xô bay nhanh hơn, leo cao hơn và trang bị pháo mạnh hơn F-86 của Mỹ.",
+      "execution": "Tuy nhiên, F-86 có buồng lái hình bong bóng tầm nhìn 360 độ (Observe tốt hơn) và hệ thống lái thủy lực đổi hướng cực nhanh (Orient/Act nhanh hơn). Phi công F-86 hoàn thành vòng lặp OODA nhanh hơn phi công MiG gấp nhiều lần.",
+      "result": "F-86 đạt tỷ lệ bắn hạ áp đảo 10:1 trước MiG-15 mặc dù thua kém về thông số kỹ thuật động cơ thô."
+    },
+    "fatalPitfall": "Bị kẹt cứng ở khâu Định vị (Orientation): Cố chấp bám víu vào kế hoạch cũ khi hoàn cảnh chiến trường đã thay đổi 180 độ.",
+    "mindsetPractice": "Khi gặp một sự cố bất ngờ trong ngày, hãy bấm giờ: Trong vòng 2 phút, hoàn thành cả 4 bước: Quan sát sự thật ➔ Chấp nhận nó ➔ Chọn giải pháp ➔ Làm ngay lập tức.",
+    "lessonNumber": 37
+  },
+  {
+    "id": "lesson_prophylaxis",
+    "code": "STRAT-14",
+    "trackId": "strategy",
+    "trackName": "II. Chiến Lược & Quyết Định Sinh Tử",
+    "name": "Tư Duy Phòng Ngừa Tuyệt Đối (Prophylaxis)",
+    "origName": "Prophylactic Thinking (Neutralizing Threats at the Root)",
+    "master": "Aron Nimzowitsch (My System, 1925) & Tigran Petrosian & Magnus Carlsen",
+    "academicSource": "Nimzowitsch, My System (1925); Dvoretsky, Secrets of Creative Thinking; Carlsen World Championship Matches (2013-2021).",
+    "icon": "shield-check",
+    "color": "from-emerald-600 to-teal-600",
+    "badge": "Bóp Nghẹt Hiểm Họa Từ Trong Trứng Nước",
+    "coreFormula": "DỰ ĐOÁN Ý ĐỒ TỐI THƯỢNG CỦA ĐỐI PHƯƠNG ➔ KHÓA CHẶT Ô CỜ CHIẾN LƯỢC TRƯỚC KHI HỌ KỊP RA ĐÒN",
+    "axiom": "Chiến thắng cao nhất không phải là đánh bại một đòn tấn công của đối thủ, mà là khiến đối thủ không bao giờ có thể tung ra đòn tấn công đó.",
+    "summary": "Nghệ thuật đỉnh cao của các Đại Kiện Tướng cờ vua và nhà chiến lược quân sự: Trước khi nghĩ đến việc ta muốn làm gì, hãy tự hỏi đối phương đang toan tính điều gì và đi một nước cờ triệt tiêu kế hoạch đó từ 5 nước trước.",
+    "philosophicalRoots": [
+      {
+        "figure": "Aron Nimzowitsch (1886 – 1935)",
+        "concept": "Hệ thống Cờ Vua Mới (My System)",
+        "detail": "Sáng lập khái niệm Prophylaxis: Sự phòng ngừa chủ động nhằm bóp nghẹt mọi nguồn năng lượng tự do của đối thủ."
+      },
+      {
+        "figure": "Tigran Petrosian (Vô Địch Thế Giới 1963–1969)",
+        "concept": "Vua Phòng Ngự Thép",
+        "detail": "Nổi tiếng với khả năng phát hiện mối nguy hiểm từ 10 nước trước và dập tắt nó nhẹ nhàng đến mức đối thủ không hiểu vì sao mình bị thua."
+      },
+      {
+        "figure": "Magnus Carlsen (Hiện đại)",
+        "concept": "Bóp nghẹt không gian & Ép Zugzwang",
+        "detail": "Dùng các nước đi phòng ngừa vi mô để tước đoạt toàn bộ nước đi có ích của đối phương, khiến họ tự sụp đổ."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Đặt mình vào tâm trí đối phương",
+        "desc": "Hoàn toàn gạt bỏ ý muốn của mình. Nhìn vào bàn cờ/thương trường từ góc nhìn của họ: 'Nếu bây giờ họ được đi 2 nước liên tiếp, họ sẽ làm gì?'"
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Xác định điểm tựa chiến lược (Strategic Outpost)",
+        "desc": "Tìm xem ô cờ, thị trường, hoặc nhân sự nào là chìa khóa để kế hoạch của họ thành công."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Thi triển nước đi phòng ngừa (Prophylactic Move)",
+        "desc": "Đi một nước cờ khóa chặt điểm tựa đó, hoặc gia cố điểm yếu của mình trước khi họ kịp nhận ra."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Tích lũy ưu thế bóp nghẹt",
+        "desc": "Khi đối thủ nhận ra kế hoạch bị phá sản và lúng túng, từ từ gia tăng áp lực không gian đưa họ vào thế Zugzwang."
+      }
+    ],
+    "powerQuestions": [
+      "Kế hoạch sâu xa và nguy hiểm nhất của đối thủ/đối tác hiện tại là gì?",
+      "Điểm yếu lớn nhất trong phòng tuyến của mình mà đối thủ có thể khai thác trong 6 tháng tới là gì?",
+      "Nước đi nào sẽ khiến mọi nỗ lực chuẩn bị của đối phương trở nên vô nghĩa?",
+      "Làm sao để hóa giải cuộc chiến mà không cần phải nổ súng đối đầu trực diện?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Magnus Carlsen đánh bại Fabiano Caruana trong trận Chung kết Thế giới",
+      "context": "Caruana là chuyên gia tính toán chiến thuật cực kỳ sắc bén, chuẩn bị khai cuộc với sự trợ giúp của siêu máy tính rất kỹ lưỡng.",
+      "execution": "Carlsen không tham gia vào các cuộc đấu chiến thuật sắc bén. Ông liên tục chơi các nước đi phòng ngừa chậm rãi, khóa chặt các cột mở, đổi Tốt có lợi và dập tắt mọi khả năng phản công của Caruana từ rất sớm.",
+      "result": "Caruana hoàn toàn bất lực vì không tìm thấy bất kỳ điểm tựa nào để tấn công, buộc phải chấp nhận thất bại trong loạt tie-break."
+    },
+    "fatalPitfall": "Quá mải mê tấn công phía trước mà bỏ quên một lỗ hổng phòng thủ phía sau lưng cho đối thủ phản đòn sát thủ.",
+    "mindsetPractice": "Trước khi bắt đầu một dự án lớn, hãy làm bài tập Pre-Mortem (Mổ xẻ trước khi chết): Tự hỏi 'Nếu 1 năm sau dự án này phá sản hoàn toàn, nguyên nhân sâu xa nhất là gì?' và giải quyết nó ngay hôm nay.",
+    "lessonNumber": 38
+  },
+  {
+    "id": "lesson_design_thinking",
+    "code": "CREAT-35",
+    "trackId": "creative",
+    "trackName": "VI. Sáng Tạo & Đột Phá Phi Tuyến",
+    "name": "Tư Duy Thiết Kế Đột Phá (Design Thinking)",
+    "origName": "Human-Centered Design Thinking",
+    "master": "David Kelley & Tim Brown (Stanford d.school & IDEO)",
+    "academicSource": "Herbert Simon, The Sciences of the Artificial (1969); Tim Brown, Change by Design (2009); Stanford d.school Design Thinking Bootleg.",
+    "icon": "palette",
+    "color": "from-pink-600 to-rose-600",
+    "badge": "Đổi Mới Sáng Tạo Lấy Con Người Làm Trung Tâm",
+    "coreFormula": "THẤU CẢM (EMPATHIZE) ➔ ĐỊNH NGHĨA (DEFINE) ➔ LÊN Ý TƯỞNG (IDEATE) ➔ BẢN MẪU (PROTOTYPE) ➔ THỬ NGHIỆM (TEST)",
+    "axiom": "Mọi sản phẩm vĩ đại đều không bắt đầu từ công nghệ cao siêu, mà bắt đầu từ sự thấu hiểu nỗi đau sâu thẳm của con người.",
+    "summary": "Quy trình sáng tạo chuẩn mực của Thung lũng Silicon và Đại học Stanford. Thay vì ngồi trong phòng lạnh suy đoán, người tư duy thiết kế đi vào đời sống thực tế, đồng cảm với nỗi đau của người dùng, làm bản mẫu thô trong 24 giờ và thử nghiệm liên tục.",
+    "philosophicalRoots": [
+      {
+        "figure": "David Kelley (Stanford d.school / IDEO)",
+        "concept": "Sáng Tạo Tự Tin (Creative Confidence)",
+        "detail": "Chứng minh bất kỳ ai cũng có thể sáng tạo nếu tuân thủ quy trình thấu cảm và thử nghiệm nhanh."
+      },
+      {
+        "figure": "Steve Jobs (Apple)",
+        "concept": "Giao lộ giữa Công nghệ & Nghệ thuật Nhân văn",
+        "detail": "Thiết kế không phải là vẻ bề ngoài trông như thế nào, thiết kế là cách nó vận hành và cảm xúc nó mang lại cho con người."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Thấu cảm sâu sắc (Empathize)",
+        "desc": "Quan sát và phỏng vấn người dùng thực tế. Cảm nhận sự thất vọng, đau đớn và mong muốn ngầm của họ mà họ không nói thành lời."
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Định nghĩa vấn đề cốt lõi (Define)",
+        "desc": "Cô đọng phát biểu vấn đề dưới dạng: '[Người dùng X] cần [Giải pháp Y] bởi vì [Hiểu biết sâu sắc Z]'."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Lên ý tưởng bùng nổ (Ideate)",
+        "desc": "Brainstorming không phán xét: Tạo ra 50-100 ý tưởng điên rồ nhất có thể để giải quyết vấn đề."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Làm bản mẫu thô (Prototype) & Thử nghiệm (Test)",
+        "desc": "Dùng bìa carton, giấy hoặc bản vẽ thô làm ra bản mẫu thử trong 24h. Đưa cho người dùng xài thử và lắng nghe phản hồi."
+      }
+    ],
+    "powerQuestions": [
+      "Nỗi đau lớn nhất khiến người dùng cảm thấy bực bội khi làm việc này là gì?",
+      "Làm sao chúng ta có thể tái định nghĩa vấn đề này theo một góc nhìn hoàn toàn mới?",
+      "Bản mẫu thử rẻ nhất, nhanh nhất mà tôi có thể làm trong hôm nay là gì?",
+      "Điều gì người dùng làm nhưng miệng họ lại nói điều hoàn toàn ngược lại?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Doug Dietz tái thiết kế máy chụp MRI cho trẻ em tại GE Healthcare",
+      "context": "Doug Dietz kinh hoàng khi thấy 80% trẻ em phải gây mê và khóc thét vì sợ hãi khi bước vào cỗ máy MRI lạnh lẽo như chiếc quan tài kêu ầm ĩ.",
+      "execution": "Ông dùng Tư duy thiết kế: Đến trường mầm non chơi với trẻ em, thấu hiểu nỗi sợ của chúng. Ông biến cỗ máy MRI thành 'Chuyến Phiêu Lưu Cướp Biển' và 'Tàu Vũ Trụ' với hình vẽ sinh động, nhân viên đóng vai thuyền trưởng kể chuyện.",
+      "result": "Tỷ lệ trẻ em phải gây mê giảm từ 80% xuống dưới 1%, trẻ em thậm chí còn hỏi bố mẹ 'Ngày mai con có thể quay lại chơi tiếp được không?'."
+    },
+    "fatalPitfall": "Yêu đắm đuối giải pháp của chính mình (Falling in love with your solution) thay vì yêu nỗi đau của khách hàng.",
+    "mindsetPractice": "Quan sát một người thân trong gia đình khi họ gặp khó khăn với một món đồ công nghệ hoặc việc nhà, và vẽ ra 3 giải pháp cải tiến trên một mẩu giấy.",
+    "lessonNumber": 39
+  },
+  {
+    "id": "lesson_scenario_planning",
+    "code": "FUTR-36",
+    "trackId": "strategy",
+    "trackName": "II. Chiến Lược & Quyết Định Sinh Tử",
+    "name": "Tư Duy Lập Kịch Bản Tương Lai (Scenario Planning)",
+    "origName": "Scenario Planning & Multiple Futures Thinking",
+    "master": "Herman Kahn (RAND Corporation) & Pierre Wack (Royal Dutch Shell)",
+    "academicSource": "Kahn, Thinking About the Unthinkable (1962); Pierre Wack, Scenarios: Uncharted Waters Ahead (HBR, 1985); Peter Schwartz, The Art of the Long View.",
+    "icon": "navigation",
+    "color": "from-purple-600 to-indigo-600",
+    "badge": "Làm Chủ Mọi Tương Lai Bất Định",
+    "coreFormula": "XÁC ĐỊNH 2 BIẾN SỐ BẤT ĐỊNH LỚN NHẤT ➔ LẬP MA TRẬN 4 KỊCH BẢN ➔ THIẾT KẾ CHIẾN LƯỢC SỐNG CÒN",
+    "axiom": "Đừng cố đoán trước chính xác tương lai nào sẽ xảy ra; hãy chuẩn bị sẵn sàng để chiến thắng trong BẤT KỲ tương lai nào diễn ra.",
+    "summary": "Phương pháp tư duy chiến lược giúp tập đoàn Shell vượt qua khủng hoảng dầu mỏ 1973. Thay vì dự báo một con số duy nhất, người tư duy kịch bản vẽ ra 4 thế giới khả dĩ khác nhau và thiết kế những quyết định có thể sống sót và thịnh vượng trong mọi kịch bản.",
+    "philosophicalRoots": [
+      {
+        "figure": "Herman Kahn (1922 – 1983)",
+        "concept": "Nghĩ về những điều không tưởng (Thinking the Unthinkable)",
+        "detail": "Nhà chiến lược tại RAND Corporation tiên phong mô phỏng các kịch bản chiến tranh hạt nhân và tương lai nhân loại."
+      },
+      {
+        "figure": "Pierre Wack (1922 – 1997)",
+        "concept": "Kịch bản Shell (Shell Scenarios)",
+        "detail": "Biến việc lập kịch bản từ bài tập học thuật thành vũ khí kinh doanh số 1 của tập đoàn dầu khí Shell."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Xác định câu hỏi chiến lược cốt tử",
+        "desc": "Ví dụ: 'Sự nghiệp / Công ty của mình sẽ ra sao trong 10 năm tới trước làn sóng AI?'"
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Tìm 2 động lực bất định quan trọng nhất",
+        "desc": "Chọn 2 yếu tố có tác động lớn nhất nhưng ít chắc chắn nhất (Ví dụ: Trục X = Tốc độ phát triển AI, Trục Y = Quy định pháp lý siết chặt hay thả lỏng)."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Dựng ma trận 4 góc phần tư (4 Scenarios)",
+        "desc": "Đặt tên sinh động cho 4 thế giới: Kịch bản 1 (Mùa hè rực rỡ), Kịch bản 2 (Mùa đông băng giá), Kịch bản 3 (Chiến tranh phân mảnh), Kịch bản 4 (Đột phá tự do)."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Kiểm tra khả năng chịu lực (Wind Tunnel Test)",
+        "desc": "Đặt kế hoạch hiện tại vào cả 4 kịch bản. Tìm kiếm những nước đi 'không hối tiếc' (No-regret moves) có lợi trong MỌI kịch bản."
+      }
+    ],
+    "powerQuestions": [
+      "Nếu kịch bản tồi tệ nhất xảy ra, điều gì sẽ giữ cho tôi không bị tiêu diệt?",
+      "Những dấu hiệu cảnh báo sớm (Early Warning Indicators) nào cho thấy tương lai đang trượt về kịch bản nào?",
+      "Nước đi nào có giá trị trong CẢ 4 kịch bản khác nhau?",
+      "Tôi có đang quá tự tin vào một dự báo duy nhất mà mù quáng trước các nguy cơ thiên nga đen không?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Royal Dutch Shell vượt lên dẫn đầu nhờ Kịch bản Khủng hoảng Dầu mỏ 1973",
+      "context": "Trước năm 1973, toàn bộ các công ty dầu mỏ đều dự báo giá dầu sẽ luôn ổn định và tăng trưởng nhẹ nhàng.",
+      "execution": "Pierre Wack tại Shell lập một kịch bản kỳ lạ: 'Chuyện gì xảy ra nếu các nước Ả Rập OPEC đoàn kết lại và cắt nguồn cung dầu?'. Họ chuẩn bị sẵn phương án ứng phó nếu giá dầu tăng vọt gấp 4 lần.",
+      "result": "Khi chiến tranh Yom Kippur nổ ra và giá dầu tăng phi mã, các hãng dầu khác rơi vào khủng hoảng tê liệt, riêng Shell bình tĩnh kích hoạt kịch bản chuẩn bị sẵn và nhảy từ vị trí số 7 lên vị trí số 2 toàn cầu."
+    },
+    "fatalPitfall": "Đồng nhất 'Kịch bản' với 'Dự báo': Lập kịch bản không phải để đoán tương lai, mà để huấn luyện não bộ không bao giờ bị sốc khi thực tế diễn ra.",
+    "mindsetPractice": "Lập ma trận 4 kịch bản cho công việc hiện tại của bạn trong 3 năm tới: Trục X (Thu nhập tăng/giảm), Trục Y (Ngành nghề phát triển/suy thoái) và viết ra 1 hành động bảo vệ cho mỗi góc.",
+    "lessonNumber": 40
   }
 ];
-
-// Giữ lại alias cho tương thích ngược
-window.THINKING_MENTAL_MODELS_12 = window.THINKING_MASTER_LESSONS_34.slice(0, 12);
-
-window.THINKING_LEVELS_7 = [
-  {
-    level: 1,
-    id: "level_1_factual",
-    title: "Cấp Độ 1: Sự Thật & Mô Tả Thực Tại",
-    subtitle: "Factual & Descriptive Inquiry (Căn Bản Nhập Môn)",
-    badge: "Level 1 • Sự Thật Thô",
-    color: "from-emerald-500 to-teal-600",
-    border: "border-emerald-500/40",
-    bgBadge: "bg-emerald-500/20 text-emerald-300",
-    icon: "clipboard-list",
-    target: "Thu thập dữ kiện khách quan, làm rõ định nghĩa và kiểm chứng sự thật không pha trộn cảm xúc.",
-    coreMindset: "Trước khi vội vàng phán xét hay tìm giải pháp, hãy xác định xem thực tế CHÍNH XÁC điều gì đang xảy ra. 90% sự hiểu lầm và thất bại bắt nguồn từ việc tranh cãi về những định nghĩa mơ hồ hoặc dữ liệu sai lệch.",
-    coreQuestions: [
-      { q: "Chính xác thì điều gì đang xảy ra ở đây?", note: "Tách bạch hành vi thực tế ra khỏi suy đoán." },
-      { q: "Dữ liệu, con số hoặc bằng chứng cụ thể chứng minh điều này là gì?", note: "Đo lường định lượng thay vì cảm tính định tính." },
-      { q: "Định nghĩa chuẩn xác của khái niệm chúng ta đang bàn là gì?", note: "Khóa chặt ngữ nghĩa để tránh cãi nhau vì bất đồng thuật ngữ." },
-      { q: "Sự việc này xảy ra ở đâu, khi nào và những ai trực tiếp liên quan?", note: "Thiết lập bối cảnh không gian - thời gian chuẩn xác." }
-    ],
-    beforeAfter: {
-      weak: "Sao dạo này công ty làm ăn chán thế nhỉ?",
-      elevated: "Doanh thu và biên lợi nhuận ròng của công ty tháng này giảm bao nhiêu phần trăm so với cùng kỳ năm ngoái, và sụt giảm ở nhóm khách hàng nào?"
-    },
-    cognitiveTrap: "Bẫy Ngụy Biên Cảm Tính (Affect Heuristic): Nhầm lẫn cảm xúc cá nhân hoặc tin đồn với dữ liệu thực tế đã được kiểm chứng.",
-    masterQuote: "\"Không có dữ liệu, bạn chỉ là một người nữa mang theo ý kiến cá nhân.\" — W. Edwards Deming"
-  },
-  {
-    level: 2,
-    id: "level_2_causal",
-    title: "Cấp Độ 2: Cơ Chế & Chuỗi Nhân Quả",
-    subtitle: "Causal & Mechanism Inquiry (Phân Tích Căn Nguyên)",
-    badge: "Level 2 • Cơ Chế Vận Hành",
-    color: "from-cyan-500 to-blue-600",
-    border: "border-cyan-500/40",
-    bgBadge: "bg-cyan-500/20 text-cyan-300",
-    icon: "git-commit",
-    target: "Truy tìm mắt xích nguyên nhân gốc rễ, phân biệt nguyên nhân bề mặt và đòn bẩy kích hoạt.",
-    coreMindset: "Một triệu chứng chỉ là vết thương ngoài da. Người có tư duy sắc bén không dừng lại ở câu hỏi 'Chuyện gì' mà liên tục truy vấn 'Tại sao' để tìm ra guồng máy cơ học đang vận hành bên dưới.",
-    coreQuestions: [
-      { q: "Nguyên nhân bề mặt (Proximate Cause) là gì và Nguyên nhân gốc rễ (Root Cause) là gì?", note: "Tránh chữa cháy tạm thời khiến vấn đề tái phát." },
-      { q: "Kỹ thuật 5 Whys: Tại sao điều đó lại xảy ra? (Hỏi sâu 5 lần liên tiếp)", note: "Đào qua 5 tầng nguyên nhân để chạm tới bản chất cơ cấu." },
-      { q: "Biến số nào nếu thay đổi sẽ kéo theo toàn bộ kết quả thay đổi?", note: "Xác định biến độc lập trọng yếu (Key Driver)." },
-      { q: "Cơ chế nào kết nối giữa hành động X và hậu quả Y?", note: "Làm rõ đường truyền động lực học thay vì giả định tương quan là nhân quả." }
-    ],
-    beforeAfter: {
-      weak: "Tại sao tôi học mãi mà không nhớ được từ vựng?",
-      elevated: "Cơ chế mã hóa thông tin của não bộ tôi đang thiếu bước nào: thiếu hình ảnh mỏ neo, thiếu truy hồi chủ động (Active Recall), hay khoảng cách ngắt quãng (Spaced Repetition) chưa đúng nhịp?"
-    },
-    cognitiveTrap: "Bẫy Tương Quan Nhầm Nhân Quả (Cum Hoc Ergo Propter Hoc): Thấy hai sự việc xảy ra cùng lúc thì vội kết luận cái này sinh ra cái kia.",
-    masterQuote: "\"Để giải quyết một vấn đề vĩnh viễn, bạn phải tiêu diệt nguyên nhân gốc rễ, không phải cắt tỉa những chiếc lá triệu chứng.\" — Sakichi Toyoda"
-  },
-  {
-    level: 3,
-    id: "level_3_first_principles",
-    title: "Cấp Độ 3: Tư Duy Nguyên Lý Đầu Tiên",
-    subtitle: "First Principles Inquiry (Tước Bỏ Giả Định Vay Mượn)",
-    badge: "Level 3 • Nguyên Lý Sơ Khởi",
-    color: "from-blue-600 to-indigo-600",
-    border: "border-blue-500/40",
-    bgBadge: "bg-blue-500/20 text-blue-300",
-    icon: "atom",
-    target: "Phân rã vấn đề về các sự thật nền tảng không thể bẻ gãy, đoạn tuyệt với việc bắt chước máy móc.",
-    coreMindset: "Hầu hết mọi người suy nghĩ theo phép tương tự (Reasoning by Analogy): 'Người ta làm thế nào thì mình làm thế ấy'. Bậc thầy tư duy nguyên lý đầu tiên tước bỏ toàn bộ quy ước xã hội, bóc tách về các định luật vật lý và chân lý tối thiểu để tái thiết từ con số 0.",
-    coreQuestions: [
-      { q: "Điều gì ở đây chắc chắn đúng 100% về mặt bản chất mà không phụ thuộc vào ý kiến của bất kỳ ai?", note: "Xác định các tiên đề cứng (Hard Axioms)." },
-      { q: "Chúng ta đang ngầm thừa nhận những giả định nào mà chưa bao giờ tự mình kiểm chứng lại?", note: "Lôi những 'niềm tin mù quáng' ra ánh sáng phản biện." },
-      { q: "Nếu phân rã toàn bộ vấn đề này thành các thành phần nguyên tử nhỏ nhất, chúng bao gồm những gì và giá vốn thực của chúng là bao nhiêu?", note: "Cách Elon Musk giảm giá thành pin Tesla và tên lửa Falcon 9." },
-      { q: "Tại sao người ta lại làm theo cách này? Do bản chất bắt buộc hay chỉ là thói quen kế thừa từ quá khứ?", note: "Giải phóng tư duy khỏi sức ỳ lịch sử." }
-    ],
-    beforeAfter: {
-      weak: "Làm sao để mở chuỗi cà phê cạnh tranh được với Highlands hay Starbucks?",
-      elevated: "Bản chất tối thượng của một tách cà phê về mặt sinh hóa và trải nghiệm con người là gì (Caffeine + Không gian làm việc + Trạng thái kích thích não bộ)? Làm sao cung cấp trải nghiệm đó với chi phí cận biên bằng 0 mà không cần thuê mặt bằng đắt đỏ?"
-    },
-    cognitiveTrap: "Bẫy Lối Mòn Nhận Thức (Status Quo Bias): Cho rằng cách làm hiện tại là tối ưu chỉ vì nó đã tồn tại từ lâu.",
-    masterQuote: "\"Hãy đun sôi vấn đề xuống những chân lý cơ bản nhất, và lập luận đi lên từ đó, thay vì lý luận theo kiểu bắt chước.\" — Elon Musk & Aristotle"
-  },
-  {
-    level: 4,
-    id: "level_4_inversion",
-    title: "Cấp Độ 4: Tư Duy Đảo Ngược & Vấn Đáp Socratic",
-    subtitle: "Inversion & Socratic Dialectic (Lật Ngược Thế Cờ)",
-    badge: "Level 4 • Đảo Ngược Vấn Đề",
-    color: "from-purple-600 to-pink-600",
-    border: "border-purple-500/40",
-    bgBadge: "bg-purple-500/20 text-purple-300",
-    icon: "refresh-cw",
-    target: "Tìm kiếm sự thành công bằng cách tránh né triệt để thất bại; dùng phương pháp thẩm vấn Socrates để làm lung lay sự tự mãn.",
-    coreMindset: "\"Nghịch đảo, luôn luôn nghịch đảo!\" — Carl Jacobi & Charlie Munger. Thay vì cố gắng trở nên thông minh phi thường, hãy học cách không làm những điều ngu xuẩn. Đi kèm là nghệ thuật vấn đáp Socrates: đặt câu hỏi để đối phương tự nhận ra lỗ hổng trong niềm tin của chính mình.",
-    coreQuestions: [
-      { q: "Nếu tôi muốn dự án/cuộc đời này thất bại thảm hại nhất có thể, tôi sẽ phải làm những điều ngu xuẩn nào?", note: "Lập danh sách tử huyệt và tránh xa chúng bằng mọi giá." },
-      { q: "Bằng chứng hoặc dữ liệu nào xuất hiện sẽ lập tức chứng minh giả thuyết của tôi hoàn toàn sai?", note: "Tư duy kiểm chứng giả thuyết của Karl Popper (Falsifiability)." },
-      { q: "Nếu giả thiết ngược lại hoàn toàn đúng thì thế giới sẽ trông như thế nào?", note: "Phá vỡ góc nhìn một chiều." },
-      { q: "Tại sao người thông minh nhất lại không đồng ý với tôi trong vấn đề này? Luận điểm mạnh nhất của họ là gì?", note: "Thử thách Tư duy Người rơm (Steel-manning the opposition)." }
-    ],
-    beforeAfter: {
-      weak: "Làm sao để duy trì hôn nhân hạnh phúc bền lâu?",
-      elevated: "Những hành vi, thói quen và lời nói nào chắc chắn 100% sẽ phá nát một cuộc hôn nhân nhanh nhất, và làm sao để chúng tôi tuyệt đối loại trừ những điều đó mỗi ngày?"
-    },
-    cognitiveTrap: "Bẫy Thiên Lệch Xác Nhận (Confirmation Bias): Chỉ tìm kiếm bằng chứng củng cố định kiến có sẵn và phớt lờ các dấu hiệu cảnh báo ngược lại.",
-    masterQuote: "\"Tất cả những gì tôi muốn biết là tôi sẽ chết ở đâu, để tôi không bao giờ bước chân tới đó.\" — Charlie Munger"
-  },
-  {
-    level: 5,
-    id: "level_5_systems",
-    title: "Cấp Độ 5: Tư Duy Cấp Hệ Thống & Tác Động Bậc Cao",
-    subtitle: "Systems Thinking & Second-Order Effects (Nhìn Thấu Mạng Lưới)",
-    badge: "Level 5 • Hiệu Ứng Bậc 2, 3",
-    color: "from-amber-500 to-orange-600",
-    border: "border-amber-500/40",
-    bgBadge: "bg-amber-500/20 text-amber-300",
-    icon: "network",
-    target: "Nhìn thấu mạng lưới đa biến số, dự phóng hậu quả ngoài dự tính và tìm kiếm điểm đòn bẩy thay đổi hệ thống.",
-    coreMindset: "Người tầm thường chỉ thấy tác động bậc 1 (First-order effect): 'Nếu làm X thì được Y ngay trước mắt'. Bậc thầy hệ thống nhìn thấu tác động bậc 2, bậc 3 và vòng lặp phản hồi (Feedback Loops) sau 6 tháng, 3 năm: 'Và rồi sau đó thì sao?' (And then what?).",
-    coreQuestions: [
-      { q: "Và rồi sau đó thì sao? (And then what?): Hậu quả bậc 2 và bậc 3 của quyết định này sau 1 năm, 5 năm là gì?", note: "Ngăn chặn bẫy ngắn hạn hại dài hạn." },
-      { q: "Hành động này có tạo ra Hiệu Ứng Ngược (Cobra Effect - muốn diệt rắn lại làm rắn sinh sôi) không?", note: "Nhận diện hậu quả ngoài ý muốn (Unintended Consequences)." },
-      { q: "Đâu là Vòng lặp củng cố (Reinforcing Loop) tạo đà và Vòng lặp cân bằng (Balancing Loop) kìm hãm?", note: "Phân tích lực cản và đà tăng trưởng của hệ thống." },
-      { q: "Đâu là Điểm đòn bẩy cao nhất (High Leverage Point) chỉ cần tác động một lực nhỏ nhưng xoay chuyển toàn bộ cục diện?", note: "Nguyên lý đòn bẩy Archimedes trong quản trị và tư duy." }
-    ],
-    beforeAfter: {
-      weak: "Chúng ta giảm giá sốc 50% để đánh bại đối thủ và giành thị phần!",
-      elevated: "Nếu giảm giá 50%, đối thủ sẽ phản ứng ra sao (tác động bậc 2)? Biên lợi nhuận toàn ngành bị bào mòn thế nào? Liệu có thu hút tệp khách hàng độc hại chỉ hám rẻ làm hủy hoại giá trị thương hiệu dài hạn không (tác động bậc 3)?"
-    },
-    cognitiveTrap: "Bẫy Tư Duy Cận Thị Bậc 1: Thỏa mãn tức thì với lợi ích trước mắt mà không thấy quả bom nổ chậm ở phía sau.",
-    masterQuote: "\"Hầu hết các vấn đề phức tạp ngày nay đều xuất phát từ những giải pháp đơn giản của ngày hôm qua.\" — Peter Senge"
-  },
-  {
-    level: 6,
-    id: "level_6_reframing",
-    title: "Cấp Độ 6: Tái Cấu Trúc Khung Nhìn & Đột Phá Giả Thuyết",
-    subtitle: "Reframing & Lateral Paradigm Shift (Chuyển Dịch Góc Nhìn)",
-    badge: "Level 6 • Tái Đóng Khung",
-    color: "from-rose-600 to-red-600",
-    border: "border-rose-500/40",
-    bgBadge: "bg-rose-500/20 text-rose-300",
-    icon: "maximize-2",
-    target: "Phát hiện ra bài toán đang giải vốn là bài toán sai; chuyển hóa điểm yếu chí tử thành lợi thế độc tôn.",
-    coreMindset: "Cách bạn đóng khung câu hỏi quyết định 99% không gian giải pháp. Nếu đóng khung hẹp, bạn chỉ tìm thấy giải pháp tầm thường. Thay đổi câu hỏi là thay đổi toàn bộ luật chơi.",
-    coreQuestions: [
-      { q: "Liệu chúng ta có đang hùng hục đi giải đúng đáp án cho một CÂU HỎI SAI không?", note: "Thử thách giá trị của chính bài toán hiện tại." },
-      { q: "Nếu rào cản lớn nhất này biến mất hoàn toàn, bài toán thực sự sẽ trở thành gì?", note: "Giải phóng trí tưởng tượng khỏi các giới hạn giả tạo." },
-      { q: "Làm thế nào để biến chính điểm yếu lớn nhất của chúng ta thành vũ khí cạnh tranh độc tôn không ai sao chép được?", note: "Nghệ thuật Nhu đạo trong kinh doanh và chiến lược." },
-      { q: "Sự thật quan trọng nào mà hầu như rất ít người đồng ý với bạn? (Peter Thiel's Question)", note: "Khai quật mỏ vàng bí mật của thời đại." }
-    ],
-    beforeAfter: {
-      weak: "Làm sao để làm cái thang máy này chạy nhanh hơn khi người ta liên tục phàn nàn là thang quá chậm?",
-      elevated: "Vấn đề thực sự không phải là tốc độ thang máy, mà là sự sốt ruột và buồn chán của người đứng đợi. Làm sao để thời gian chờ đợi trở nên thú vị và hữu ích? (Giải pháp: Lắp gương lớn và màn hình tin tức vào sảnh thang máy!)."
-    },
-    cognitiveTrap: "Bẫy Đóng Khung Hẹp (Narrow Framing): Mắc kẹt trong lựa chọn nhị nguyên 'Làm A hay không làm A' thay vì mở rộng sang 'Làm sao để đạt được cả A và B'."
-    ,masterQuote: "\"Nếu tôi có một giờ để cứu hành tinh, tôi sẽ dành 55 phút để xác định đúng câu hỏi và 5 phút để giải nó.\" — Albert Einstein"
-  },
-  {
-    level: 7,
-    id: "level_7_monster_prof",
-    title: "Cấp Độ 7: Cấp Độ Giáo Sư Khủng / Đại Thụ Học Thuật",
-    subtitle: "Monster Professor & Epistemic Frontier (Biên Giới Bản Thể & Nhận Thức Luận)",
-    badge: "Level 7 • ĐẠI GIÁO SƯ KHỦNG 👑",
-    color: "from-amber-400 via-rose-500 to-purple-600",
-    border: "border-amber-400/60 shadow-amber-500/20 shadow-lg",
-    bgBadge: "bg-gradient-to-r from-amber-500/30 to-purple-500/30 text-amber-200 border border-amber-400/50 font-black",
-    icon: "crown",
-    target: "Truy vấn hệ tiên đề sâu nhất của khoa học và tư tưởng; liên kết cấu trúc đồng hình giữa các đại ngành; tạo ra bước nhảy chuyển dịch hệ hình (Paradigm Shift).",
-    coreMindset: "Ở đẳng cấp cao nhất của trí tuệ con người, câu hỏi không còn nhằm mục đích 'giải quyết vấn đề' mà nhằm 'khai sinh ra vũ trụ tư tưởng mới'. Đây là câu hỏi của Einstein khi cưỡi chùm ánh sáng, của Gödel khi chứng minh định lý bất toàn, của Newton khi nhìn quả táo rơi nối với Mặt Trăng.",
-    coreQuestions: [
-      { q: "Hệ tiên đề (Axioms) và giả định bản thể luận (Ontology) nào đang ngầm đỡ dưới toàn bộ lý thuyết này, và điều gì xảy ra nếu hệ tiên đề đó không hoàn chỉnh?", note: "Tư duy đục thủng bức tường tiên đề (như Hình học phi-Euclid)." },
-      { q: "Đâu là Cấu trúc sâu bất biến (Deep Invariant Isomorphism) liên kết giữa ba ngành khoa học tưởng chừng hoàn toàn đối lập (Sinh học, Kinh tế học, Khoa học Máy tính)?", note: "Tư duy siêu liên ngành (Polymathic Synthesis)." },
-      { q: "Câu hỏi nào nếu được giải quyết sẽ làm sụp đổ toàn bộ mô hình tư duy hiện có và mở ra một cuộc cách mạng khoa học mới?", note: "Điểm kỳ dị nhận thức (Epistemological Singularity)." },
-      { q: "Giới hạn của chính công cụ đo lường và cấu trúc ngôn ngữ của chúng ta trong việc mô tả thực tại này là gì?", note: "Tư duy siêu nhận thức (Metacognition & Wittgenstein's limits of language)." }
-    ],
-    beforeAfter: {
-      weak: "Làm sao tối ưu hóa công thức trọng lực của Newton để tính quỹ đạo sao Thủy chuẩn xác hơn?",
-      elevated: "Điều gì sẽ xảy ra nếu Trọng Lực hoàn toàn KHÔNG PHẢI là một lực hút như Newton giả định, mà thực chất là độ cong hình học của chính không gian - thời gian do năng lượng và khối lượng uốn nắn nên? (Thuyết Tương Đối Tổng Quát Einstein)."
-    },
-    cognitiveTrap: "Bẫy Ngạo Mạn Học Thuật & Độc Đoán Giáo Điều: Tin rằng hệ thống tri thức hiện tại đã hoàn hảo và không gì có thể vượt qua nó.",
-    masterQuote: "\"Người thông minh có câu trả lời hay. Người có trí tuệ vĩ đại biết đặt CÂU HỎI KHAI SÁNG THẾ GIỚI.\" — Khuyết danh"
-  }
-];
-
-
-window.THINKING_QUESTION_ELEVATOR_CASES = [
-  {
-    id: "case_wealth",
-    topic: "Tài Chính & Khởi Nghiệp",
-    icon: "coins",
-    originalQuestion: "Làm sao để tôi kiếm được nhiều tiền hơn bây giờ?",
-    levels: [
-      { level: 1, title: "Level 1 (Sự thật):", q: "Chính xác thì thu nhập hàng tháng từ các nguồn hiện tại của tôi là bao nhiêu, chi tiêu cố định là bao nhiêu, và tôi có kỹ năng cụ thể nào đo lường được trên thị trường?" },
-      { level: 2, title: "Level 2 (Cơ chế):", q: "Tiền thực chất là gì? Tiền là thước đo giá trị trao đổi mà thị trường trả cho giải pháp của bạn. Hiện tại giải pháp của tôi đang phục vụ được cho bao nhiêu người và giải quyết nỗi đau lớn cỡ nào?" },
-      { level: 3, title: "Level 3 (Nguyên lý đầu tiên):", q: "Thu nhập = [Giá trị tạo ra cho mỗi người] x [Số lượng người được phục vụ] x [Khả năng giữ lại giá trị]. Làm sao phân rã 3 biến số này và loại bỏ hoàn toàn việc bán thời gian lấy tiền lương 1-1?" },
-      { level: 4, title: "Level 4 (Đảo ngược Munger):", q: "Những hành vi nào chắc chắn 100% sẽ đẩy tôi vào cảnh khánh kiệt, nợ nần và mất khả năng thanh toán? (Chi tiêu vượt thu, đòn bẩy tài chính quá mức, đầu tư vào thứ không hiểu). Làm sao để triệt tiêu toàn bộ những nguy cơ đó trước tiên?" },
-      { level: 5, title: "Level 5 (Hệ thống & Bậc cao):", q: "Nếu tôi tăng thu nhập gấp 10 lần nhờ đòn bẩy công nghệ/mã nguồn, hậu quả bậc 2 đối với sức khỏe, quan hệ gia đình và cơ cấu thuế là gì? Đâu là cỗ máy tự vận hành (flywheel) có thể tiếp tục sinh dòng tiền kể cả khi tôi đang ngủ?" },
-      { level: 6, title: "Level 6 (Tái cấu trúc khung):", q: "Thay vì hỏi 'Làm sao kiếm tiền cho bản thân', hãy hỏi: 'Vấn đề nhức nhối nhất của 10.000 doanh nghiệp vừa và nhỏ mà chưa ai thèm giải quyết tử tế là gì?' Khi giải quyết được việc đó, tiền tự động chảy về như một phụ phẩm tất yếu." },
-      { level: 7, title: "Level 7 (Giáo sư khủng):", q: "Cấu trúc sâu của giá trị trong kỷ nguyên AI và tự động hóa là gì? Khi chi phí biên của thông tin và trí tuệ nhân tạo giảm về 0, đâu là tài sản bản thể duy nhất mà con người sẵn sàng đánh đổi sự khan hiếm để sở hữu (Sự tin cậy tuyệt đối, Danh tiếng đạo đức, hay Trải nghiệm hiện sinh không thể sao chép)?" }
-    ]
-  },
-  {
-    id: "case_memory",
-    topic: "Siêu Trí Nhớ & Học Tập",
-    icon: "brain",
-    originalQuestion: "Làm sao để học thuộc nhanh và nhớ lâu không bị quên?",
-    levels: [
-      { level: 1, title: "Level 1 (Sự thật):", q: "Chính xác thì tài liệu tôi cần nhớ dài bao nhiêu trang/bao nhiêu câu, thời hạn kiểm tra là khi nào, và phương pháp hiện tại tôi đang dùng là đọc vẹt lặp đi lặp lại hay có ghi chép?" },
-      { level: 2, title: "Level 2 (Cơ chế):", q: "Bộ não sinh học ghi nhớ thông qua cơ chế khớp thần kinh (Synapses) và trí nhớ làm việc (Working Memory). Quá trình chuyển từ trí nhớ ngắn hạn sang dài hạn qua hồi hải mã (Hippocampus) cần những tín hiệu kích thích cụ thể nào?" },
-      { level: 3, title: "Level 3 (Nguyên lý đầu tiên):", q: "Bản chất tiến hóa hàng triệu năm của não người là chỉ ưu tiên nhớ: Vị trí không gian (để tìm thức ăn), Hình ảnh ấn tượng/cảm xúc mạnh (để tránh thú dữ), và Cấu trúc liên kết. Làm sao dịch chuyển mọi văn bản trừu tượng thành Tọa độ không gian (Cung điện Loci) và Hình ảnh cảm xúc cường điệu?" },
-      { level: 4, title: "Level 4 (Đảo ngược):", q: "Cách nhanh nhất để một người quên sạch 100% kiến thức vừa đọc sau 24 giờ là gì? (Đọc thụ động, không kiểm tra lại, lướt điện thoại ngay sau khi học, thiếu ngủ). Làm sao loại trừ toàn bộ các hành vi này?" },
-      { level: 5, title: "Level 5 (Hệ thống & Bậc cao):", q: "Hệ thống nhịp ngắt quãng (Spaced Repetition: 1 ngày - 3 ngày - 7 ngày - 30 ngày) tác động thế nào tới Đường cong quên lãng Ebbinghaus? Làm sao xây dựng vòng lặp phản hồi tự động nhắc lại những câu yếu nhất mà không tốn công ôn lại câu đã thuộc?" },
-      { level: 6, title: "Level 6 (Tái cấu trúc khung):", q: "Thay vì 'Cố gắng nhét kiến thức vào não', hãy chuyển thành 'Tìm cách rút thông tin ra khỏi não (Active Retrieval)' và 'Dạy lại cho một đứa trẻ 10 tuổi (Feynman Technique)'. Khi bạn không thể giải thích đơn giản, bạn chưa hiểu bản chất." },
-      { level: 7, title: "Level 7 (Giáo sư khủng):", q: "Bản chất của tri thức con người có phải là việc lưu trữ dữ liệu cô lập không, hay là việc kiến tạo một 'Ma trận Mạng lưới Ý niệm' (Conceptual Semantic Web)? Làm sao để một câu Kinh Thánh hay một nguyên lý triết học trở thành một mắt xích mỏ neo kết nối và chiếu sáng toàn bộ hành vi, quyết định và nhân sinh quan trong đời thực?" }
-    ]
-  },
-  {
-    id: "case_conflict",
-    topic: "Lãnh Đạo & Xung Đột Con Người",
-    icon: "users",
-    originalQuestion: "Làm sao để nhân viên/đối tác nghe lời và làm đúng ý tôi?",
-    levels: [
-      { level: 1, title: "Level 1 (Sự thật):", q: "Chính xác thì họ đã làm sai quy trình nào? Tiêu chuẩn công việc đã được văn bản hóa cụ thể bằng KPI rõ ràng chưa hay chỉ là kỳ vọng ngầm trong đầu tôi?" },
-      { level: 2, title: "Level 2 (Cơ chế):", q: "Động lực nào chi phối hành vi của họ lúc này: Họ không biết cách làm (thiếu kỹ năng), không thể làm (thiếu tài nguyên), hay không muốn làm (thiếu động lực lợi ích)?" },
-      { level: 3, title: "Level 3 (Nguyên lý đầu tiên):", q: "Con người không bao giờ hành động vì mục tiêu của người khác, họ chỉ hành động vì lợi ích và giá trị bản thân họ tin tưởng. Mục tiêu của tôi có thực sự trùng khớp với động lực nội tại (Intrinsic Motivation) của họ không?" },
-      { level: 4, title: "Level 4 (Đảo ngược):", q: "Làm thế nào để biến đội ngũ này thành những kẻ chống đối ngầm, bất mãn và tìm cách phá hoại công việc nhanh nhất? (Độc đoán, kiểm soát vi mô, cướp công, chỉ trích công khai). Tôi có đang vô tình phạm phải điều nào trong số đó không?" },
-      { level: 5, title: "Level 5 (Hệ thống):", q: "Cơ cấu khen thưởng và phạt hiện tại đang khuyến khích hành vi nào? (Hiệu ứng Peltzman: Thưởng cái gì người ta sẽ tối ưu hóa cái đó, kể cả gian lận). Làm sao thiết kế luật chơi để việc làm đúng luôn mang lại lợi ích lớn nhất cho họ?" },
-      { level: 6, title: "Level 6 (Tái cấu trúc khung):", q: "Đừng cố biến họ thành bản sao nghe lời răm rắp. Câu hỏi đúng là: 'Làm thế nào để tạo ra một bối cảnh (Context) mà ở đó họ có đủ quyền tự chủ, năng lực và trách nhiệm để tự đưa ra quyết định còn xuất sắc hơn cả tôi?'" },
-      { level: 7, title: "Level 7 (Giáo sư khủng):", q: "Bản chất quyền lực trong tổ chức là gì nếu không phải là sự tự nguyện ủy thác niềm tin? Làm sao xây dựng một hệ thống văn hóa tự tiến hóa (Self-Organizing Complex Adaptive System) nơi mà trí tuệ tập thể vượt xa giới hạn nhận thức của bất kỳ cá nhân lãnh đạo đơn lẻ nào?" }
-    ]
-  }
-];
-
-
-window.THINKING_PRACTICE_SCENARIOS = [
-  {
-    id: "scen_1",
-    title: "Tình huống 1: Cơ Hội Đầu Tư Siêu Lợi Nhuận",
-    context: "Một người quen giới thiệu cho bạn một dự án ủy thác cam kết lợi nhuận 30%/tháng với công nghệ AI giao dịch tự động không bao giờ lỗ.",
-    questionToAsk: "Để lột trần bản chất sự việc, câu hỏi nào mang sức mạnh tư duy cao nhất?",
-    options: [
-      { text: "Dự án này cần nạp tối thiểu bao nhiêu tiền và rút lãi vào thứ mấy hàng tuần?", level: 1, explanation: "Đây là câu hỏi Level 1 (Sự thật thô) nhưng quá ngây thơ, đã vội vàng chấp nhận tiền đề của kẻ lừa đảo." },
-      { text: "Các nhà đầu tư trước đó đã kiếm được bao nhiêu tiền rồi, có ảnh chụp màn hình chuyển khoản không?", level: 1, explanation: "Vẫn là Level 1, dễ dàng bị thao túng bởi bằng chứng giả mạo và tâm lý bầy đàn." },
-      { text: "Nếu thuật toán này thực sự kiếm được 30%/tháng không rủi ro, theo lãi kép sau 3 năm họ sẽ giàu hơn cả Warren Buffett và Apple, vậy TẠI SAO họ phải đi huy động vài triệu bạc lẻ từ người ngoài thay vì tự vay ngân hàng với lãi 1%/tháng để ôm trọn?", level: 3, isBest: true, explanation: "XUẤT SẮC! Đây là câu hỏi Level 3 & Level 4 (Nguyên lý đầu tiên + Đảo ngược Munger). Nó đánh thẳng vào mâu thuẫn cốt tử của mô hình lừa đảo ponzi." },
-      { text: "Công ty của bạn có giấy phép đăng ký kinh doanh ở đâu?", level: 1, explanation: "Giấy phép kinh doanh có thể mua hoặc thành lập giả ở nước ngoài rất dễ dàng, không chứng minh được tính xác thực của thuật toán." }
-    ]
-  },
-  {
-    id: "scen_2",
-    title: "Tình huống 2: Bế Tắc Học Tập & Trí Nhớ",
-    context: "Bạn chuẩn bị bước vào kỳ thi quan trọng với 500 trang kiến thức chuyên ngành phức tạp, hiện tại bạn chỉ còn 2 tuần và cảm thấy quá tải trầm trọng.",
-    questionToAsk: "Câu hỏi nào giúp bạn xoay chuyển tình thế ngay lập tức?",
-    options: [
-      { text: "Làm sao để uống thuốc bổ não hay thức trắng đêm uống bò húc để học được 18 tiếng mỗi ngày?", level: 1, explanation: "Câu hỏi bề mặt tai hại, chỉ chuốc lấy sự suy sụp thể chất và não bộ tê liệt." },
-      { text: "Theo nguyên lý Pareto 80/20 và First Principles: Đâu là 20% cấu trúc lõi mang tính trụ cột quyết định 80% điểm số của kỳ thi này, và làm sao chuyển chúng thành Cung Điện Không Gian để ôn truy hồi ngắt quãng?", level: 5, isBest: true, explanation: "CHÍNH XÁC! Kết hợp giữa Pareto (Level 5), Nguyên lý đầu tiên (Level 3) và Kỹ thuật Siêu trí nhớ thực chiến để tạo đòn bẩy tối thượng." },
-      { text: "Tại sao giáo viên lại ra đề khó và ác với sinh viên như vậy?", level: 1, explanation: "Câu hỏi than vãn đóng vai nạn nhân, không tạo ra bất kỳ giá trị hành động nào." },
-      { text: "Có bạn nào trong lớp có tóm tắt sẵn không cho mình xin với?", level: 2, explanation: "Dựa dẫm vào tóm tắt của người khác mà không tự xử lý dữ liệu qua não mình thì vào phòng thi sẽ quên sạch." }
-    ]
-  },
-  {
-    id: "scen_3",
-    title: "Tình huống 3: Bẫy Chi Phí Chìm (Sunk Cost Fallacy)",
-    context: "Bạn đã đổ 3 năm thanh xuân và 500 triệu vào một dự án kinh doanh thua lỗ liên tục. Nhóm của bạn đang bàn xem có nên vay thêm 200 triệu để 'gỡ gạc' tiếp không.",
-    questionToAsk: "Câu hỏi sắc bén nào của Charlie Munger sẽ cứu mạng bạn lúc này?",
-    options: [
-      { text: "Chúng ta đã bỏ ra 500 triệu rồi, giờ bỏ thì mất trắng à?", level: 1, explanation: "Đây chính là triệu chứng kinh điển của Bẫy chi phí chìm: để quá khứ đã mất quyết định tương lai." },
-      { text: "Nếu ngày hôm nay tôi hoàn toàn mới tinh bước vào công ty này với tư cách CEO mới được thuê ngoài và KHÔNG HỀ CÓ bất kỳ ràng buộc cảm xúc nào với số tiền 500 triệu đã mất: Liệu tôi có bỏ ra 200 triệu để đầu tư vào mô hình này không?", level: 4, isBest: true, explanation: "BẬC THẦY ĐẢO NGƯỢC! Đây là câu hỏi kinh điển mà Andy Grove đã hỏi Gordon Moore khi cứu sống tập đoàn Intel năm 1985 để dũng cảm từ bỏ mảng thẻ nhớ sang chip vi xử lý." },
-      { text: "Làm sao để vay được ngân hàng lãi suất thấp nhất?", level: 2, explanation: "Chỉ là câu hỏi kỹ thuật bề mặt, tiếp tục nuôi dưỡng một con tàu đắm." },
-      { text: "Thầy bói bảo năm nay tôi tam tai, có nên cúng giải hạn không?", level: 0, explanation: "Né tránh trách nhiệm và buông xuôi tư duy lý tính." }
-    ]
-  }
-];
-
+window.THINKING_MASTER_LESSONS_40 = window.THINKING_MASTER_LESSONS_34;

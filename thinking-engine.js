@@ -1,3 +1,31 @@
+
+// ==========================================
+// TEXTBOOK SEQUENTIAL NAVIGATION HELPERS
+// ==========================================
+function goToPreviousThinkingLesson() {
+  const lessons = window.THINKING_MASTER_LESSONS_34 || [];
+  if (!currentActiveLessonModalId) return;
+  const currIdx = lessons.findIndex(l => l.id === currentActiveLessonModalId);
+  if (currIdx > 0) {
+    openLessonDetailModal(lessons[currIdx - 1].id);
+  }
+}
+
+function goToNextThinkingLesson() {
+  const lessons = window.THINKING_MASTER_LESSONS_34 || [];
+  if (!currentActiveLessonModalId) return;
+  const currIdx = lessons.findIndex(l => l.id === currentActiveLessonModalId);
+  if (currIdx < lessons.length - 1) {
+    openLessonDetailModal(lessons[currIdx + 1].id);
+  }
+}
+
+function jumpToThinkingLesson(lessonId) {
+  if (lessonId) {
+    openLessonDetailModal(lessonId);
+  }
+}
+
 // =========================================================================
 // THƯ VIỆN ĐỘNG CƠ TƯ DUY & NGHỆ THUẬT ĐẶT CÂU HỎI (THINKING ENGINE V2)
 // HỖ TRỢ TRẢI NGHIỆM ĐẠI HỌC VIỆN TƯ DUY TOÀN CẦU VỚI 34 BÀI HỌC CHUYÊN SÂU
@@ -77,6 +105,9 @@ function openLessonDetailModal(lessonId) {
 
   const progress = getThinkingProgress();
   const isMastered = !!(progress.masteredModels && progress.masteredModels[lessonId]);
+  const currIdx = lessons.findIndex(l => l.id === lessonId);
+  const isFirst = currIdx <= 0;
+  const isLast = currIdx >= lessons.length - 1;
 
   let modalEl = document.getElementById('thinkingLessonModal');
   if (!modalEl) {
@@ -89,19 +120,45 @@ function openLessonDetailModal(lessonId) {
   modalEl.classList.remove('hidden');
   modalEl.innerHTML = `
     <div class="relative w-full max-w-4xl bg-slate-900 border border-purple-500/40 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 max-h-[92vh] overflow-y-auto text-slate-200">
-      <!-- TOP ACTION BAR -->
-      <div class="flex items-center justify-between border-b border-slate-800 pb-4">
-        <div class="flex items-center gap-3">
-          <span class="px-3 py-1 rounded-full text-xs font-black bg-purple-500/20 text-purple-300 border border-purple-500/40">
+      <!-- TOP ACTION & TEXTBOOK CHAPTER NAVIGATION BAR -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="px-3 py-1 rounded-full text-xs font-black bg-amber-500/20 text-amber-300 border border-amber-500/40">
+            BÀI ${lesson.lessonNumber || (lessons.indexOf(lesson) + 1)} / ${lessons.length}
+          </span>
+          <span class="px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40">
             ${lesson.code}
           </span>
-          <span class="text-xs font-bold text-slate-400">
+          <span class="text-xs font-bold text-slate-400 hidden md:inline">
             ${lesson.trackName}
           </span>
         </div>
-        <button onclick="closeLessonDetailModal()" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition-all">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
+
+        <!-- Sequential Chapter Steppers -->
+        <div class="flex items-center gap-2">
+          <button onclick="goToPreviousThinkingLesson()" ${isFirst ? 'disabled' : ''} title="Bài Trước" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white text-xs font-bold transition-all flex items-center gap-1 border border-slate-700 ${isFirst ? 'opacity-40 cursor-not-allowed' : ''}">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Bài Trước</span>
+          </button>
+
+          <!-- Direct Jump Dropdown -->
+          <select onchange="jumpToThinkingLesson(this.value)" class="bg-slate-950 border border-slate-800 text-white text-xs rounded-xl px-2.5 py-1.5 font-bold focus:outline-none focus:border-purple-500 max-w-[140px] sm:max-w-[180px]">
+            ${lessons.map((l, i) => `
+              <option value="${l.id}" ${l.id === lesson.id ? 'selected' : ''}>
+                Bài ${i+1}: ${l.name}
+              </option>
+            `).join('')}
+          </select>
+
+          <button onclick="goToNextThinkingLesson()" ${isLast ? 'disabled' : ''} title="Bài Tiếp Theo" class="px-3 py-1.5 rounded-xl bg-purple-600/80 hover:bg-purple-600 text-white text-xs font-bold transition-all flex items-center gap-1 shadow-md ${isLast ? 'opacity-40 cursor-not-allowed' : ''}">
+            <span class="hidden sm:inline">Bài Sau</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+
+          <button onclick="closeLessonDetailModal()" title="Đóng bài học" class="w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition-all ml-1">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
       </div>
 
       <!-- HEADER TITLE -->
@@ -282,7 +339,7 @@ function renderThinkingView() {
             Khoa Học Tư Duy & Nghệ Thuật Đặt Câu Hỏi
           </h2>
           <div class="text-xs sm:text-sm font-semibold text-purple-300 uppercase tracking-widest">
-            34 Chuyên Đề Hàn Lâm Chuẩn Quốc Tế • Thang 7 Cấp Độ Câu Hỏi Socratic
+            40 Chuyên Đề Thuật Toán Hàn Lâm Chuẩn Quốc Tế • Thang 7 Cấp Độ Câu Hỏi Socratic
           </div>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed pt-1">
             Tổng hợp tinh hoa tư duy của nhân loại được dịch thuật chuẩn xác từ các tài liệu học thuật gốc tiếng Anh (MIT, Oxford, Stanford, các nhà khoa học Nobel). Mỗi chuyên đề được trang bị một <strong>Thuật toán tư duy 4 bước</strong> để bạn bóc tách và giải quyết bất kỳ vấn đề thực tế nào ngoài đời.
@@ -312,7 +369,7 @@ function renderThinkingView() {
             : 'bg-slate-900/90 hover:bg-slate-800 text-slate-400 hover:text-slate-200 border border-slate-800'
         }">
           <i data-lucide="book-open" class="w-4 h-4 text-purple-400"></i>
-          <span>1. Bách Khoa 34 Bài Học Tư Duy (${totalLessons})</span>
+          <span>1. Bách Khoa 40 Chuyên Đề Thuật Toán (${totalLessons})</span>
         </button>
 
         <button onclick="switchThinkingSubTab('levels')" class="px-4 py-2.5 rounded-xl transition-all flex items-center gap-2 whitespace-nowrap ${
