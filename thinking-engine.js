@@ -120,6 +120,18 @@ function openLessonDetailModal(lessonId) {
         </div>
       </div>
 
+      <!-- CÔNG THỨC TOÁN HỌC / THUẬT TOÁN CỐT LÕI (NẾU CÓ) -->
+      ${lesson.coreFormula ? `
+        <div class="p-4 rounded-2xl bg-slate-950 border border-amber-500/40 space-y-1.5">
+          <div class="text-[10px] font-mono font-bold text-amber-400 uppercase tracking-widest flex items-center gap-1.5">
+            <i data-lucide="binary" class="w-3.5 h-3.5 text-amber-400"></i> CÔNG THỨC VẬN HÀNH THUẬT TOÁN NÃO BỘ
+          </div>
+          <div class="text-xs sm:text-sm font-mono font-bold text-white bg-slate-900/90 p-3 rounded-xl border border-slate-800 text-center text-amber-300">
+            ${lesson.coreFormula}
+          </div>
+        </div>
+      ` : ''}
+
       <!-- TIÊN ĐỀ CỐT LÕI -->
       <div class="p-5 rounded-2xl bg-gradient-to-r from-purple-950/30 to-indigo-950/30 border border-purple-500/40 space-y-2">
         <div class="text-xs font-bold text-purple-300 uppercase tracking-wider flex items-center gap-2">
@@ -132,6 +144,27 @@ function openLessonDetailModal(lessonId) {
           ${lesson.summary}
         </p>
       </div>
+
+      <!-- CỘI NGUỒN TRIẾT HỌC & LỊCH SỬ (NẾU CÓ) -->
+      ${lesson.philosophicalRoots ? `
+        <div class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
+          <div class="text-xs font-black text-cyan-300 uppercase tracking-wide flex items-center gap-2">
+            <i data-lucide="landmark" class="w-4 h-4 text-cyan-400"></i> Cội Nguồn Triết Học & Các Bậc Thầy Sáng Lập:
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            ${lesson.philosophicalRoots.map(r => `
+              <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
+                <div class="text-xs font-bold text-white flex items-center gap-1.5">
+                  <i data-lucide="user-check" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+                  ${r.figure}
+                </div>
+                <div class="text-[11px] font-semibold text-cyan-300">${r.concept}</div>
+                <p class="text-[11px] text-slate-400 leading-relaxed">${r.detail}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : ''}
 
       <!-- THUẬT TOÁN 4 BƯỚC THỰC THI -->
       <div class="space-y-4">
@@ -451,9 +484,14 @@ function renderThinkingCurriculumTab() {
                 <div class="space-y-4">
                   <!-- TOP BADGE & CODE -->
                   <div class="flex items-center justify-between gap-2">
-                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black bg-purple-500/20 text-purple-300 border border-purple-500/40">
-                      ${lesson.code}
-                    </span>
+                    <div class="flex items-center gap-1.5">
+                      <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40">
+                        BÀI ${allLessons.indexOf(lesson) + 1}
+                      </span>
+                      <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40">
+                        ${lesson.code}
+                      </span>
+                    </div>
                     <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${
                       isMastered
                         ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'

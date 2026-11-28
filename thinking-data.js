@@ -57,56 +57,75 @@ window.THINKING_TRACKS_7 = [
 
 window.THINKING_MASTER_LESSONS_34 = [
   {
-    "id": "lesson_first_principles",
-    "code": "LOGIC-01",
-    "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Tư Duy Nguyên Lý Đầu Tiên",
-    "origName": "First Principles Thinking (Reasoning from First Principles)",
-    "master": "Aristotle (Physics, Metaphysics) & René Descartes (Discourse on Method) & Elon Musk",
-    "academicSource": "Aristotle, Posterior Analytics; Descartes, Discourse on the Method (1637); Physics-based reasoning in aerospace engineering.",
-    "icon": "atom",
-    "color": "from-blue-600 via-indigo-600 to-cyan-500",
-    "badge": "Giải Phẫu Chân Lý Tuyệt Đối",
-    "axiom": "Một chân lý nền tảng là một tiên đề tự thân đúng đắn, không thể suy diễn từ bất kỳ điều gì khác và không thể phân rã thêm được nữa.",
-    "summary": "Đập tan tư duy suy luận theo phép loại suy (bắt chước người khác). Tháo dỡ bài toán về các hạt sự thật cơ bản nhất của vật lý/toán học, rồi tự mình lắp ráp giải pháp từ con số 0.",
-    "algorithm": [
-      {
-        "step": 1,
-        "title": "Cô lập & Nghi vấn toàn bộ giả định",
-        "desc": "Viết ra vấn đề và liệt kê mọi niềm tin hiện có. Với mỗi niềm tin, hỏi: 'Đây là sự thật vật lý bắt buộc hay chỉ là tập quán xã hội vì người ta làm vậy?'"
-      },
-      {
-        "step": 2,
-        "title": "Giải phẫu về các hạt cơ bản không thể chia cắt",
-        "desc": "Tiếp tục phân rã cho đến khi chạm tới các định luật cơ bản nhất: chi phí vật liệu thô, định luật nhiệt động lực học, giới hạn thời gian thực tế."
-      },
-      {
-        "step": 3,
-        "title": "Thiết kế giải pháp mới từ số 0 (Zero-base synthesis)",
-        "desc": "Không nhìn sang đối thủ hay tiền lệ. Tự hỏi: 'Chỉ với các viên gạch chân lý này, cách tối ưu nhất để kết hợp chúng lại thành kết quả là gì?'"
-      },
-      {
-        "step": 4,
-        "title": "Kiểm tra đòn bẩy vượt trội 10x",
-        "desc": "So sánh giải pháp mới với phương thức truyền thống về tốc độ, chi phí và hiệu quả. Nếu không vượt trội gấp nhiều lần, tiếp tục bóc tách sâu hơn."
-      }
-    ],
-    "powerQuestions": [
-      "Nếu cả thế giới chưa từng ai giải bài toán này, mình sẽ bắt đầu từ sự thật vật lý cơ bản nào?",
-      "Điều gì ở đây chỉ là ý kiến, thói quen hoặc giáo điều của số đông mà không hề có bằng chứng khoa học bắt buộc?",
-      "Chi phí cấu thành tối thiểu thực sự của các thành phần nguyên tử ở đây là bao nhiêu?",
-      "Làm sao để tạo ra kết quả này với chỉ 1/10 chi phí hiện tại?"
-    ],
-    "canonicalCase": {
-      "title": "Cách Elon Musk chế tạo tên lửa Falcon 9 của SpaceX",
-      "context": "Khi Musk muốn mua tên lửa sang Nga, người ta báo giá 65 triệu USD một quả. Mọi người đều nói ngành hàng không vũ trụ đắt đỏ là điều hiển nhiên.",
-      "execution": "Musk dùng Nguyên lý đầu tiên: Một quả tên lửa gồm những vật liệu gì? Nhôm, titan, sợi carbon, đồng. Chi phí nguyên liệu thô trên sàn giao dịch kim loại là bao nhiêu? Chỉ khoảng 2% giá trị bán của tên lửa! 98% chi phí còn lại là do quy trình sản xuất cồng kềnh, quan liêu và thầu phụ của các tập đoàn cũ.",
-      "result": "Musk quyết định tự mua nguyên liệu thô, tự dựng dây chuyền sản xuất tên lửa tại chỗ, hạ giá phóng tên lửa xuống 10 lần và thống trị ngành hàng không vũ trụ toàn cầu."
+  "id": "lesson_first_principles",
+  "lessonNumber": 1,
+  "code": "LOGIC-01",
+  "trackId": "logic",
+  "trackName": "I. Logic & Nguyên Lý Bản Chất",
+  "name": "Tư Duy Nguyên Lý Đầu Tiên",
+  "origName": "First Principles Thinking (Reasoning from First Principles)",
+  "master": "Aristotle (Physics, Metaphysics) · René Descartes (Discourse on Method) · Elon Musk",
+  "academicSource": "Aristotle, Posterior Analytics (Cuốn I & II); René Descartes, Discourse on the Method (1637); Elon Musk Aerospace Engineering Interviews (2012-2024).",
+  "icon": "atom",
+  "color": "from-blue-600 via-indigo-600 to-cyan-500",
+  "badge": "BÀI 1: GIẢI PHẪU CHÂN LÝ TUYỆT ĐỐI",
+  "coreFormula": "VẤN ĐỀ PHỨC TẠP ➔ PHÂN RÃ THÀNH CÁC HẠT SỰ THẬT CƠ BẢN (KHÔNG THỂ CHIA CẮT) ➔ TÁI DỰNG TỪ CON SỐ 0",
+  "axiom": "Một chân lý nền tảng là một tiên đề tự thân đúng đắn, không thể suy diễn từ bất kỳ điều gì khác và không thể phân rã thêm được nữa.",
+  "summary": "Đập tan tư duy suy luận theo phép loại suy (bắt chước người khác). Tháo dỡ bài toán về các hạt sự thật cơ bản nhất của vật lý/toán học, rồi tự mình lắp ráp giải pháp từ con số 0 để tạo ra bước nhảy vọt 10x.",
+  "philosophicalRoots": [
+    {
+      "figure": "Aristotle (384 – 322 TCN)",
+      "concept": "Định nghĩa Tiên đề Đầu tiên (First Cause / Archē)",
+      "detail": "Aristotle chỉ ra rằng nếu bạn cứ giải thích một điều bằng một điều khác, bạn sẽ rơi vào vòng lặp suy thoái vô hạn (Infinite Regress). Do đó, tư duy bắt buộc phải dừng lại ở những 'Tiên đề tự thân đúng' - những điều hiển nhiên không cần chứng minh thêm."
     },
-    "fatalPitfall": "Lỗi suy luận theo loại suy (Reasoning by Analogy): 'Chúng tôi làm thế vì công ty X làm thế' hoặc 'Từ trước tới nay ngành này vẫn vận hành như vậy'.",
-    "mindsetPractice": "Chọn một khoản chi phí hoặc một công việc bạn đang làm hàng ngày. Phân tách nó ra thành thời gian/vật liệu thô và tự hỏi: 'Nếu làm lại từ số 0, mình có thể cắt giảm 70% các bước thừa thãi không?'."
+    {
+      "figure": "René Descartes (1596 – 1650)",
+      "concept": "Phương pháp Hoài nghi Tuyệt đối (Methodic Doubt)",
+      "detail": "Descartes quyết định đập vỡ toàn bộ những gì ông từng tin. Ông nghi ngờ mọi thứ: giác quan, sách vở, truyền thống. Cuối cùng, ông tìm ra hạt nhân không thể nghi ngờ: 'Tôi đang nghi ngờ, nghĩa là tôi đang tư duy. Tôi tư duy nên tôi tồn tại' (Cogito, ergo sum)."
+    },
+    {
+      "figure": "Elon Musk (Hiện đại)",
+      "concept": "Kỹ thuật Đảo ngược Chi phí Vật liệu Thô",
+      "detail": "Musk áp dụng vật lý vào kinh doanh: Thay vì chấp nhận giá thị trường, ông bóc tách sản phẩm thành các nguyên tố trong bảng tuần hoàn hóa học và tính giá nguyên liệu thô để tự sản xuất với giá rẻ hơn 10 lần."
+    }
+  ],
+  "algorithm": [
+    {
+      "step": 1,
+      "title": "Bước 1: Cô lập & Nghi vấn toàn bộ giả định",
+      "desc": "Viết ra vấn đề của bạn lên giấy. Liệt kê mọi niềm tin hiện có của bạn và số đông. Với mỗi niềm tin, hỏi dồn: 'Đây là sự thật vật lý bắt buộc hay chỉ là thói quen do người ta xưa nay làm vậy?'"
+    },
+    {
+      "step": 2,
+      "title": "Bước 2: Giải phẫu về các hạt cơ bản không thể chia cắt",
+      "desc": "Tiếp tục dùng câu hỏi 'Tại sao?' và 'Cấu tạo từ cái gì?' để phân rã vấn đề cho đến khi chạm tới đáy của các định luật cơ bản: chi phí vật liệu thô, định luật vật lý, giới hạn toán học và thời gian thực tế."
+    },
+    {
+      "step": 3,
+      "title": "Bước 3: Tái thiết kế giải pháp mới từ số 0 (Zero-Base Synthesis)",
+      "desc": "Hoàn toàn nhắm mắt trước đối thủ cạnh tranh hoặc tiền lệ. Tự hỏi: 'Nếu trên đời chưa từng có ai làm cái này, chỉ với các hạt chân lý trên bàn, cách thông minh và ngắn nhất để ghép chúng lại thành kết quả là gì?'"
+    },
+    {
+      "step": 4,
+      "title": "Bước 4: Kiểm tra đòn bẩy vượt trội 10x",
+      "desc": "So sánh giải pháp mới với phương thức truyền thống về tốc độ, chi phí và hiệu quả. Nếu không vượt trội gấp nhiều lần, tiếp tục bóc tách sâu hơn."
+    }
+  ],
+  "powerQuestions": [
+    "Nếu cả thế giới chưa từng ai giải bài toán này, mình sẽ bắt đầu từ sự thật vật lý cơ bản nào?",
+    "Điều gì ở đây chỉ là ý kiến, thói quen hoặc giáo điều của số đông mà không hề có bằng chứng khoa học bắt buộc?",
+    "Chi phí cấu thành tối thiểu thực sự của các thành phần nguyên tử ở đây là bao nhiêu?",
+    "Làm sao để tạo ra kết quả này với chỉ 1/10 chi phí hiện tại?"
+  ],
+  "canonicalCase": {
+    "title": "Cách Elon Musk chế tạo pin Tesla và tên lửa Falcon 9",
+    "context": "Năm 2002, khi Musk muốn mua tên lửa sang Nga, các nhà thầu báo giá 65 triệu USD một quả. Năm 2008, các chuyên gia pin nói pin xe điện không thể rẻ hơn 600 USD/kWh vì thị trường định giá như vậy.",
+    "execution": "Musk dùng Nguyên lý đầu tiên: Một bộ pin gồm những vật liệu gì? Niken, coban, nhôm, than chì, lithium và vỏ thép. Nếu mua các chất này trên sàn giao dịch kim loại London, giá là bao nhiêu? Chỉ khoảng 80 USD/kWh! 85% giá thành còn lại là do trung gian, thầu phụ và quy trình lạc hậu. Musk tự xây nhà máy Gigafactory để xử lý nguyên liệu tại chỗ.",
+    "result": "Tesla hạ giá pin xuống dưới 100 USD/kWh, mở toang kỷ nguyên xe điện toàn cầu. SpaceX hạ giá phóng tên lửa từ 65 triệu USD xuống dưới 10 triệu USD, chiếm 80% tải trọng vũ trụ của nhân loại."
   },
+  "fatalPitfall": "Lỗi suy luận theo loại suy (Reasoning by Analogy): 'Chúng tôi làm thế vì công ty X làm thế' hoặc 'Từ trước tới nay ngành này vẫn vận hành như vậy'. Đây là cái bẫy ru ngủ khiến 99% con người trở thành bản sao mờ nhạt của người khác.",
+  "mindsetPractice": "Chọn một khoản chi phí hoặc một thói quen bạn đang làm hàng ngày. Phân tách nó ra thành thời gian/vật liệu thô và tự hỏi: 'Nếu làm lại từ số 0, mình có thể cắt giảm 70% các bước thừa thãi không?'."
+},
   {
     "id": "lesson_deductive_reasoning",
     "code": "LOGIC-02",
