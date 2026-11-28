@@ -124,7 +124,7 @@ function openLessonDetailModal(lessonId) {
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div class="flex items-center gap-2 flex-wrap">
           <span class="px-3 py-1 rounded-full text-xs font-black bg-amber-500/20 text-amber-300 border border-amber-500/40">
-            BÀI ${lesson.lessonNumber || (lessons.indexOf(lesson) + 1)} / ${lessons.length}
+            ${lesson.sectionNumber ? `PHẦN ${lesson.sectionNumber === 1 ? 'I' : lesson.sectionNumber} · ` : ''}BÀI ${lesson.lessonNumber || (lessons.indexOf(lesson) + 1)} ${lesson.sectionNumber === 1 ? '/ 6' : `/ ${lessons.length}`}
           </span>
           <span class="px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40">
             ${lesson.code}
@@ -543,7 +543,7 @@ function renderThinkingCurriculumTab() {
                   <div class="flex items-center justify-between gap-2">
                     <div class="flex items-center gap-1.5">
                       <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40">
-                        BÀI ${allLessons.indexOf(lesson) + 1}
+                        ${lesson.sectionNumber ? `PHẦN ${lesson.sectionNumber === 1 ? 'I' : lesson.sectionNumber} · ` : ''}BÀI ${lesson.lessonNumber || (allLessons.indexOf(lesson) + 1)}
                       </span>
                       <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-purple-500/20 text-purple-300 border border-purple-500/40">
                         ${lesson.code}

@@ -1,7 +1,7 @@
 // =========================================================================
 // BÁCH KHOA TOÀN THƯ TƯ DUY & NGHỆ THUẬT ĐẶT CÂU HỎI QUỐC TẾ (THINKING DATA)
 // 40 CHUYÊN ĐỀ THUẬT TOÁN HÀN LÂM CHUẨN XÁC 100% TỪ TÀI LIỆU GỐC THẾ GIỚI
-// KÈM HỆ THỐNG 7 CẤP ĐỘ CÂU HỎI TỪ CĂN BẢN ĐẾN GIÁO SƯ KHỦNG
+// PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ GỒM 6 BÀI HỌC GỐC RỄ BẤT BIẾN
 // =========================================================================
 
 window.THINKING_TRACKS_7 = [
@@ -13,7 +13,7 @@ window.THINKING_TRACKS_7 = [
   },
   {
     "id": "logic",
-    "name": "I. Logic & Nguyên Lý Bản Chất",
+    "name": "PHẦN I: TƯ DUY LOGIC (6 BÀI CHUẨN GỐC)",
     "icon": "atom",
     "count": 6
   },
@@ -57,226 +57,410 @@ window.THINKING_TRACKS_7 = [
 
 window.THINKING_MASTER_LESSONS_34 = [
   {
-    "id": "lesson_first_principles",
+    "id": "lesson_deductive_reasoning",
     "lessonNumber": 1,
+    "sectionNumber": 1,
     "code": "LOGIC-01",
     "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Tư Duy Nguyên Lý Đầu Tiên",
-    "origName": "First Principles Thinking (Reasoning from First Principles)",
-    "master": "Aristotle (Physics, Metaphysics) · René Descartes (Discourse on Method) · Elon Musk",
-    "academicSource": "Aristotle, Posterior Analytics (Cuốn I & II); René Descartes, Discourse on the Method (1637); Elon Musk Aerospace Engineering Interviews (2012-2024).",
-    "icon": "atom",
-    "color": "from-blue-600 via-indigo-600 to-cyan-500",
-    "badge": "BÀI 1: GIẢI PHẪU CHÂN LÝ TUYỆT ĐỐI",
-    "coreFormula": "VẤN ĐỀ PHỨC TẠP ➔ PHÂN RÃ THÀNH CÁC HẠT SỰ THẬT CƠ BẢN (KHÔNG THỂ CHIA CẮT) ➔ TÁI DỰNG TỪ CON SỐ 0",
-    "axiom": "Một chân lý nền tảng là một tiên đề tự thân đúng đắn, không thể suy diễn từ bất kỳ điều gì khác và không thể phân rã thêm được nữa.",
-    "summary": "Đập tan tư duy suy luận theo phép loại suy (bắt chước người khác). Tháo dỡ bài toán về các hạt sự thật cơ bản nhất của vật lý/toán học, rồi tự mình lắp ráp giải pháp từ con số 0 để tạo ra bước nhảy vọt 10x.",
+    "trackName": "PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ",
+    "name": "Logic Diễn Dịch & Tam Đoạn Luận",
+    "origName": "Deductive Logic & Syllogism",
+    "master": "Aristotle (Prior Analytics - Bộ Organon) · Gottfried Wilhelm Leibniz",
+    "academicSource": "Aristotle, Organon (Prior Analytics, Cuốn I & II); Russell & Whitehead, Principia Mathematica (1910); Formal Propositional Logic.",
+    "icon": "arrow-down-right",
+    "color": "from-blue-600 via-indigo-600 to-purple-600",
+    "badge": "PHẦN I · BÀI 1 / 6: TÍNH TẤT YẾU 100%",
+    "coreFormula": "∀x (P(x) → Q(x)) ∧ P(a) ⟹ Q(a) · [TIỀN ĐỀ LỚN + TIỀN ĐỀ NHỎ = KẾT LUẬN TẤT YẾU 100%]",
+    "axiom": "Nếu các tiền đề là chân thực và cấu trúc suy luận hợp lệ, thì kết luận bắt buộc phải đúng 100%, không có bất kỳ ngoại lệ nào trong toàn bộ vũ trụ.",
+    "summary": "Phương pháp tư duy đi từ chân lý phổ quát chung đã được kiểm chứng để rút ra kết luận tất yếu cho trường hợp cá biệt. Đây là vũ khí tối thượng giúp bộ não lập luận không tì vết, miễn nhiễm với sự lừa dối và ngụy biện.",
     "philosophicalRoots": [
       {
         "figure": "Aristotle (384 – 322 TCN)",
-        "concept": "Định nghĩa Tiên đề Đầu tiên (First Cause / Archē)",
-        "detail": "Aristotle chỉ ra rằng nếu bạn cứ giải thích một điều bằng một điều khác, bạn sẽ rơi vào vòng lặp suy thoái vô hạn (Infinite Regress). Do đó, tư duy bắt buộc phải dừng lại ở những 'Tiên đề tự thân đúng' - những điều hiển nhiên không cần chứng minh thêm."
+        "concept": "Tam Đoạn Luận Cổ Điển (Categorical Syllogism)",
+        "detail": "Sáng lập hệ thống logic hình thức đầu tiên trong lịch sử nhân loại, chứng minh rằng sự thật có thể đạt được bằng cấu trúc lập luận thuần túy."
       },
       {
-        "figure": "René Descartes (1596 – 1650)",
-        "concept": "Phương pháp Hoài nghi Tuyệt đối (Methodic Doubt)",
-        "detail": "Descartes quyết định đập vỡ toàn bộ những gì ông từng tin. Ông nghi ngờ mọi thứ: giác quan, sách vở, truyền thống. Cuối cùng, ông tìm ra hạt nhân không thể nghi ngờ: 'Tôi đang nghi ngờ, nghĩa là tôi đang tư duy. Tôi tư duy nên tôi tồn tại' (Cogito, ergo sum)."
+        "figure": "Gottfried Wilhelm Leibniz (1646 – 1716)",
+        "concept": "Đại Số Suy Luận (Calculus Ratiocinator)",
+        "detail": "Mơ ước biến mọi tranh chấp của con người thành phép tính toán logic: 'Khi có bất đồng, hãy ngồi xuống và nói: Chúng ta hãy cùng tính toán!'."
       },
       {
-        "figure": "Elon Musk (Hiện đại)",
-        "concept": "Kỹ thuật Đảo ngược Chi phí Vật liệu Thô",
-        "detail": "Musk áp dụng vật lý vào kinh doanh: Thay vì chấp nhận giá thị trường, ông bóc tách sản phẩm thành các nguyên tố trong bảng tuần hoàn hóa học và tính giá nguyên liệu thô để tự sản xuất với giá rẻ hơn 10 lần."
+        "figure": "Bertrand Russell (1872 – 1970)",
+        "concept": "Nguyên Lý Toán Học (Principia Mathematica)",
+        "detail": "Chứng minh rằng toàn bộ toán học có thể được suy diễn hoàn toàn từ các định đề logic hình thức căn bản."
       }
     ],
     "algorithm": [
       {
         "step": 1,
-        "title": "Bước 1: Cô lập & Nghi vấn toàn bộ giả định",
-        "desc": "Viết ra vấn đề của bạn lên giấy. Liệt kê mọi niềm tin hiện có của bạn và số đông. Với mỗi niềm tin, hỏi dồn: 'Đây là sự thật vật lý bắt buộc hay chỉ là thói quen do người ta xưa nay làm vậy?'"
+        "title": "Bước 1: Xác lập Tiền Đề Lớn (Major Premise)",
+        "desc": "Tìm một quy luật phổ quát đã được chứng minh là đúng đắn không thể bàn cãi (Ví dụ: 'Mọi mô hình tài chính trả lãi 30%/tháng mà không có sản phẩm thực đều là lừa đảo Ponzi')."
       },
       {
         "step": 2,
-        "title": "Bước 2: Giải phẫu về các hạt cơ bản không thể chia cắt",
-        "desc": "Tiếp tục dùng câu hỏi 'Tại sao?' và 'Cấu tạo từ cái gì?' để phân rã vấn đề cho đến khi chạm tới đáy của các định luật cơ bản: chi phí vật liệu thô, định luật vật lý, giới hạn toán học và thời gian thực tế."
+        "title": "Bước 2: Xác lập Tiền Đề Nhỏ (Minor Premise)",
+        "desc": "Đặt đối tượng hoặc trường hợp cụ thể đang xem xét vào phạm vi của Tiền đề lớn (Ví dụ: 'Dự án X đang mời bạn tham gia cam kết trả lãi 30%/tháng và không có sản phẩm thực')."
       },
       {
         "step": 3,
-        "title": "Bước 3: Tái thiết kế giải pháp mới từ số 0 (Zero-Base Synthesis)",
-        "desc": "Hoàn toàn nhắm mắt trước đối thủ cạnh tranh hoặc tiền lệ. Tự hỏi: 'Nếu trên đời chưa từng có ai làm cái này, chỉ với các hạt chân lý trên bàn, cách thông minh và ngắn nhất để ghép chúng lại thành kết quả là gì?'"
+        "title": "Bước 3: Rút ra Kết Luận Tất Yếu (Necessary Conclusion)",
+        "desc": "Áp quy luật của Tiền đề lớn sang đối tượng cụ thể (Ví dụ: 'Dự án X chắc chắn là lừa đảo Ponzi, lập tức từ chối')."
       },
       {
         "step": 4,
-        "title": "Bước 4: Kiểm tra đòn bẩy vượt trội 10x",
-        "desc": "So sánh giải pháp mới với phương thức truyền thống về tốc độ, chi phí và hiệu quả. Nếu không vượt trội gấp nhiều lần, tiếp tục bóc tách sâu hơn."
+        "title": "Bước 4: Kiểm tra tính Hợp Lệ (Validity) & Tính Chắc Chắn (Soundness)",
+        "desc": "Soát lỗi kép: Cấu trúc logic có bị vi phạm không? Các tiền đề ban đầu có thực sự đúng trong thế giới thực không?"
       }
     ],
     "powerQuestions": [
-      "Nếu cả thế giới chưa từng ai giải bài toán này, mình sẽ bắt đầu từ sự thật vật lý cơ bản nào?",
-      "Điều gì ở đây chỉ là ý kiến, thói quen hoặc giáo điều của số đông mà không hề có bằng chứng khoa học bắt buộc?",
-      "Chi phí cấu thành tối thiểu thực sự của các thành phần nguyên tử ở đây là bao nhiêu?",
-      "Làm sao để tạo ra kết quả này với chỉ 1/10 chi phí hiện tại?"
+      "Quy luật phổ quát bất biến nào đang bao trùm lên toàn bộ tình huống này?",
+      "Nếu Tiền đề lớn bị sai lệch, toàn bộ kết luận của tôi có sụp đổ không?",
+      "Tôi có đang nhầm lẫn giữa một lời nói nghe êm tai với một lập luận đúng đắn về mặt logic không?",
+      "Có trường hợp cá biệt nào có thể thoát ra khỏi phạm vi bao quát của tiền đề này không?"
     ],
     "canonicalCase": {
-      "title": "Cách Elon Musk chế tạo pin Tesla và tên lửa Falcon 9",
-      "context": "Năm 2002, khi Musk muốn mua tên lửa sang Nga, các nhà thầu báo giá 65 triệu USD một quả. Năm 2008, các chuyên gia pin nói pin xe điện không thể rẻ hơn 600 USD/kWh vì thị trường định giá như vậy.",
-      "execution": "Musk dùng Nguyên lý đầu tiên: Một bộ pin gồm những vật liệu gì? Niken, coban, nhôm, than chì, lithium và vỏ thép. Nếu mua các chất này trên sàn giao dịch kim loại London, giá là bao nhiêu? Chỉ khoảng 80 USD/kWh! 85% giá thành còn lại là do trung gian, thầu phụ và quy trình lạc hậu. Musk tự xây nhà máy Gigafactory để xử lý nguyên liệu tại chỗ.",
-      "result": "Tesla hạ giá pin xuống dưới 100 USD/kWh, mở toang kỷ nguyên xe điện toàn cầu. SpaceX hạ giá phóng tên lửa từ 65 triệu USD xuống dưới 10 triệu USD, chiếm 80% tải trọng vũ trụ của nhân loại."
+      "title": "Tam đoạn luận của Tòa án Tối cao và vụ án Socrates",
+      "context": "Trước thời Aristotle, các phiên tòa Hy Lạp xử án bằng sự thương hại hoặc tài hùng biện hoa mỹ của luật sư, ai khóc to hơn thì thắng.",
+      "execution": "Aristotle chuẩn hóa Tam đoạn luận: Tiền đề 1: 'Kẻ cố ý đầu độc giếng nước công cộng phạm tội tử hình'. Tiền đề 2: 'Bị cáo A đã bị bắt quả tang đang đổ độc dược vào giếng'. Kết luận: 'Bị cáo A phạm tội tử hình'. Không có bất kỳ cảm xúc hay lời van xin nào có thể bẻ cong được kết luận logic này.",
+      "result": "Thiết lập nền tảng pháp lý của toàn bộ nền văn minh phương Tây: Xét xử dựa trên bằng chứng và quy tắc diễn dịch khách quan thay vì cảm tính đám đông."
     },
-    "fatalPitfall": "Lỗi suy luận theo loại suy (Reasoning by Analogy): 'Chúng tôi làm thế vì công ty X làm thế' hoặc 'Từ trước tới nay ngành này vẫn vận hành như vậy'. Đây là cái bẫy ru ngủ khiến 99% con người trở thành bản sao mờ nhạt của người khác.",
-    "mindsetPractice": "Chọn một khoản chi phí hoặc một thói quen bạn đang làm hàng ngày. Phân tách nó ra thành thời gian/vật liệu thô và tự hỏi: 'Nếu làm lại từ số 0, mình có thể cắt giảm 70% các bước thừa thãi không?'."
-  },
-  {
-    "id": "lesson_deductive_reasoning",
-    "code": "LOGIC-02",
-    "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Tư Duy Diễn Dịch & Tam Đoạn Luận",
-    "origName": "Deductive Reasoning & Syllogism",
-    "master": "Aristotle (Prior Analytics - Bộ Organon) & Gottfried Wilhelm Leibniz",
-    "academicSource": "Aristotle, Organon (Prior & Posterior Analytics); Formal Propositional Logic; Principia Mathematica (Russell & Whitehead).",
-    "icon": "arrow-down-right",
-    "color": "from-indigo-600 to-purple-600",
-    "badge": "Tính Tất Yếu Tuyệt Đối",
-    "axiom": "Nếu các tiền đề (Premises) đã đúng và cấu trúc lập luận hợp lệ (Valid), thì kết luận bắt buộc phải đúng 100%, không có bất kỳ ngoại lệ nào trong vũ trụ.",
-    "summary": "Phương pháp tư duy đi từ chân lý phổ quát chung đến kết luận tất yếu cho trường hợp cá biệt. Giúp bộ não miễn nhiễm với sự lừa dối và ngụy biện.",
-    "algorithm": [
-      {
-        "step": 1,
-        "title": "Xác định Tiền Đề Lớn (Major Premise)",
-        "desc": "Tìm một quy luật phổ quát đã được chứng minh là đúng đắn không thể bàn cãi (Ví dụ: 'Mọi sinh vật sống đều cần năng lượng')."
-      },
-      {
-        "step": 2,
-        "title": "Xác định Tiền Đề Nhỏ (Minor Premise)",
-        "desc": "Đặt đối tượng cụ thể đang xét vào không gian của Tiền đề lớn (Ví dụ: 'Con người là sinh vật sống')."
-      },
-      {
-        "step": 3,
-        "title": "Rút ra Kết Luận Tất Yếu (Necessary Conclusion)",
-        "desc": "Áp quy luật của tiền đề lớn sang đối tượng (Ví dụ: 'Vậy con người chắc chắn cần năng lượng')."
-      },
-      {
-        "step": 4,
-        "title": "Kiểm tra tính Hợp Lệ (Validity) & Tính Chắc Chắn (Soundness)",
-        "desc": "Soát lại: Cấu trúc logic có bị lỗi không? Các tiền đề ban đầu có thực sự đúng trong thế giới thực không?"
-      }
-    ],
-    "powerQuestions": [
-      "Nếu tiền đề lớn sai, toàn bộ kết luận của tôi có sụp đổ không?",
-      "Tôi có đang nhầm lẫn giữa một lập luận nghe êm tai với một lập luận đúng đắn về mặt logic không?",
-      "Có trường hợp cá biệt nào lọt ra ngoài phạm vi bao quát của tiền đề này không?"
-    ],
-    "canonicalCase": {
-      "title": "Tam đoạn luận kinh điển về Socrates và tính bất biến toán học",
-      "context": "Trước thời Aristotle, người ta tranh luận bằng thuật hùng biện cảm tính, ai to mồm hoặc nói bóng bẩy hơn thì thắng.",
-      "execution": "Aristotle chuẩn hóa Tam đoạn luận: Tiền đề 1: 'Mọi con người đều phải chết'. Tiền đề 2: 'Socrates là con người'. Kết luận bất di bất dịch: 'Socrates chắc chắn phải chết'. Không ai có thể dùng lời nói hoa mỹ để bác bỏ được kết luận này.",
-      "result": "Đặt nền móng cho toàn bộ hệ thống luật pháp phương Tây, chứng minh hình học Euclid và ngôn ngữ lập trình máy tính nhị phân ngày nay."
-    },
-    "fatalPitfall": "Lỗi tiền đề ngầm sai (False Premise): Tin vào một kết luận chỉ vì cấu trúc có vẻ logic, nhưng tiền đề ban đầu lại là một lời nói dối hoặc sự ngộ nhận.",
-    "mindsetPractice": "Khi nghe ai đó thuyết phục bạn đầu tư hoặc làm một việc gì đó, hãy viết ra 2 tiền đề ngầm của họ. Nếu 1 trong 2 tiền đề đó lung lay, lập tức từ chối.",
-    "lessonNumber": 2
+    "fatalPitfall": "Lỗi Tiền đề Ngầm Sai (False Premise Fallacy): Lập luận có cấu trúc hoàn hảo nhưng xuất phát từ một tiền đề dối trá (Ví dụ: 'Tất cả người giàu đều tham lam; Anh Ba giàu; Vậy anh Ba tham lam' -> Sai vì tiền đề 1 vơ đũa cả nắm).",
+    "mindsetPractice": "Khi nghe bất kỳ ai khuyên bạn đưa ra quyết định (đầu tư, đổi việc, mua hàng), hãy viết ra 2 tiền đề ngầm của họ lên giấy. Nếu 1 trong 2 tiền đề có dấu hiệu lung lay, lập tức bác bỏ kết luận."
   },
   {
     "id": "lesson_inductive_reasoning",
-    "code": "LOGIC-03",
+    "lessonNumber": 2,
+    "sectionNumber": 1,
+    "code": "LOGIC-02",
     "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Tư Duy Quy Nạp Khoa Học",
-    "origName": "Inductive Reasoning & Empirical Generalization",
-    "master": "Francis Bacon (Novum Organum, 1620) & David Hume",
-    "academicSource": "Francis Bacon, Novum Organum; David Hume, An Enquiry Concerning Human Understanding (Problem of Induction).",
-    "icon": "trending-up",
-    "color": "from-cyan-600 to-teal-600",
-    "badge": "Quy Luật Thực Nghiệm",
-    "axiom": "Từ việc quan sát nhiều trường hợp cá biệt lặp đi lặp lại trong thực nghiệm, não bộ tổng hợp nên một quy luật chung có độ xác thực cao để dự báo tương lai.",
-    "summary": "Xương sống của phương pháp nghiên cứu khoa học thực nghiệm: không ngồi trong phòng kín suy đoán viển vông, mà bước ra đời thực thu thập dữ liệu, tìm mẫu hình và kiểm chứng giả thuyết.",
+    "trackName": "PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ",
+    "name": "Logic Quy Nạp Khoa Học",
+    "origName": "Inductive Logic & The Problem of Induction",
+    "master": "Francis Bacon (Novum Organum, 1620) · David Hume · Nassim Taleb",
+    "academicSource": "Francis Bacon, Novum Organum (1620); David Hume, An Enquiry Concerning Human Understanding (1748); Nassim Nicholas Taleb, The Black Swan (2007).",
+    "icon": "arrow-up-right",
+    "color": "from-emerald-600 to-teal-600",
+    "badge": "PHẦN I · BÀI 2 / 6: TỪ DỮ LIỆU ĐẾN QUY LUẬT",
+    "coreFormula": "Obs(E₁, E₂, ..., Eₙ) ⟹ P(QUY LUẬT CHUNG) → 1 - ε · [XÁC SUẤT CAO, KHÔNG BAO GIỜ LÀ 100% TUYỆT ĐỐI]",
+    "axiom": "Mọi quan sát trong quá khứ chỉ cho ta xác suất tin cậy cao, không bao giờ đảm bảo tính tất yếu vĩnh cửu của tương lai.",
+    "summary": "Phương pháp tư duy quan sát các hiện tượng lặp đi lặp lại trong thực tế để đúc rút ra quy luật mới. Đây là cỗ máy khai sinh toàn bộ nền khoa học thực nghiệm, y học và các chiến lược kinh doanh hiện đại.",
+    "philosophicalRoots": [
+      {
+        "figure": "Francis Bacon (1561 – 1626)",
+        "concept": "Phương Pháp Luận Khoa Học Thực Nghiệm",
+        "detail": "Đập tan tư duy kinh viện chỉ ngồi phòng kín suy đoán; yêu cầu con người phải đi vào tự nhiên, quan sát, đo đạc và quy nạp dữ liệu thực tế."
+      },
+      {
+        "figure": "David Hume (1711 – 1776)",
+        "concept": "Vấn Đề Của Phép Quy Nạp (The Problem of Induction)",
+        "detail": "Chỉ ra lỗ hổng trí mạng: Việc mặt trời mọc 1 triệu ngày trong quá khứ không chứng minh được ngày mai mặt trời bắt buộc phải mọc."
+      },
+      {
+        "figure": "Nassim Taleb (Hiện đại)",
+        "concept": "Thiên Nga Đen & Bẫy Con Gà Tây",
+        "detail": "Cảnh báo bài học con gà tây: Được cho ăn 1000 ngày liên tiếp (quy nạp thấy con người rất tốt), nhưng đến ngày thứ 1001 (Lễ Tạ Ơn) thì bị cắt tiết."
+      }
+    ],
     "algorithm": [
       {
         "step": 1,
-        "title": "Quan sát & Thu thập mẫu dữ liệu khách quan",
-        "desc": "Ghi nhận các sự kiện thực tế diễn ra mà không đưa định kiến hay thiên kiến cá nhân vào."
+        "title": "Bước 1: Thu thập tập mẫu số lớn & đa dạng",
+        "desc": "Không vội kết luận sau 1-2 lần quan sát. Ghi nhận ít nhất N trường hợp xảy ra trong nhiều điều kiện môi trường khác nhau."
       },
       {
         "step": 2,
-        "title": "Phát hiện mẫu hình lặp lại (Pattern Recognition)",
-        "desc": "Tìm ra điểm chung, xu hướng hoặc mối liên hệ xuất hiện xuyên suốt giữa các quan sát."
+        "title": "Bước 2: Tìm kiếm mối liên kết nhân quả bất biến",
+        "desc": "Sàng lọc xem thuộc tính nào luôn đi kèm với kết quả, loại bỏ các yếu tố ngẫu nhiên trùng hợp."
       },
       {
         "step": 3,
-        "title": "Khái quát hóa thành giả thuyết quy luật",
-        "desc": "Đưa ra một phát biểu quy luật giải thích tại sao hiện tượng đó lại lặp lại như vậy."
+        "title": "Bước 3: Khái quát hóa thành quy luật xác suất",
+        "desc": "Phát biểu quy luật dưới dạng: 'Trong điều kiện X, xác suất cao 90% hiện tượng Y sẽ xảy ra'."
       },
       {
         "step": 4,
-        "title": "Kiểm tra giới hạn & Điều kiện biên",
-        "desc": "Luôn ghi nhớ bài học 'Thiên nga đen': dù quan sát 1.000 con thiên nga trắng, vẫn không thể khẳng định 100% không có thiên nga đen."
+        "title": "Bước 4: Liên tục săn tìm 'Con Thiên Nga Đen'",
+        "desc": "Chủ động đi tìm trường hợp ngoại lệ có thể phá vỡ quy luật của mình để cập nhật và tinh chỉnh mô hình."
       }
     ],
     "powerQuestions": [
-      "Mẫu quan sát của tôi có đủ lớn và đa dạng để rút ra kết luận chung này chưa?",
-      "Tôi có đang nhìn thấy mối tương quan ngẫu nhiên (Correlation) rồi vội vã coi nó là quan hệ nhân quả (Causation) không?",
-      "Dữ liệu nào xuất hiện sẽ lập tức lật đổ quy luật quy nạp này?"
+      "Quy luật này được đúc rút từ bao nhiêu trường hợp thực tế? Mẫu số có đủ lớn không?",
+      "Tôi có đang nhầm lẫn giữa sự trùng hợp ngẫu nhiên với một mối quan hệ nhân quả thực sự không?",
+      "Trường hợp ngoại lệ nào có thể xuất hiện và phá nát toàn bộ giả thuyết này?",
+      "Tôi có đang rơi vào bẫy của 'con gà tây ngày Lễ Tạ Ơn' không?"
     ],
     "canonicalCase": {
-      "title": "Francis Bacon đập tan chủ nghĩa kinh viện thời Trung cổ",
-      "context": "Thời Trung cổ, các học giả ngồi trong nhà thờ tranh cãi xem một con ngựa có bao nhiêu chiếc răng dựa trên sách cổ của Aristotle, mà không ai chịu mở miệng một con ngựa thật ra đếm.",
-      "execution": "Bacon công bố Novum Organum: Muốn biết quy luật tự nhiên, phải trực tiếp quan sát tự nhiên. Thu thập hàng trăm mẫu thí nghiệm, phân tích sự tương đồng và khác biệt để tìm quy luật.",
-      "result": "Khai sinh ra cuộc Cách mạng Khoa học hiện đại, dẫn tới sự bùng nổ của vật lý học, hóa học, y học thực nghiệm."
+      "title": "Cách Edward Jenner quy nạp ra vắc-xin đầu tiên của nhân loại",
+      "context": "Thế kỷ 18, bệnh đậu mùa tàn sát hàng triệu người khắp châu Âu mà y học hoàn toàn bất lực.",
+      "execution": "Bác sĩ Edward Jenner quan sát thấy các cô gái vắt sữa bò thường mắc bệnh đậu bò nhẹ nhưng sau đó KHÔNG BAO GIỜ bị mắc bệnh đậu mùa chết người. Ông quy nạp trên hàng chục trường hợp và đưa ra giả thuyết: Nhiễm mầm bệnh nhẹ có thể tạo miễn dịch cho bệnh nặng.",
+      "result": "Jenner thử nghiệm cấy dịch đậu bò vào người và thành công rực rỡ, khai sinh ra ngành Vắc-xin học, cứu sống hàng trăm triệu sinh mạng con người."
     },
-    "fatalPitfall": "Bẫy quy nạp ngây thơ (Gà tây Lễ Tạ Ơn - Bertrand Russell): Con gà tây được cho ăn mỗi sáng trong 1.000 ngày liên tiếp, quy nạp rằng 'con người yêu thương mình', cho đến đúng ngày Lễ Tạ Ơn thì bị làm thịt.",
-    "mindsetPractice": "Khi rút ra một quy luật trong công việc (ví dụ: khách hàng thích tính năng A), hãy tự hỏi: 'Mình quan sát được bao nhiêu người rồi? Có nhóm khách hàng nào hoàn toàn trái ngược mà mình chưa quan sát không?'.",
-    "lessonNumber": 3
+    "fatalPitfall": "Ngụy biện Khái Quát Hóa Vội Vã (Hasty Generalization): Gặp 2 người xấu ở một địa phương vội kết luận 'cả tỉnh đó toàn người lừa đảo' — đây là lỗi tư duy quy nạp ngu xuẩn phổ biến nhất.",
+    "mindsetPractice": "Quan sát 5 người thành công nhất trong lĩnh vực của bạn. Tìm ra đúng 1 thói quen chung duy nhất mà cả 5 người đều lặp lại mỗi ngày và thử nghiệm áp dụng cho chính bạn."
   },
   {
     "id": "lesson_abductive_reasoning",
-    "code": "LOGIC-04",
+    "lessonNumber": 3,
+    "sectionNumber": 1,
+    "code": "LOGIC-03",
     "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Tư Duy Giả Định Hợp Lý Nhất",
-    "origName": "Abductive Reasoning (Inference to the Best Explanation)",
-    "master": "Charles Sanders Peirce (1839–1914) & Arthur Conan Doyle (Sherlock Holmes)",
-    "academicSource": "C.S. Peirce, Collected Papers (Deduction, Induction, and Hypothesis); Peter Lipton, Inference to the Best Explanation (Routledge).",
+    "trackName": "PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ",
+    "name": "Logic Giả Định Ngược (Suy Luận Thám Tử)",
+    "origName": "Abductive Logic & Inference to the Best Explanation",
+    "master": "Charles Sanders Peirce (1878) · Gilbert Harman · Sherlock Holmes",
+    "academicSource": "C.S. Peirce, Deduction, Induction, and Hypothesis (1878); Peter Lipton, Inference to the Best Explanation (1991); Gilbert Harman (The Philosophical Review, 1965).",
     "icon": "search",
-    "color": "from-sky-600 to-blue-700",
-    "badge": "Trực Giác Thám Tử Thượng Thừa",
-    "axiom": "Khi đối mặt với tập hợp dữ kiện không hoàn chỉnh, trí tuệ đỉnh cao chọn giả thuyết giải thích toàn bộ hiện tượng một cách đơn giản, mạch lạc và ít gượng ép nhất.",
-    "summary": "Phương pháp suy luận của bác sĩ chẩn đoán bệnh nan y, thám tử điều tra hiện trường và nhà khoa học giải mã bí ẩn vũ trụ khi không có dữ liệu 100% trọn vẹn.",
+    "color": "from-amber-600 via-orange-600 to-red-600",
+    "badge": "PHẦN I · BÀI 3 / 6: TRUY VẾT TỪ DẤU HIỆU",
+    "coreFormula": "Fact(D) ĐÃ XẢY RA ∧ Hypothesis(H) GIẢI THÍCH D TỐT NHẤT ⟹ H ĐƯỢC CHẤP NHẬN HỢP LÝ",
+    "axiom": "Khi đối mặt với dấu vết của thực tại, giả thuyết nào đơn giản nhất và giải thích được nhiều dữ liệu mâu thuẫn nhất chính là giả thuyết chân thực nhất.",
+    "summary": "Phương pháp suy luận đi ngược từ kết quả hiện tại để tìm ra lời giải thích hợp lý nhất. Đây là công cụ tư duy của các thám tử hình sự, bác sĩ chẩn đoán bệnh nan y và các kỹ sư xử lý sự cố hệ thống phức tạp.",
+    "philosophicalRoots": [
+      {
+        "figure": "Charles Sanders Peirce (1839 – 1914)",
+        "concept": "Nhánh Logic Thứ Ba của Nhân Loại",
+        "detail": "Chứng minh rằng Diễn dịch không sinh ra tri thức mới, Quy nạp chỉ kiểm chứng, chỉ có Giả Định Ngược (Abduction) mới thực sự tạo ra ý tưởng khám phá mới."
+      },
+      {
+        "figure": "William of Ockham (1287 – 1347)",
+        "concept": "Lưỡi Dao Occam (Occam's Razor)",
+        "detail": "Nguyên lý tiết kiệm nhận thức: Khi có nhiều giả thuyết cùng giải thích một sự việc, giả thuyết nào đòi hỏi ít giả định viển vông nhất thường là đúng nhất."
+      }
+    ],
     "algorithm": [
       {
         "step": 1,
-        "title": "Tập hợp các mảnh vỡ hiện tượng kỳ lạ (Anomalies)",
-        "desc": "Ghi nhận mọi dấu hiệu bất thường dù là nhỏ nhất mà các lý thuyết hiện tại không giải thích được."
+        "title": "Bước 1: Ghi nhận sự kiện bất thường (Surprising Fact)",
+        "desc": "Quan sát hiện tượng D xảy ra trái với kỳ vọng thông thường (Ví dụ: Doanh thu cửa hàng đột ngột tụt 50% trong 24 giờ)."
       },
       {
         "step": 2,
-        "title": "Lập danh sách tất cả các kịch bản khả dĩ",
-        "desc": "Đưa ra 3-5 giả thuyết khác nhau có thể dẫn đến tập hợp hiện tượng này."
+        "title": "Bước 2: Phát sinh đa giả thuyết giải thích (Hypothesis Generation)",
+        "desc": "Liệt kê ít nhất 3-5 nguyên nhân khả dĩ có thể dẫn đến hiện tượng D (Do đối thủ? Do cúp điện? Do cổng thanh toán lỗi?)."
       },
       {
         "step": 3,
-        "title": "Loại trừ điều bất khả thi",
-        "desc": "'Khi bạn đã loại trừ những điều không thể xảy ra, thì điều còn lại, dù khó tin đến đâu, ắt hẳn phải là sự thật' (Sherlock Holmes)."
+        "title": "Bước 3: Dùng Lưỡi dao Occam sàng lọc giả thuyết",
+        "desc": "Loại bỏ những giả thuyết viển vông đòi hỏi thuyết âm mưu phức tạp. Ưu tiên giả thuyết giải thích được toàn bộ dữ liệu với ít biến số nhất."
       },
       {
         "step": 4,
-        "title": "Chọn giả thuyết giải thích thanh thoát nhất",
-        "desc": "Giả thuyết nào giải thích được nhiều dữ kiện nhất với số lượng giả định phụ ít nhất sẽ được chọn làm hướng hành động."
+        "title": "Bước 4: Kiểm tra dấu vết phân biệt (Crucial Experiment)",
+        "desc": "Tìm một bằng chứng quyết định: Nếu giả thuyết H đúng thì dấu vết X bắt buộc phải có mặt. Kiểm tra ngay dấu vết X để chốt kết luận."
       }
     ],
     "powerQuestions": [
-      "Giả thuyết này có đòi hỏi quá nhiều sự trùng hợp ngẫu nhiên khó tin để trở thành hiện thực không?",
-      "Nếu giả thuyết này đúng, thì điều gì tiếp theo bắt buộc phải xảy ra mà ta có thể đi kiểm tra ngay?"
+      "Giả thuyết nào giải thích được toàn bộ các triệu chứng hiện tại mà không cần thêm giả định vô căn cứ?",
+      "Nếu giả thuyết này là đúng, điều gì bắt buộc phải xuất hiện tiếp theo?",
+      "Có nguyên nhân tầm thường, đơn giản nào mà tôi đang bỏ qua vì mải mê nghĩ đến thuyết âm mưu không?",
+      "Làm sao tôi có thể kiểm chứng giả thuyết này trong vòng 15 phút với chi phí 0 đồng?"
     ],
     "canonicalCase": {
-      "title": "Bác sĩ Joseph Bell chẩn đoán bệnh nhân chỉ qua quan sát 30 giây",
-      "context": "Tiến sĩ Joseph Bell (hình mẫu ngoài đời của Sherlock Holmes) tại Đại học Edinburgh khiến sinh viên kinh ngạc khi nhìn một bệnh nhân và nói ngay: 'Anh là cựu binh đóng quân ở Barbados'.",
-      "execution": "Ông bóc tách: Dáng đi thẳng đứng kiểu quân đội, da rám nắng vùng nhiệt đới nhưng không bị vàng mắt do sốt rét, một vết sẹo đặc thù ở cánh tay khớp với vũ khí bản địa vùng Caribe. Giả thuyết duy nhất giải thích đồng thời cả 4 dấu hiệu này là cựu binh tại Barbados.",
-      "result": "Truyền cảm hứng cho Conan Doyle tạo ra nhân vật thám tử vĩ đại nhất văn học thế giới."
+      "title": "Cách Ignaz Semmelweis giải mã dịch sốt sản khoa bằng suy luận giả định ngược",
+      "context": "Năm 1847 tại Bệnh viện Đa khoa Vienna, tỷ lệ sản phụ tử vong ở Khu 1 (do bác sĩ đỡ đẻ) cao gấp 5 lần Khu 2 (do nữ hộ sinh đỡ đẻ).",
+      "execution": "Semmelweis bác bỏ các giả thuyết về thời tiết, tâm lý vì cả 2 khu cùng trong một tòa nhà. Bước ngoặt đến khi một đồng nghiệp bị dao mổ tử thi đâm vào tay và chết với triệu chứng hệt như sốt sản khoa. Semmelweis suy luận ngược: Các bác sĩ đi thẳng từ phòng mổ tử thi sang đỡ đẻ mà không rửa tay, mang 'hạt tử thi' truyền vào sản phụ.",
+      "result": "Ông bắt buộc bác sĩ rửa tay bằng dung dịch Clo trước khi đỡ đẻ. Tỷ lệ tử vong lập tức rơi từ 18% xuống dưới 1%, đặt nền móng cho kỹ thuật vô trùng y khoa hiện đại."
     },
-    "fatalPitfall": "Nhảy vội tới kết luận (Jumping to Conclusions) do bị cảm xúc hoặc thành kiến cá nhân chi phối, bỏ qua các dữ kiện mâu thuẫn.",
-    "mindsetPractice": "Khi gặp một hiện tượng bất thường (ví dụ: doanh số đột ngột giảm hoặc người thân thay đổi thái độ), đừng vội kết tội. Liệt kê 3 giả thuyết hợp lý nhất và đi tìm bằng chứng kiểm chứng.",
-    "lessonNumber": 4
+    "fatalPitfall": "Nhầm lẫn giữa Tương Quan và Nhân Quả: Thấy 2 hiện tượng xảy ra cùng lúc vội kết luận cái này sinh ra cái kia (Ví dụ: Thấy trời mưa to và doanh số giảm vội kết luận khách không mua vì trời mưa, trong khi nguyên nhân thực là website bị sập server).",
+    "mindsetPractice": "Khi gặp một sự cố bất ngờ trong ngày (máy tính không bật được, bạn bè nổi giận), viết ra 3 giả thuyết nguyên nhân theo thứ tự từ đơn giản nhất đến phức tạp nhất và kiểm tra giả thuyết số 1 trước."
+  },
+  {
+    "id": "lesson_three_laws_of_logic",
+    "lessonNumber": 4,
+    "sectionNumber": 1,
+    "code": "LOGIC-04",
+    "trackId": "logic",
+    "trackName": "PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ",
+    "name": "Ba Quy Luật Logic Bất Biến Của Vũ Trụ",
+    "origName": "The Three Classical Laws of Thought",
+    "master": "Aristotle (Metaphysics, Cuốn IV) · Parmenides",
+    "academicSource": "Aristotle, Metaphysics (Book IV / Gamma); Leibniz, Nouveaux Essais; Russell, The Problems of Philosophy (Chương 7).",
+    "icon": "shield",
+    "color": "from-purple-600 via-pink-600 to-rose-600",
+    "badge": "PHẦN I · BÀI 4 / 6: BỘ KHUNG THÉP CỦA TƯ DUY",
+    "coreFormula": "1. ĐỒNG NHẤT: A ≡ A · 2. PHI MÂU THUẪN: ¬(A ∧ ¬A) · 3. BÀI TRUNG: A ∨ ¬A",
+    "axiom": "Ba quy luật này là điều kiện tiên quyết tuyệt đối của mọi tư duy duy lý; chối bỏ chúng thì ngôn ngữ sụp đổ và không một khẳng định nào còn có ý nghĩa.",
+    "summary": "Hòn đá tảng nền móng của toàn bộ lý trí con người do Aristotle đúc kết. Dù bạn là nhà khoa học, thẩm phán, lập trình viên hay triết gia, tư duy của bạn bắt buộc phải tuân thủ 3 quy luật sắt đá này nếu không muốn rơi vào trạng thái tâm thần phân liệt nhận thức.",
+    "philosophicalRoots": [
+      {
+        "figure": "Aristotle (Metaphysics)",
+        "concept": "Quy Luật Phi Mâu Thuẫn Là Nguyên Lý Chắc Chắn Nhất",
+        "detail": "Khẳng định rằng một người không thể vừa tin một điều là đúng lại vừa tin chính điều đó là sai trong cùng một thời điểm và một mối quan hệ."
+      },
+      {
+        "figure": "Parmenides (Thế kỷ 5 TCN)",
+        "concept": "Tiên Đề Bản Thể Đồng Nhất",
+        "detail": "Cái gì tồn tại thì tồn tại, cái gì không tồn tại thì không tồn tại; không thể có trạng thái lấp lửng vô nghĩa."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Áp dụng Luật Đồng Nhất (Law of Identity - A là A)",
+        "desc": "Định nghĩa rõ ràng từng khái niệm quan trọng. Giữ nguyên ý nghĩa của từ ngữ từ đầu đến cuối cuộc tranh luận, tuyệt đối không đánh tráo khái niệm giữa chừng."
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Áp dụng Luật Phi Mâu Thuẫn (Law of Non-Contradiction)",
+        "desc": "Kiểm tra hệ thống lập luận: Tuyệt đối không để tồn tại hai mệnh đề triệt tiêu lẫn nhau (Không thể vừa nói 'Tôi yêu tự do' nhưng lại đòi 'nhốt tất cả người bất đồng chính kiến')."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Áp dụng Luật Bài Trung (Law of Excluded Middle - A hoặc Không-A)",
+        "desc": "Một mệnh đề chân lý chỉ có thể Đúng hoặc Sai, không có trạng thái thứ ba nằm lơ lửng khi xét về mặt sự thật khách quan."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Quét & Phá hủy các phát ngôn tự mâu thuẫn",
+        "desc": "Nhận diện ngay các câu nói tự hủy diệt chính nó (Ví dụ: 'Mọi chân lý đều là tương đối' -> Nếu câu đó đúng thì chính câu đó cũng chỉ là tương đối, tức là vô giá trị!)."
+      }
+    ],
+    "powerQuestions": [
+      "Khái niệm tôi đang dùng có bị thay đổi ý nghĩa giữa đoạn đầu và đoạn cuối không?",
+      "Lập luận này có đang chứa hai điều tự tát vào mặt nhau không?",
+      "Tôi có đang dùng từ ngữ mơ hồ để trốn tránh việc xác định tính Đúng/Sai rõ ràng không?",
+      "Nếu đối phương nói câu này, họ có đang tự phủ định chính tiền đề của họ không?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Aristotle bẻ gãy kẻ ngụy biện bằng Quy luật Phi mâu thuẫn",
+      "context": "Một kẻ ngụy biện tuyên bố trước đám đông ở Athens: 'Không có gì là đúng hay sai cả, mọi điều đều vừa đúng vừa sai cùng một lúc!'.",
+      "execution": "Aristotle bình thản hỏi: 'Vậy khi anh muốn đi sang thành phố Megara, tại sao anh lại bước đi trên con đường dẫn tới Megara mà không nhảy xuống một cái giếng bên đường? Rõ ràng trong hành động thực tế, anh biết rất rõ việc bước trên đường là ĐÚNG để tới đích, và nhảy xuống giếng là SAI!'.",
+      "result": "Kẻ ngụy biện câm nín bỏ đi. Aristotle chứng minh rằng chính hành động sinh tồn của con người đã ngầm thừa nhận Quy luật phi mâu thuẫn là chân lý tuyệt đối."
+    },
+    "fatalPitfall": "Bẫy Đánh Tráo Khái Niệm Giữa Chừng (Equivocation Fallacy): Dùng cùng một từ ngữ nhưng ở vế trước hiểu theo nghĩa đen, vế sau hiểu theo nghĩa bóng để lừa người nghe.",
+    "mindsetPractice": "Tự rà soát lại niềm tin của bản thân: Có điều gì bạn đang vừa mong muốn (ví dụ: muốn giàu có) nhưng trong tiềm thức lại vừa thù ghét (cho rằng người giàu là xấu xa)? Đó chính là mâu thuẫn nội tại đang kìm hãm bạn."
+  },
+  {
+    "id": "lesson_formal_logic",
+    "lessonNumber": 5,
+    "sectionNumber": 1,
+    "code": "LOGIC-05",
+    "trackId": "logic",
+    "trackName": "PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ",
+    "name": "Logic Hình Thức & Bảng Chân Trị",
+    "origName": "Formal Symbolic Logic & Truth Tables",
+    "master": "George Boole (1854) · Gottlob Frege · Claude Shannon",
+    "academicSource": "Boole, An Investigation of the Laws of Thought (1854); Frege, Begriffsschrift (1879); Shannon, A Symbolic Analysis of Relay and Switching Circuits (1938).",
+    "icon": "binary",
+    "color": "from-blue-600 via-cyan-600 to-indigo-600",
+    "badge": "PHẦN I · BÀI 5 / 6: TOÁN HỌC CHÂN LÝ SỐ",
+    "coreFormula": "P ∧ Q (AND) · P ∨ Q (OR) · ¬P (NOT) · P → Q (IF-THEN) ➔ MA TRẬN CHÂN TRỊ {0, 1}",
+    "axiom": "Tách hoàn toàn cảm xúc và văn phong hoa mỹ ra khỏi mệnh đề; chỉ đánh giá cấu trúc hình thức bằng đại số logic nhị phân.",
+    "summary": "Nền tảng của toàn bộ ngành khoa học máy tính và tư duy chính xác cao. Dạy não bộ phân tích mọi câu nói phức tạp thành các toán tử AND, OR, NOT, IF-THEN để phát hiện ngay lập tức lỗi ngụy biện hình thức.",
+    "philosophicalRoots": [
+      {
+        "figure": "George Boole (1815 – 1864)",
+        "concept": "Đại Số Logic Boole",
+        "detail": "Biến các mệnh đề triết học thành các phép toán đại số với 2 giá trị chân trị 1 (True) và 0 (False)."
+      },
+      {
+        "figure": "Claude Shannon (1916 – 2001)",
+        "concept": "Mạch Logic Số & Kỷ Nguyên Số",
+        "detail": "Ứng dụng đại số Boole vào rơ-le điện tử để tạo ra máy tính điện tử hiện đại."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Hình thức hóa câu nói thành biến số",
+        "desc": "Gán các mệnh đề cơ bản thành các biến P, Q, R (Ví dụ: P = 'Học tập chăm chỉ', Q = 'Đạt kết quả xuất sắc')."
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Xác định toán tử liên kết logic",
+        "desc": "Xác định câu nối là VÀ (AND - ∧), HOẶC (OR - ∨), PHỦ ĐỊNH (NOT - ¬) hay NẾU... THÌ... (IMPLICATION - →)."
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Lập bảng chân trị kiểm chứng mọi trường hợp",
+        "desc": "Thử mọi trường hợp Đúng/Sai để xem kết luận có phải là chân lý hằng đúng (Tautology) hay mâu thuẫn."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Phát hiện lỗi ngụy biện hình thức",
+        "desc": "Kiểm tra xem lập luận có mắc lỗi 'Khẳng định hệ quả' (P→Q, Q do đó P) hay 'Phủ định tiền đề' (P→Q, ¬P do đó ¬Q) không."
+      }
+    ],
+    "powerQuestions": [
+      "Mệnh đề này có thể viết lại thành công thức IF... THEN chuẩn xác không?",
+      "Điều kiện này là điều kiện Cần (Necessary) hay điều kiện Đủ (Sufficient)?",
+      "Nếu biến P sai thì toàn bộ mệnh đề có sụp đổ không?",
+      "Tôi có đang bị ngôn từ cảm xúc đánh lừa một cấu trúc logic rỗng tuếch không?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Claude Shannon sáng chế ra máy tính số từ đại số Boole",
+      "context": "Trước năm 1937, kỹ thuật chuyển mạch điện thoại cực kỳ lộn xộn, dựa vào kinh nghiệm thợ điện mà không có lý thuyết toán học.",
+      "execution": "Claude Shannon nhận ra công tắc mở = 0, đóng = 1 khớp hoàn hảo với đại số Boole. Ông dùng các cổng logic AND/OR/NOT để thiết kế mạch tính toán số tự động.",
+      "result": "Khai sinh toàn bộ ngành khoa học máy tính thế giới, tạo tiền đề cho mọi vi xử lý máy tính và điện thoại thông minh ngày nay."
+    },
+    "fatalPitfall": "Lỗi Khẳng định Hệ quả (Affirming the Consequent): Thấy Q xảy ra vội kết luận P đã xảy ra (Ví dụ: 'Nếu trời mưa thì đường ướt. Đường đang ướt, vậy trời vừa mưa!' -> Sai vì xe rửa đường vừa đi qua).",
+    "mindsetPractice": "Lấy một điều khoản trong hợp đồng bảo hiểm hoặc hợp đồng lao động và viết lại dưới dạng bảng chân trị IF...THEN để tìm kẽ hở."
+  },
+  {
+    "id": "lesson_informal_logic",
+    "lessonNumber": 6,
+    "sectionNumber": 1,
+    "code": "LOGIC-06",
+    "trackId": "logic",
+    "trackName": "PHẦN I: TƯ DUY LOGIC & PHÂN TÍCH CHÂN LÝ",
+    "name": "Logic Phi Hình Thức & Bộ Lọc 15 Ngụy Biện Đời Thực",
+    "origName": "Informal Logic & Fallacy Detection Radar",
+    "master": "Aristotle (Sophistical Refutations) · Douglas Walton · Carl Sagan",
+    "academicSource": "Aristotle, On Sophistical Refutations; Douglas Walton, Informal Logic (Cambridge, 2008); Carl Sagan, The Demon-Haunted World (1995).",
+    "icon": "alert-octagon",
+    "color": "from-red-600 via-rose-600 to-pink-600",
+    "badge": "PHẦN I · BÀI 6 / 6: KHO VŨ KHÍ BẺ GÃY THAO TÚNG",
+    "coreFormula": "LẬP LUẬN RÁC = CẢM XÚC KÍCH ĐỘNG + DỮ LIỆU SAI LỆCH + CẤU TRÚC NGỤY BIỆN BẪY NÃO",
+    "axiom": "Một kết luận dù nghe rất ngọt ngào, cảm động hoặc được hàng triệu người tin theo vẫn hoàn toàn là rác rưởi nếu cấu trúc lập luận chứa ngụy biện.",
+    "summary": "Vũ khí tự vệ nhận thức thực chiến số 1 trong thế giới truyền thông, mạng xã hội và tranh luận đời thường. Giúp bộ não miễn nhiễm hoàn toàn với các chiêu trò thao túng tâm lý, ngụy biện công kích và lừa dối tinh vi.",
+    "philosophicalRoots": [
+      {
+        "figure": "Aristotle (384 – 322 TCN)",
+        "concept": "Vạch Trần Phái Ngụy Biện (Sophistical Refutations)",
+        "detail": "Hệ thống hóa toàn bộ các chiêu trò xảo biện mà các ngụy biện gia (Sophists) dùng để thao túng công lý tại tòa án Hy Lạp."
+      },
+      {
+        "figure": "Carl Sagan (1934 – 1996)",
+        "concept": "Bộ Dụng Cụ Phát Hiện Nhảm Nhí (The Baloney Detection Kit)",
+        "detail": "Bộ quy tắc khoa học giúp công dân thế kỷ 21 không bị lừa bởi mê tín, quảng cáo bẩn và chính trị mị dân."
+      }
+    ],
+    "algorithm": [
+      {
+        "step": 1,
+        "title": "Bước 1: Tách rời cảm xúc ra khỏi nội dung tranh luận",
+        "desc": "Không quan tâm đối phương nói to hay nhỏ, khóc hay cười, địa vị cao hay thấp. Chỉ nhìn vào: Tiền đề là gì? Bằng chứng ở đâu?"
+      },
+      {
+        "step": 2,
+        "title": "Bước 2: Quét 5 ngụy biện phổ biến nhất",
+        "desc": "Kiểm tra xem họ có: 1. Tấn công cá nhân (Ad Hominem)? 2. Bóp méo ý bạn (Straw Man)? 3. Lôi đám đông ra ép bạn (Ad Populum)? 4. Ép chọn 2 cực đoan (False Dilemma)? 5. Đánh tráo chủ đề không?"
+      },
+      {
+        "step": 3,
+        "title": "Bước 3: Yêu cầu gánh nặng chứng minh (Burden of Proof)",
+        "desc": "Người đưa ra khẳng định bất thường phải là người đưa ra bằng chứng, không được bắt người khác phải đi chứng minh điều đó là sai."
+      },
+      {
+        "step": 4,
+        "title": "Bước 4: Bẻ gãy bằng câu hỏi Socratic sắc bén",
+        "desc": "Đặt lại câu hỏi lột trần lỗ hổng logic mà không cần phải tranh cãi gay gắt hay xúc phạm đối phương."
+      }
+    ],
+    "powerQuestions": [
+      "Đối phương đang tranh luận vào vấn đề hay đang công kích cá nhân tôi?",
+      "Ý kiến này có bằng chứng khoa học độc lập kiểm chứng không hay chỉ là lời khẳng định suông?",
+      "Họ có đang cố tình giấu nhẹm phương án lựa chọn thứ 3 để ép tôi vào chân tường không?",
+      "Ai là người được hưởng lợi tài chính nếu tôi tin vào lời ngụy biện này?"
+    ],
+    "canonicalCase": {
+      "title": "Cách Abraham Lincoln giải oan cho thân chủ bằng việc vạch trần ngụy biện nhân chứng",
+      "context": "Năm 1858, thân chủ của Lincoln bị buộc tội giết người dựa trên lời khai của một nhân chứng duy nhất tuyên bố: 'Tôi nhìn thấy rõ mặt hắn bắn súng vào lúc 10 giờ đêm nhờ ánh trăng tròn vằng vặc trên đỉnh đầu'.",
+      "execution": "Lincoln không tranh cãi to tiếng. Ông bình tĩnh lôi ra một cuốn Niên giám thiên văn năm đó và cho bồi thẩm đoàn xem: Vào đúng đêm xảy ra vụ án, mặt trăng đang ở chu kỳ trăng khuyết và đã lặn mất từ trước 10 giờ đêm! Nhân chứng hoàn toàn bịa đặt dưới ánh trăng không hề tồn tại.",
+      "result": "Thân chủ của Lincoln được tuyên trắng án ngay lập tức. Đây là bài học kinh điển về sức mạnh hủy diệt của sự thật khách quan trước lời khai ngụy biện."
+    },
+    "fatalPitfall": "Ngụy biện Phản công (Tu Quoque / 'Mày cũng thế!'): Khi bị chỉ trích sai sót, thay vì sửa chữa lại quay sang nói 'Anh cũng từng làm sai như thế thì có tư cách gì nói tôi!' — đây là cách trốn tránh trách nhiệm ấu trĩ nhất.",
+    "mindsetPractice": "Mở một bài báo mạng hoặc bình luận tranh cãi trên mạng xã hội, gạch chân và gọi tên chính xác ít nhất 2 loại ngụy biện mà người viết đang sử dụng."
   },
   {
     "id": "lesson_inversion",
@@ -327,7 +511,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Lạc quan tếu (Blind Optimism): Chỉ mơ mộng về viễn cảnh màu hồng của chiến thắng mà phớt lờ hoàn toàn các rủi ro chết người hiển hiện trước mắt.",
     "mindsetPractice": "Mỗi khi lên kế hoạch cho một tuần mới, hãy dành 5 phút viết ra: 'Điều gì sẽ phá nát tuần làm việc này của mình?' (Ví dụ: thức khuya, lướt điện thoại 3 tiếng, sa đà tranh cãi). Đặt báo thức chặn đứng những hành vi đó.",
-    "lessonNumber": 5
+    "lessonNumber": 7
   },
   {
     "id": "lesson_second_order_thinking",
@@ -378,7 +562,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Cận thị nhận thức (Temporal Myopia): Đánh đổi tương lai dài hạn để đổi lấy sự thỏa mãn cảm xúc tầm thường trong 10 phút trước mắt.",
     "mindsetPractice": "Trước khi đưa ra bất kỳ quyết định lớn nào (mua sắm, ký hợp đồng, nói một câu quan trọng), dừng lại 30 giây và tự hỏi 3 mốc thời gian: 10 phút sau thế nào? 10 tháng sau thế nào? 10 năm sau thế nào? (Quy tắc 10/10/10).",
-    "lessonNumber": 6
+    "lessonNumber": 8
   },
   {
     "id": "lesson_game_theory",
@@ -429,7 +613,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Nhầm lẫn giữa Trò Chơi Một Lần (One-shot game) và Trò Chơi Lặp Lại Vô Hạn (Repeated game). Trò chơi lặp lại đòi hỏi uy tín và danh dự tuyệt đối.",
     "mindsetPractice": "Trong bất kỳ cuộc đàm phán nào, hãy đặt mình vào ghế của đối phương và tự hỏi: 'Nếu mình là họ, điều kiện nào bắt buộc phải có để mình chịu ký hợp đồng mà không cảm thấy bị ép uổng?'.",
-    "lessonNumber": 7
+    "lessonNumber": 9
   },
   {
     "id": "lesson_circle_of_competence",
@@ -480,7 +664,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bẫy tài xế của Max Planck (Chauffeur Knowledge): Kiến thức của tài xế thuộc lòng bài phát biểu nhưng không hiểu bản chất bên trong, dễ nhầm lẫn mình là chuyên gia.",
     "mindsetPractice": "Lập một danh sách 'Những điều tôi quyết định KHÔNG tham gia' (Not-To-Do List). Bất cứ cơ hội nào mời gọi nằm trong danh sách này, lập tức từ chối trong 3 giây.",
-    "lessonNumber": 8
+    "lessonNumber": 10
   },
   {
     "id": "lesson_regret_minimization",
@@ -531,7 +715,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bẫy lồng vàng (Golden Handcuffs): Bị trói buộc bởi mức lương ổn định và sự tiện nghi giả tạo khiến bạn trì hoãn ước mơ lớn cho đến khi quá muộn.",
     "mindsetPractice": "Viết ra 1 điều bạn hằng khao khát thực hiện suốt 1 năm qua nhưng vẫn trì hoãn vì sợ rủi ro. Soi nó qua lăng kính tuổi 80 và lên lịch thực hiện bước đầu tiên ngay hôm nay.",
-    "lessonNumber": 9
+    "lessonNumber": 11
   },
   {
     "id": "lesson_opportunity_sunk_cost",
@@ -582,7 +766,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bẫy cam kết leo thang (Escalation of Commitment): Tiếp tục ném tiền tốt vào việc xấu để cố chứng minh rằng mình đã không sai lúc ban đầu.",
     "mindsetPractice": "Xem lại danh mục công việc hoặc mối quan hệ đang tiêu tốn năng lượng của bạn. Tự hỏi: 'Nếu hôm nay được bắt đầu lại từ số 0, mình có chọn dính vào việc này không?'. Nếu câu trả lời là không, lên kế hoạch thoái lui.",
-    "lessonNumber": 10
+    "lessonNumber": 12
   },
   {
     "id": "lesson_bayesian_thinking",
@@ -633,7 +817,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bỏ quên tỷ lệ nền (Base Rate Neglect): Quá tập trung vào một câu chuyện giật gân trước mắt mà quên mất xác suất thống kê cơ bản của toàn xã hội.",
     "mindsetPractice": "Khi nghe một tin đồn giật gân hoặc một lời hứa hẹn làm giàu siêu nhanh, hãy tra cứu tỷ lệ nền: 'Trong 100.000 người thử việc này, có bao nhiêu người thực sự làm được?'.",
-    "lessonNumber": 11
+    "lessonNumber": 13
   },
   {
     "id": "lesson_antifragility",
@@ -684,7 +868,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Sự ổn định giả tạo (Turkey Illusion): Tưởng rằng 10 năm qua bình yên thì ngày mai cũng sẽ bình yên; kìm nén biến động nhỏ sẽ tích tụ thành đại hồng thủy lớn.",
     "mindsetPractice": "Rà soát lại tài chính và kỹ năng của bạn. Nếu bạn chỉ có đúng 1 nguồn thu nhập từ 1 công ty, bạn đang ở trạng thái 'Cực kỳ mong manh'. Hãy bắt đầu xây dựng kỹ năng thứ 2 độc lập ngay.",
-    "lessonNumber": 12
+    "lessonNumber": 14
   },
   {
     "id": "lesson_margin_of_safety",
@@ -735,7 +919,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Lạc quan sát nút (Precision Trap): Tưởng rằng tính toán ra 2 chữ số thập phân là chính xác, để rồi một cơn gió nhẹ cũng làm sập toàn bộ công trình.",
     "mindsetPractice": "Khi lên kế hoạch đi máy bay hoặc gặp khách hàng quan trọng, luôn cộng thêm 45 phút 'Biên độ an toàn' cho tắc đường. Bạn sẽ không bao giờ biết đến cảm giác hoảng loạn trễ giờ.",
-    "lessonNumber": 13
+    "lessonNumber": 15
   },
   {
     "id": "lesson_expected_value_kelly",
@@ -786,7 +970,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Đặt cược quá tay (Overbetting): Ngay cả khi trò chơi có +EV khổng lồ, nếu bạn đặt cược quá mức quy định của công thức Kelly, sự biến động ngẫu nhiên chắc chắn sẽ đưa bạn về con số 0.",
     "mindsetPractice": "Mỗi khi đưa ra quyết định kinh doanh hoặc đầu tư, hãy viết ra 2 cột: 'Nếu đúng được bao nhiêu?' x 'Khả năng đúng' trừ đi 'Nếu sai mất bao nhiêu?' x 'Khả năng sai'. Không bao giờ làm việc có -EV.",
-    "lessonNumber": 14
+    "lessonNumber": 16
   },
   {
     "id": "lesson_black_swan_extremistan",
@@ -837,7 +1021,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Nhận thức muộn màng (Hindsight Bias): Sau khi một sự kiện kinh hoàng xảy ra, mọi người đều nói 'tôi đã biết trước điều đó', tạo ra ảo tưởng rằng tương lai rất dễ đoán.",
     "mindsetPractice": "Tự hỏi bản thân: 'Nếu internet bị cắt toàn cầu trong 1 tháng, hoặc ngành nghề của mình biến mất sau 1 đêm vì AI, mình sẽ sống sót thế nào?'. Luôn có một phương án dự phòng cho kịch bản cực đoan nhất.",
-    "lessonNumber": 15
+    "lessonNumber": 17
   },
   {
     "id": "lesson_stocks_flows_delays",
@@ -888,7 +1072,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Phản ứng giật cục với độ trễ (Overcompensating for Delays): Khi không thấy kết quả ngay tức khắc, người ta hoảng sợ tăng gấp đôi liều lượng khiến hệ thống bị sốc và vỡ trận.",
     "mindsetPractice": "Khi bắt đầu một thói quen mới (học ngoại ngữ, tập gym), hãy ghi nhớ: Bể chứa kiến thức/cơ bắp có độ trễ ít nhất 60-90 ngày. Đừng bao giờ phán xét hiệu quả chỉ sau 1 tuần.",
-    "lessonNumber": 16
+    "lessonNumber": 18
   },
   {
     "id": "lesson_feedback_loops",
@@ -939,7 +1123,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bẫy vòng xoáy tử thần (Vicious Cycle): Để mặc một thói quen xấu tích tụ, vòng lặp tiêu cực sẽ tự khuếch đại theo hàm mũ cho đến khi hủy hoại toàn bộ sự nghiệp.",
     "mindsetPractice": "Tìm ra 1 'Bánh đà cá nhân': Đọc sách 30 phút mỗi sáng ➔ Viết lại 1 bài học ➔ Ứng dụng vào công việc ➔ Đạt kết quả tốt ➔ Hưng phấn lại muốn đọc tiếp. Đưa nó vào lịch trình cố định.",
-    "lessonNumber": 17
+    "lessonNumber": 19
   },
   {
     "id": "lesson_theory_of_constraints",
@@ -995,7 +1179,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Tối ưu hóa cục bộ (Local Optimization): Làm cho một bộ phận chạy cực nhanh nhưng không làm tăng sản lượng chung của toàn hệ thống, chỉ tạo thêm rác và tắc nghẽn.",
     "mindsetPractice": "Tự hỏi bản thân: 'Trong chuỗi học tập của mình: Thu thập tài liệu ➔ Đọc hiểu ➔ Ghi nhớ ➔ Thực hành ➔ Xuất ra kết quả, khâu nào đang là nút cổ chai nghẽn nhất?'. Dành 80% thời gian hôm nay khai thông khâu đó.",
-    "lessonNumber": 18
+    "lessonNumber": 20
   },
   {
     "id": "lesson_12_leverage_points",
@@ -1046,7 +1230,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Đẩy đòn bẩy ngược chiều (Pushing in the wrong direction): Nhận diện đúng điểm đòn bẩy nhưng lại can thiệp theo trực giác nông cạn, khiến hệ thống phản ứng ngược lại còn tồi tệ hơn.",
     "mindsetPractice": "Khi muốn thay đổi một thói quen xấu của bản thân, đừng chỉ dùng ý chí tự ép buộc (Đòn bẩy thấp). Hãy thay đổi môi trường xung quanh và luật chơi (Đòn bẩy cao: giấu điện thoại ở phòng khác khi làm việc).",
-    "lessonNumber": 19
+    "lessonNumber": 21
   },
   {
     "id": "lesson_network_effects",
@@ -1097,7 +1281,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Hiệu ứng mạng âm (Negative Network Effects): Khi mạng lưới quá đông đúc dẫn đến nghẽn mạng, nội dung rác và trải nghiệm người dùng bị suy giảm nếu không có thuật toán lọc chất lượng.",
     "mindsetPractice": "Xây dựng 'Hiệu ứng mạng tri thức cá nhân': Mỗi ghi chú hoặc bài học mới bạn học được phải được liên kết chéo với ít nhất 2 bài học cũ trong đầu. Càng nhiều liên kết, não bạn nhớ càng sâu và tư duy càng bén.",
-    "lessonNumber": 20
+    "lessonNumber": 22
   },
   {
     "id": "lesson_socratic_method",
@@ -1158,7 +1342,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Tự mãn tri thức (Intellectual Arrogance): Nghĩ rằng mình đã hiểu hết một vấn đề, từ đó đóng chặt cửa não bộ và từ chối mọi câu hỏi chất vấn.",
     "mindsetPractice": "Mỗi khi bạn có một niềm tin mạnh mẽ về một chủ đề (chính trị, làm ăn, lối sống), hãy tự đóng vai Socrates và đặt 3 câu hỏi chất vấn tàn nhẫn nhất vào chính niềm tin đó.",
-    "lessonNumber": 21
+    "lessonNumber": 23
   },
   {
     "id": "lesson_falsificationism",
@@ -1209,7 +1393,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Giả thuyết miễn nhiễm (Unfalsifiable Claims): Những lý thuyết bói toán, ngụy khoa học luôn tự bảo vệ bằng cách nói: 'Nếu bạn không tin thì nó không linh nghiệm' — những thứ không thể bị bác bỏ là những thứ vô giá trị nhất.",
     "mindsetPractice": "Khi đưa ra một chiến lược làm ăn, hãy viết ra sẵn: 'Nếu sau 3 tháng mà chỉ số X không đạt mức Y, mình sẽ thừa nhận chiến lược này đã sai và dừng lại ngay, không cố đấm ăn xôi'.",
-    "lessonNumber": 22
+    "lessonNumber": 24
   },
   {
     "id": "lesson_mental_razors",
@@ -1260,7 +1444,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bẫy tự biến mình thành nạn nhân (Victim Mentality): Luôn nghĩ đồng nghiệp hoặc sếp ghét bỏ, trù dập mình trong khi thực chất họ chỉ đang quá bận rộn và vụng về với công việc của chính họ.",
     "mindsetPractice": "Mỗi khi có ai đó gửi tin nhắn chậm hoặc tỏ thái độ cộc lốc với bạn, hãy tự nhủ bằng Dao cạo Hanlon: 'Họ không ghét mình đâu, chắc họ đang bận việc hoặc vừa bị đau đầu đấy thôi'. Tâm bạn sẽ thanh thản ngay lập tức.",
-    "lessonNumber": 23
+    "lessonNumber": 25
   },
   {
     "id": "lesson_map_is_not_territory",
@@ -1311,7 +1495,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Nhầm lẫn nhãn dán với thực thể (Confusing the label with the thing): Đánh giá một con người chỉ qua cái mác trường đại học hoặc chức danh trên danh thiếp thay vì năng lực thực chiến.",
     "mindsetPractice": "Khi đọc một bản báo cáo số liệu kinh doanh đẹp đẽ, hãy dành nửa ngày đi nói chuyện trực tiếp với 5 khách hàng thật ngoài đời. Bạn sẽ thấy vùng đất thực tế khác xa bản báo cáo.",
-    "lessonNumber": 24
+    "lessonNumber": 26
   },
   {
     "id": "lesson_cognitive_biases_audit",
@@ -1362,7 +1546,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Bẫy điểm mù thiên kiến (Bias Blind Spot): Nghĩ rằng mọi người xung quanh đều bị dính bẫy tâm lý, còn riêng bản thân mình thì hoàn toàn khách quan và lý trí.",
     "mindsetPractice": "In danh sách 5 bẫy nhận thức lớn dán ngay trước bàn làm việc. Trước khi chuyển tiền hoặc ký hợp đồng, tự tích dấu V vào từng mục để bảo đảm mình không bị dính bẫy.",
-    "lessonNumber": 25
+    "lessonNumber": 27
   },
   {
     "id": "lesson_lateral_thinking",
@@ -1413,7 +1597,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Phán xét vội vàng (Premature Judgment): Tiêu diệt một ý tưởng non nớt ngay từ khi nó mới xuất hiện chỉ vì nghe có vẻ lạ tai hoặc khác thường.",
     "mindsetPractice": "Mở từ điển chọn ngẫu nhiên một từ bất kỳ (ví dụ: 'Quả dưa hấu'). Cố gắng tìm ra 3 mối liên hệ giữa 'Quả dưa hấu' và công việc bạn đang làm. Não bạn sẽ học được phản xạ kết nối phi tuyến.",
-    "lessonNumber": 26
+    "lessonNumber": 28
   },
   {
     "id": "lesson_six_thinking_hats",
@@ -1464,7 +1648,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Lạm dụng nón đen (Chronic Black Hat): Luôn chỉ trích, bới lông tìm vết và dập tắt mọi ngọn lửa sáng tạo mới nhen nhóm bằng sự hoài nghi yếm thế.",
     "mindsetPractice": "Khi đứng trước một bài toán nan giải một mình, hãy lấy 6 mảnh giấy tương ứng 6 màu nón. Dành đúng 3 phút cho mỗi nón để viết suy nghĩ ra giấy. Bạn sẽ thấy giải pháp hiện ra sáng tỏ.",
-    "lessonNumber": 27
+    "lessonNumber": 29
   },
   {
     "id": "lesson_dialectical_synthesis",
@@ -1515,7 +1699,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Nhị nguyên cực đoan (False Dichotomy): Bị giam cầm trong suy nghĩ 'Chỉ có thể chọn 1 trong 2' (Hoặc chất lượng hoặc giá rẻ, hoặc gia đình hoặc sự nghiệp). Bậc đại sư luôn tìm cách có cả hai ở tầm vóc cao hơn.",
     "mindsetPractice": "Khi gặp một thế tiến thoái lưỡng nan: 'Nên chọn A hay B?', hãy cấm bản thân đưa ra lựa chọn ngay. Tự ép não bộ nghĩ ra phương án C dung hòa được tinh hoa của cả A lẫn B.",
-    "lessonNumber": 28
+    "lessonNumber": 30
   },
   {
     "id": "lesson_reverse_engineering",
@@ -1566,7 +1750,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Đạo nhái nông cạn (Plagiarism): Sao chép cái vỏ bề ngoài mà không hiểu cơ chế kỹ thuật bên trong, dẫn đến sản phẩm rác và vi phạm đạo đức.",
     "mindsetPractice": "Mỗi khi thấy một bài viết hoặc video triệu view trên mạng, đừng lướt qua. Hãy dành 10 phút tháo dỡ: Tiêu đề dùng kỹ thuật gì? 3 giây đầu giữ chân người xem bằng cách nào? Cấu trúc kể chuyện gồm mấy phần?",
-    "lessonNumber": 29
+    "lessonNumber": 31
   },
   {
     "id": "lesson_pareto_power_law",
@@ -1617,7 +1801,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Ảo tưởng bận rộn (Action Bias): Nhầm lẫn giữa sự bận rộn tay chân với hiệu quả thực tế; làm rất nhiều việc nhưng toàn là những việc không quan trọng.",
     "mindsetPractice": "Mỗi buổi sáng thức dậy, chỉ viết ra đúng 1 ĐẦU VIỆC QUAN TRỌNG NHẤT (The One Thing). Dốc toàn lực giải quyết xong việc đó trước 11h trưa trước khi mở email hay lướt mạng xã hội.",
-    "lessonNumber": 30
+    "lessonNumber": 32
   },
   {
     "id": "lesson_feynman_technique",
@@ -1668,7 +1852,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Thuộc tên thay vì hiểu bản chất (The Illusion of Explanatory Depth): Biết tên một loài chim trong 5 thứ tiếng khác nhau nhưng hoàn toàn không biết gì về tập tính sinh học của nó.",
     "mindsetPractice": "Mỗi khi đọc xong một cuốn sách hay một bài học, hãy gấp sách lại và tưởng tượng bạn đang giải thích cho một người bạn không chuyên ngành trong vòng 2 phút. Chỗ nào ngắc ngứ, mở sách xem lại ngay.",
-    "lessonNumber": 31
+    "lessonNumber": 33
   },
   {
     "id": "lesson_chunking_schemas",
@@ -1719,7 +1903,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Nhồi nhét dữ liệu thô (Raw Memorization): Cố gắng học thuộc lòng hàng ngàn con số hoặc câu chữ rời rạc mà không đóng khung chúng vào bất kỳ cấu trúc logic nào.",
     "mindsetPractice": "Khi học bất kỳ cuốn sách nào, hãy dành 15 phút đầu tiên đọc Mục Lục và vẽ sơ đồ cây tri thức của cuốn sách. Khi cái khung đã vững, việc nạp các chi tiết sau đó sẽ nhanh như gió.",
-    "lessonNumber": 32
+    "lessonNumber": 34
   },
   {
     "id": "lesson_metacognition",
@@ -1770,7 +1954,7 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Tự động lái trong vô thức (Mindless Autopilot): Sống và làm việc cả ngày như một cỗ máy lập trình sẵn, để cảm xúc bốc đồng điều khiển toàn bộ hành vi mà không hề có sự tỉnh thức.",
     "mindsetPractice": "Cài đặt chuông nhắc nhở ngẫu nhiên 3 lần mỗi ngày. Khi chuông kêu, dừng lại 10 giây và tự hỏi: 'Đúng lúc này, tâm trí mình đang suy nghĩ điều gì? Suy nghĩ đó có đang phục vụ cho mục tiêu lớn của cuộc đời mình không?'.",
-    "lessonNumber": 33
+    "lessonNumber": 35
   },
   {
     "id": "lesson_dichotomy_of_control",
@@ -1821,146 +2005,6 @@ window.THINKING_MASTER_LESSONS_34 = [
     },
     "fatalPitfall": "Cố kiểm soát điều bất khả (The Illusion of Control): Cố gắng uốn nắn suy nghĩ, cảm xúc và tình cảm của người khác; khi thất bại thì rơi vào cay đắng, trầm cảm và oán hận cuộc đời.",
     "mindsetPractice": "Mỗi khi cảm thấy bực tức hoặc lo âu, hãy thở sâu một nhịp và tự hỏi: 'Việc này thuộc Cột A hay Cột B?'. Nếu thuộc Cột B, nhún vai mỉm cười và quay lại làm việc của mình.",
-    "lessonNumber": 34
-  },
-  {
-    "id": "lesson_formal_logic",
-    "code": "LOGIC-05",
-    "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Logic Hình Thức & Bảng Chân Trị",
-    "origName": "Formal Symbolic Logic & Truth Functional Calculus",
-    "master": "George Boole (The Laws of Thought, 1854) & Gottlob Frege & Bertrand Russell",
-    "academicSource": "Boole, An Investigation of the Laws of Thought (1854); Frege, Begriffsschrift (1879); Russell & Whitehead, Principia Mathematica (1910).",
-    "icon": "binary",
-    "color": "from-blue-600 to-indigo-600",
-    "badge": "Toán Học Chân Lý Thuần Túy",
-    "coreFormula": "P ∧ Q (AND) · P ∨ Q (OR) · ¬P (NOT) · P → Q (IMPLIES) ➔ CHÂN TRỊ 0 HOẶC 1 TUYỆT ĐỐI",
-    "axiom": "Tách hoàn toàn cảm xúc và văn phong hoa mỹ ra khỏi mệnh đề; chỉ đánh giá cấu trúc hình thức bằng đại số logic nhị phân.",
-    "summary": "Nền tảng của toàn bộ ngành khoa học máy tính và tư duy chính xác cao. Dạy não bộ phân tích mọi câu nói phức tạp thành các toán tử AND, OR, NOT, IF-THEN để phát hiện ngay lập tức lỗi ngụy biện hình thức.",
-    "philosophicalRoots": [
-      {
-        "figure": "George Boole (1815 – 1864)",
-        "concept": "Đại số Boole (Boolean Algebra)",
-        "detail": "Biến các mệnh đề logic thành các phép toán đại số với 2 giá trị 1 (True) và 0 (False)."
-      },
-      {
-        "figure": "Gottlob Frege (1848 – 1925)",
-        "concept": "Ngôn ngữ Ký hiệu Khái niệm (Begriffsschrift)",
-        "detail": "Sáng lập logic toán hiện đại, loại bỏ sự mơ hồ của ngôn ngữ tự nhiên."
-      },
-      {
-        "figure": "Claude Shannon (1916 – 2001)",
-        "concept": "Mạch Logic Số & Lý thuyết Thông tin",
-        "detail": "Ứng dụng logic hình thức của Boole vào rơ-le điện tử để tạo ra máy tính hiện đại."
-      }
-    ],
-    "algorithm": [
-      {
-        "step": 1,
-        "title": "Bước 1: Hình thức hóa câu nói thành biến số",
-        "desc": "Gán các mệnh đề cơ bản thành các biến P, Q, R (Ví dụ: P = 'Trời mưa', Q = 'Đường ướt')."
-      },
-      {
-        "step": 2,
-        "title": "Bước 2: Xác định toán tử liên kết logic",
-        "desc": "Xác định câu nối là VÀ (AND), HOẶC (OR), PHỦ ĐỊNH (NOT) hay NẾU... THÌ... (IMPLICATION)."
-      },
-      {
-        "step": 3,
-        "title": "Bước 3: Lập bảng chân trị kiểm chứng",
-        "desc": "Thử mọi trường hợp Đúng/Sai để xem kết luận có phải là chân lý hằng đúng (Tautology) hay mâu thuẫn."
-      },
-      {
-        "step": 4,
-        "title": "Bước 4: Phát hiện lỗi ngụy biện hình thức",
-        "desc": "Kiểm tra xem lập luận có mắc lỗi 'Khẳng định hệ quả' (P→Q, Q do đó P) hay 'Phủ định tiền đề' (P→Q, ¬P do đó ¬Q) không."
-      }
-    ],
-    "powerQuestions": [
-      "Mệnh đề này có thể viết lại thành công thức IF... THEN chuẩn xác không?",
-      "Điều kiện này là điều kiện Cần (Necessary) hay điều kiện Đủ (Sufficient)?",
-      "Nếu biến P sai thì hệ thống có sụp đổ không?",
-      "Tôi có đang bị ngôn từ cảm xúc đánh lừa một cấu trúc logic rỗng tuếch không?"
-    ],
-    "canonicalCase": {
-      "title": "Cách Claude Shannon phát minh ra máy tính số từ logic Boole",
-      "context": "Trước năm 1937, kỹ thuật điện thoại dùng công tắc đóng mở cơ học cực kỳ lộn xộn, không có lý thuyết toán học nào chỉ đạo.",
-      "execution": "Claude Shannon nhận ra công tắc mở = 0, đóng = 1 khớp hoàn hảo với đại số Boole. Ông dùng các cổng logic AND/OR/NOT để thiết kế mạch tính toán tự động.",
-      "result": "Khai sinh toàn bộ ngành khoa học máy tính thế giới, từ vi xử lý của Intel đến điện thoại iPhone ngày nay."
-    },
-    "fatalPitfall": "Lỗi khẳng định hệ quả (Affirming the Consequent): Thấy hệ quả Q xảy ra vội vàng kết luận nguyên nhân P đã xảy ra (Đường ướt không có nghĩa là trời vừa mưa).",
-    "mindsetPractice": "Khi đọc một hợp đồng hoặc một cam kết, hãy gạch chân các từ 'NẾU', 'VÀ', 'HOẶC' và viết lại thành công thức logic để tìm kẽ hở.",
-    "lessonNumber": 35
-  },
-  {
-    "id": "lesson_computational_thinking",
-    "code": "LOGIC-06",
-    "trackId": "logic",
-    "trackName": "I. Logic & Nguyên Lý Bản Chất",
-    "name": "Tư Duy Thuật Toán & Phân Rã Bài Toán",
-    "origName": "Computational Thinking & Algorithmic Problem Solving",
-    "master": "Alan Turing (On Computable Numbers, 1936) & Jeannette Wing (CMU)",
-    "academicSource": "Turing, On Computable Numbers (1936); Jeannette Wing, Computational Thinking (Communications of the ACM, 2006); Knuth, The Art of Computer Programming.",
-    "icon": "cpu",
-    "color": "from-cyan-600 to-blue-600",
-    "badge": "Cỗ Máy Tự Động Hóa Vấn Đề",
-    "coreFormula": "BÀI TOÁN KHỔNG LỒ ➔ PHÂN RÃ (DECOMPOSE) ➔ NHẬN DIỆN MẪU ➔ TRỪU TƯỢNG HÓA ➔ THUẬT TOÁN BƯỚC",
-    "axiom": "Mọi vấn đề phức tạp trên đời đều có thể giải quyết được nếu nó được chia thành những bước hữu hạn, xác định và không mơ hồ.",
-    "summary": "Năng lực tư duy như một nhà khoa học máy tính: Chia nhỏ vấn đề, loại bỏ chi tiết rườm rà, tìm quy luật lặp và thiết kế quy trình từng bước để bất kỳ ai hoặc máy móc nào làm theo cũng ra kết quả chuẩn xác 100%.",
-    "philosophicalRoots": [
-      {
-        "figure": "Alan Turing (1912 – 1954)",
-        "concept": "Máy Turing Phổ Quát (Universal Turing Machine)",
-        "detail": "Chứng minh rằng một cỗ máy đơn giản với băng giấy và đầu đọc có thể giải quyết bất kỳ bài toán tính toán nào của vũ trụ."
-      },
-      {
-        "figure": "Donald Knuth (1938 – nay)",
-        "concept": "Nghệ thuật Lập trình Máy tính (Algorithmics)",
-        "detail": "Biến thuật toán thành một môn nghệ thuật giải phẫu độ phức tạp thời gian và không gian (Big-O)."
-      },
-      {
-        "figure": "Jeannette Wing (Hiện đại)",
-        "concept": "Tư duy Máy tính Cho Mọi Người",
-        "detail": "Đưa tư duy thuật toán từ phòng thí nghiệm máy tính thành kỹ năng nền tảng của mọi công dân thế kỷ 21."
-      }
-    ],
-    "algorithm": [
-      {
-        "step": 1,
-        "title": "Bước 1: Phân rã bài toán (Decomposition)",
-        "desc": "Cắt nhỏ vấn đề khổng lồ thành 3-5 bài toán con độc lập. Xử lý từng bài toán con một cách riêng biệt."
-      },
-      {
-        "step": 2,
-        "title": "Bước 2: Nhận diện mẫu hình (Pattern Recognition)",
-        "desc": "So sánh các bài toán con với những vấn đề đã từng giải quyết trong quá khứ để tái sử dụng giải pháp."
-      },
-      {
-        "step": 3,
-        "title": "Bước 3: Trừu tượng hóa (Abstraction)",
-        "desc": "Lọc bỏ toàn bộ chi tiết bề nổi không quan trọng; chỉ giữ lại bộ khung mô hình toán học cốt lõi."
-      },
-      {
-        "step": 4,
-        "title": "Bước 4: Thiết kế thuật toán (Algorithm Design)",
-        "desc": "Viết ra các chỉ thị tuần tự, có điều kiện rẽ nhánh (IF-ELSE) và vòng lặp (LOOP) để tự động hóa quy trình."
-      }
-    ],
-    "powerQuestions": [
-      "Bài toán này có thể chia thành những phần việc nhỏ nào có thể làm độc lập?",
-      "Quy luật lặp lại nhiều lần nhất ở đây là gì?",
-      "Chi tiết nào có thể vứt bỏ mà không ảnh hưởng đến kết quả cuối cùng?",
-      "Quy trình này có thể chuyển giao cho một người khác hoặc một con bot làm thay tôi không?"
-    ],
-    "canonicalCase": {
-      "title": "Cách Alan Turing giải mã máy Enigma của Đức Quốc Xã",
-      "context": "Máy Enigma tạo ra 158 triệu triệu triệu khả năng mã hóa mỗi ngày, sức người không thể nào giải mã kịp trước nửa đêm.",
-      "execution": "Turing dùng tư duy thuật toán: Ông nhận diện mẫu (các bức điện luôn kết thúc bằng 'Heil Hitler' và dự báo thời tiết). Ông thiết kế cỗ máy Bombe chạy thuật toán loại trừ logic tự động để quét hàng triệu khả năng trong vài phút.",
-      "result": "Giải mã toàn bộ thông điệp tối mật của Đức, rút ngắn Thế chiến II ít nhất 2 năm và cứu sống hơn 14 triệu sinh mạng."
-    },
-    "fatalPitfall": "Cố gắng giải quyết toàn bộ mớ hỗn độn cùng một lúc mà không chịu phân rã thành các module nhỏ.",
-    "mindsetPractice": "Lấy một công việc bạn ghét làm nhất và viết nó thành một bảng quy trình SOP (Standard Operating Procedure) 5 bước rõ ràng để người khác có thể làm thay bạn.",
     "lessonNumber": 36
   },
   {
